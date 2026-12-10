@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit — Thursday, December 10, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Thursday, December 10, 2026 — business, tech, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia, 'Times New Roman', serif; transition:background .2s,color .2s; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); padding:.55rem 1rem; display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; }
+.brand { font:700 1.05rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.hero { margin:0 0 1.6rem; }
+.hero img { width:100%; border-radius:10px; display:block; }
+.hero figcaption { font:600 .7rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:.35rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; box-shadow:0 4px 18px rgba(0,0,0,.06); }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0%; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; color:var(--fg); }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.03em; }
+.src a { color:var(--accent); text-decoration:none; }
+footer { margin-top:3rem; border-top:1px solid var(--line); padding-top:1.2rem; font-size:.9rem; color:var(--muted); }
+footer ol { margin:.6rem 0 1rem 1.2rem; font-size:.82rem; }
+footer a { color:var(--accent); text-decoration:none; }
+.colophon { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.04em; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav>
+    <a href="#business">Business</a><a href="#tech">Tech</a><a href="#ai">Models</a><a href="#security">Security</a><a href="#space">Space</a><a href="#culture">Culture</a>
+  </nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition · daily snapshot, not a live feed</p>
+<h1>Thursday, December 10, 2026</h1>
+<p class="dek">A hawkish Fed, a memory-chip surge, robot coworkers with email addresses, and a rocket that sails to Florida on a barge called You'll Thank Me Later.</p>
+<p class="meta">20 stories · 12:06 listen · Business &amp; tech lead, culture at the close</p>
+
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 12:06</div>
+  <audio id="audio" src="./1-edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business</h2><article class="story" id="s1">
+<div class="story-head"><span class="num">01</span><h3>The Fed hikes, and promises more</h3></div>
+<p class="lead">The Federal Reserve raised its benchmark rate by <strong>a quarter point to 4.00–4.25%</strong>, as expected, then signalled it may raise twice more in 2027.</p>
+<ul><li>The Dow fell as much as 587 points intraday; the major averages clawed it back to end roughly flat.</li>
+<li>Treasury yields fell, an unusual move after a hike, as Chair Kevin Warsh said inflation is not worsening.</li>
+<li>A hawkish surprise the market shrugged off by dinner.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" rel="noopener">CNBC</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Micron leads the S&amp;P 500</h3></div>
+<p class="lead">Micron rose <strong>11.1%</strong> on Wednesday after an RBC analyst argued the memory boom has room left.</p>
+<ul><li>The DRAM upcycle is in its 15th quarter; RBC sees another four or five, with AI demand keeping supply tight.</li>
+<li>The boring chip company is suddenly the most interesting stock in the index.</li></ul>
+<p class="src">Source: <a href="https://www.morningstar.com/news/marketwatch/20261209207/microns-stock-leads-sp-500-gainers-as-it-rebounds-from-a-bruising-selloff" rel="noopener">MarketWatch / Morningstar</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Nvidia rises on delayed filings</h3></div>
+<p class="lead">Nvidia shares rose <strong>3.3% after the bell</strong> following the chipmaker's release of delayed quarterly filings.</p>
+<ul><li>Only in this market could paperwork be a catalyst.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" rel="noopener">CNBC</a></p>
+</article></section>
+<section id="tech"><h2 class="cat">Tech &amp; AI</h2><article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Google puts its agent inside Workspace, and gives it minis</h3></div>
+<p class="lead">Google brought its <strong>Gemini agent to Workspace for businesses worldwide</strong>, plus a new species of assistant called minis.</p>
+<ul><li>Personal minis run under your credentials, see only what you grant them, and get their own email address and Drive account.</li>
+<li>Admins can also plug in Anthropic's Claude, with OpenAI models in preview next week.</li>
+<li>Google now sells you a coworker, and lets you hire its competitors' brains to run inside it.</li></ul>
+<p class="src">Source: <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" rel="noopener">Google</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Anthropic bans Claude from breaking cryptography</h3></div>
+<p class="lead">Anthropic updated its usage policy to stop Claude from <strong>developing new ways to break widely used cryptography</strong>, The Verge reports.</p>
+<ul><li>Covers today's algorithms and their post-quantum replacements.</li>
+<li>Applies to Opus 5.5, Fable 5.2 and Mythos 5.2.</li>
+<li>When your model gets good enough at maths that you have to ban it from maths, that is a warning label.</li></ul>
+<p class="src">Source: <a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" rel="noopener">The Verge</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Nano Banana 3: edit one object, keep the scene</h3></div>
+<p class="lead">Google DeepMind released <strong>Nano Banana 3</strong>, its most precise image model yet.</p>
+<ul><li>Pick any object in an image and edit it while the rest of the scene stays intact.</li>
+<li>Transparent backgrounds, steadier characters, layered SVG output with live editable text.</li>
+<li>Editable text inside an image: the feature nobody asked for and everybody will use.</li></ul>
+<p class="src">Source: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" rel="noopener">Google</a></p>
+</article></section>
+<section id="ai"><h2 class="cat">AI models &amp; labs</h2><article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Nanbeige4.3-3B: 3B params, big claims</h3></div>
+<p class="lead">A Chinese lab called Nanbeige published <strong>Nanbeige4.3-3B</strong>, an open-weight 3B model with a 524,288-token context.</p>
+<ul><li>Trained with what the lab calls on-policy distillation from a 33B teacher.</li>
+<li>The card reports 50.67% average across 41 benchmarks, beating larger baselines.</li>
+<li>Every number is self-reported: worth tracking, not yet worth believing.</li></ul>
+<p class="src">Source: <a href="https://aiweekly.co/alerts/nanbeige-ships-3b-model-trained-via-on-policy-distillation" rel="noopener">AI Weekly</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>World Mechanics launches with $30M for physical-AI interpretability</h3></div>
+<p class="lead">A new lab launched with <strong>$30 million in pre-seed led by Andreessen Horowitz</strong>: World Mechanics, founded by former Meta FAIR researcher Sonia Joseph.</p>
+<ul><li>A public benefit corporation working on interpretability for models that operate in the physical world.</li>
+<li>The goal: work out what a robot's brain has learned about objects, motion and physics.</li>
+<li>Interpretability has been a language-model hobby; doing it for machines that move is where it stops being academic.</li></ul>
+<p class="src">Source: <a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/" rel="noopener">TechCrunch</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Upstage Solar Mini 4.5 matches Qwen4-35B</h3></div>
+<p class="lead">Korea's Upstage says <strong>Solar Mini 4.5</strong> scored 24.45 on the Artificial Analysis Intelligence Index, on par with Alibaba's Qwen4-35B.</p>
+<ul><li>A 34B mixture of experts that activates only 3B parameters.</li>
+<li>Runs on a single Nvidia A100.</li>
+<li>Frontier performance on one graphics card: the small-model race is about cheap and good at once.</li></ul>
+<p class="src">Source: <a href="https://biz.heraldcorp.com/article/10963650" rel="noopener">Herald Business</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Weight Space Labs ships Theta, a model for neural weights</h3></div>
+<p class="lead">Weight Space Labs released <strong>Theta</strong>, described as a foundation model for neural weights: a model that works on other models' weights rather than on words.</p>
+<ul><li>Either the future of fine-tuning or a very expensive way to avoid reading documentation.</li>
+<li>The most creative release of the week.</li></ul>
+<p class="src">Source: <a href="https://aisengtech.com/ai-research-open-source-llm-brief-2026-12-09/" rel="noopener">AISeng Tech</a></p>
+</article></section>
+<section id="security"><h2 class="cat">Security</h2><article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>A critical IIS flaw, exploited the day it was patched</h3></div>
+<p class="lead">Microsoft's December updates fixed a <strong>critical flaw in the Windows component behind IIS</strong>, and attackers are already using it.</p>
+<ul><li>Huntress says more than 400 servers across 200 organizations have been exploited.</li>
+<li>Google researchers observed ASP.NET secret keys being stolen; with those keys, an attacker can run code on the server.</li>
+<li>Patched Tuesday, exploited Tuesday: the gap between disclosure and damage is measured in hours.</li></ul>
+<p class="src">Source: <a href="https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/" rel="noopener">Cybersecurity Dive</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Woolworths and Australia Post hit in the same week</h3></div>
+<p class="lead">Woolworths shut online shopping and loyalty services after a <strong>suspected second cyber-attack in days</strong>; Australia Post confirmed a breach exposing 5 million people's data.</p>
+<ul><li>An earlier Woolworths breach touched 14 million customers.</li>
+<li>Security specialists told the ABC they think an AI agent may have been involved in the Woolworths intrusion.</li>
+<li>The country's biggest grocer and its postal service, in the same week.</li></ul>
+<p class="src">Source: <a href="https://www.bbc.com/news/articles/ckn90q9y3geyo" rel="noopener">BBC</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>The Korean datacenter bill grows: 5.7M users</h3></div>
+<p class="lead">The <strong>NHN Cloud breach</strong> exposed data on 5.7 million PAYCO users and 360,000 merchants, Beinsure reports.</p>
+<ul><li>An update to the datacenter story from earlier this week.</li>
+<li>The bill for one insecure driver keeps growing.</li></ul>
+<p class="src">Source: <a href="https://beinsure.com/news/nhn-cloud-breach-exposes-data-of-5-7-mn-payco-users-and-360k-merchants/" rel="noopener">Beinsure</a></p>
+</article></section>
+<section id="space"><h2 class="cat">Space</h2><article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Super Heavy sails for Florida on a barge called You'll Thank Me Later</h3></div>
+<p class="lead">SpaceX loaded the <strong>Super Heavy booster for its first Florida Starship launch</strong> onto a transport ship called You'll Thank Me Later, bound for the Kennedy Space Center.</p>
+<ul><li>The trip from Brownsville takes about a week.</li>
+<li>Target for the debut from pad 39A: January 2027.</li>
+<li>Flight 16 from Texas could come as early as December 16.</li></ul>
+<p class="src">Source: <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos" rel="noopener">Space.com</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Italy buys two Artemis seats with a lunar habitat</h3></div>
+<p class="lead">NASA and Italy's space agency signed an agreement for Italy to <strong>build a lunar habitation module</strong> for NASA's planned Moon base, in exchange for two seats on future Artemis missions.</p>
+<ul><li>Two seats on Artemis is the most expensive ticket in the solar system.</li></ul>
+<p class="src">Source: <a href="https://spacenews.com/nasa-and-italy-sign-agreement-on-lunar-habitat/" rel="noopener">SpaceNews</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Datacenter pollution, visible from orbit</h3></div>
+<p class="lead">An MIT study finds that <strong>data centers can produce pollution detectable from space</strong>.</p>
+<ul><li>The AI boom now has a footprint you can see from orbit.</li>
+<li>Somewhere up there, a satellite is watching a datacenter the way we watch weather.</li></ul>
+<p class="src">Source: <a href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208" rel="noopener">MIT News</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>House and Senate committees agree on a NASA authorization bill</h3></div>
+<p class="lead">The House and Senate committees have <strong>agreed on a NASA authorization bill</strong>, SpaceNews reports.</p>
+<ul><li>An authorization bill is the closest Washington gets to a love letter: late, heavily negotiated, mostly about money.</li></ul>
+<p class="src">Source: <a href="https://spacenews.com/house-and-senate-committees-agree-on-nasa-authorization-bill/" rel="noopener">SpaceNews</a></p>
+</article></section>
+<section id="culture"><h2 class="cat">Culture</h2><article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Sharjah Architecture Triennial: Architecture Otherwise</h3></div>
+<p class="lead">The third Sharjah Architecture Triennial is open <strong>through April 14, 2027</strong>, curated by the anthropologist Vyjayanthi Rao.</p>
+<ul><li>35 participants spread across a decommissioned school, a 1980s vegetable market, an old slaughterhouse, a public beach and a desert village half swallowed by sand.</li>
+<li>Many participants are not architects; many works are not buildings.</li>
+<li>The show's own question: stretch the definition too far, and does it become meaningless?</li></ul>
+<p class="src">Source: <a href="https://observer.com/2026/12/review-hoor-al-qasimi-sharjah-architecture-triennial/" rel="noopener">Observer</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Wang Shu and Lu Wenyu, Architecture as Garden, Tokyo</h3></div>
+<p class="lead">The Pritzker winners <strong>Wang Shu and Lu Wenyu</strong> have their first major Japanese show, Architecture as Garden, at Watari-um through March 28, 2027.</p>
+<ul><li>It comes with a new tea room.</li>
+<li>After a year of AI-generated renders, gardens and tea rooms are a palate cleanser.</li></ul>
+<p class="src">Source: <a href="https://www.tokyoartsphere.com/en/article/wang-shu-lu-wenyu-watarium-2026" rel="noopener">Tokyo Art Sphere</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Barcelona hands over the architecture crown</h3></div>
+<p class="lead">Barcelona says goodbye to its year as <strong>World Capital of Architecture</strong> on December 13, the feast of Santa Llúcia.</p>
+<ul><li>Ten months of exhibitions and open buildings across all ten districts.</li>
+<li>The title passes to Beijing for 2029.</li>
+<li>If you have not caught one of the last walks, this is the week.</li></ul>
+<p class="src">Source: <a href="https://en.ara.cat/special-content/barcelona-says-goodbye-to-the-world-capital-of-architecture-with-december-full-of-activities_1_5937223.html" rel="noopener">Ara</a></p>
+</article></section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" rel="noopener">CNBC</a></li>
+<li><a href="https://www.morningstar.com/news/marketwatch/20261209207/microns-stock-leads-sp-500-gainers-as-it-rebounds-from-a-bruising-selloff" rel="noopener">MarketWatch / Morningstar</a></li>
+<li><a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" rel="noopener">CNBC</a></li>
+<li><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" rel="noopener">Google</a></li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" rel="noopener">The Verge</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" rel="noopener">Google</a></li>
+<li><a href="https://aiweekly.co/alerts/nanbeige-ships-3b-model-trained-via-on-policy-distillation" rel="noopener">AI Weekly</a></li>
+<li><a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/" rel="noopener">TechCrunch</a></li>
+<li><a href="https://biz.heraldcorp.com/article/10963650" rel="noopener">Herald Business</a></li>
+<li><a href="https://aisengtech.com/ai-research-open-source-llm-brief-2026-12-09/" rel="noopener">AISeng Tech</a></li>
+<li><a href="https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/" rel="noopener">Cybersecurity Dive</a></li>
+<li><a href="https://www.bbc.com/news/articles/ckn90q9y3geyo" rel="noopener">BBC</a></li>
+<li><a href="https://beinsure.com/news/nhn-cloud-breach-exposes-data-of-5-7-mn-payco-users-and-360k-merchants/" rel="noopener">Beinsure</a></li>
+<li><a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos" rel="noopener">Space.com</a></li>
+<li><a href="https://spacenews.com/nasa-and-italy-sign-agreement-on-lunar-habitat/" rel="noopener">SpaceNews</a></li>
+<li><a href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208" rel="noopener">MIT News</a></li>
+<li><a href="https://spacenews.com/house-and-senate-committees-agree-on-nasa-authorization-bill/" rel="noopener">SpaceNews</a></li>
+<li><a href="https://observer.com/2026/12/review-hoor-al-qasimi-sharjah-architecture-triennial/" rel="noopener">Observer</a></li>
+<li><a href="https://www.tokyoartsphere.com/en/article/wang-shu-lu-wenyu-watarium-2026" rel="noopener">Tokyo Art Sphere</a></li>
+<li><a href="https://en.ara.cat/special-content/barcelona-says-goodbye-to-the-world-capital-of-architecture-with-december-full-of-activities_1_5937223.html" rel="noopener">Ara</a></li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant; today's edition was written in-house because the Razer model was offline. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
+</main>
+<script>
+const root=document.documentElement,btn=document.getElementById('themeBtn');
+const saved=localStorage.getItem('edit-theme');
+if(saved) root.dataset.theme=saved;
+btn.textContent=root.dataset.theme==='dark'?'Light':'Dark';
+btn.onclick=()=>{const t=root.dataset.theme==='dark'?'':'dark';root.dataset.theme=t;localStorage.setItem('edit-theme',t);btn.textContent=t==='dark'?'Light':'Dark';};
+const a=document.getElementById('audio'),pb=document.getElementById('playBtn'),pf=document.getElementById('pfill'),pt=document.getElementById('ptime'),bar=document.getElementById('pbar');
+const fmt=s=>{s=Math.floor(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
+pb.onclick=()=>{a.paused?a.play():a.pause();};
+a.onplay=()=>pb.innerHTML='&#10073;&#10073;';
+a.onpause=()=>pb.innerHTML='&#9654;';
+a.ontimeupdate=()=>{if(a.duration){pf.style.width=(a.currentTime/a.duration*100)+'%';pt.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}};
+bar.onclick=e=>{const r=bar.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration;};
+</script>
+</body>
+</html>
