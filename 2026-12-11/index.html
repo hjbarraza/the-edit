@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit — Friday, December 11, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Friday, December 11, 2026 — business, tech, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia, 'Times New Roman', serif; transition:background .2s,color .2s; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); padding:.55rem 1rem; display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; }
+.brand { font:700 1.05rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; box-shadow:0 4px 18px rgba(0,0,0,.06); }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0%; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; color:var(--fg); }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.03em; }
+.src a { color:var(--accent); text-decoration:none; }
+footer { margin-top:3rem; border-top:1px solid var(--line); padding-top:1.2rem; font-size:.9rem; color:var(--muted); }
+footer ol { margin:.6rem 0 1rem 1.2rem; font-size:.82rem; }
+footer a { color:var(--accent); text-decoration:none; }
+.colophon { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.04em; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav>
+    <a href="#business">Business</a><a href="#tech">Tech</a><a href="#ai">Models</a><a href="#security">Security</a><a href="#space">Space</a><a href="#culture">Culture</a>
+  </nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition · daily snapshot, not a live feed</p>
+<h1>Friday, December 11, 2026</h1>
+<p class="dek">Wall Street's worst day in a month, an agent that stops waiting to be asked, a 770B open model from Tencent, and a pyramid in Canary Wharf.</p>
+<p class="meta">20 stories · 11:43 listen · Business &amp; tech lead, culture at the close</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:43</div>
+  <audio id="audio" src="./1-edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Wall Street's worst day since early November</h3></div>
+<p class="lead">Stocks tumbled on <strong>sticky inflation and AI-funding fears</strong>: the Dow fell 1,586.58 points, or 3.13%, to 49,148.59.</p>
+<ul><li>The S&amp;P 500 lost 2.91% and the Nasdaq 3.03%.</li>
+<li>November consumer prices rose 3.7%.</li>
+<li>Nvidia fell 5.46%, nearing a new low for 2026.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" rel="noopener">CNBC</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Broadcom beats, loudly</h3></div>
+<p class="lead">Broadcom's revenue rose <strong>97%</strong>, with $106.5 billion for the full year.</p>
+<ul><li>The clearest sign yet that AI infrastructure spending is still real money.</li>
+<li>The AI trade is dead; long live the AI trade.</li></ul>
+<p class="src">Source: <a href="https://www.investordatadigest.com/news/idd-daily-brief-2026-12-10" rel="noopener">IDD Daily Brief</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Adobe's guidance disappoints</h3></div>
+<p class="lead">Adobe guided to <strong>$27.9–28.1 billion</strong> in revenue for the coming year, below the ~$29 billion analysts expected; shares fell 6.5% premarket.</p>
+<ul><li>The company that sells creativity by the month is being asked what happens when the tools get cheap.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html" rel="noopener">CNBC</a></p>
+</article>
+</section>
+<section id="tech"><h2 class="cat">Tech &amp; AI</h2>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Gemini in Chrome now applies its own skills</h3></div>
+<p class="lead">Google made <strong>skills automatic in Chrome</strong>: saved instruction sets Gemini applies by itself when it recognises the page and the task.</p>
+<ul><li>You can build a skill by chatting, and attach reference files to it.</li>
+<li>An assistant that decides when to use its own instructions.</li></ul>
+<p class="src">Source: <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" rel="noopener">TechCrunch</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Claude Duet drops its waitlist</h3></div>
+<p class="lead">Anthropic took <strong>Claude Duet</strong> out of research preview and dropped the waitlist.</p>
+<ul><li>A standalone agent that checks your connected tools through the day and picks up tasks without being asked.</li>
+<li>It runs with its own cloud computer and browser.</li>
+<li>We spent two years asking assistants to wait. Now the pitch is that they stop.</li></ul>
+<p class="src">Source: <a href="https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/" rel="noopener">SiliconANGLE</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Tencent ships Hy4, a 770B open MoE</h3></div>
+<p class="lead">Tencent released a preview of <strong>Hy4</strong>: an open-source mixture of experts with 770 billion parameters in total and about 49 billion awake per request.</p>
+<ul><li>Aimed at software engineering, research and financial analysis.</li>
+<li>China's open-weight releases keep arriving at frontier scale, weekly, with the licence attached.</li></ul>
+<p class="src">Source: <a href="https://easternnewsline.com/news/technology/news/pubg-parent-tencent-releases-open-source-ai-model-coding-and-research-4261136" rel="noopener">Eastern Newsline</a></p>
+</article>
+</section>
+<section id="ai"><h2 class="cat">AI models &amp; labs</h2>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Black Forest Labs' Flung 8B writes by diffusion</h3></div>
+<p class="lead">Black Forest Labs, the people behind Flux, released their first language model: <strong>Flung 8B</strong>, built the image-generator way.</p>
+<ul><li>Text assembled step by step from noisy numbers, up to 6.5 tokens per pass.</li>
+<li>Post-training cut wrong answers on a knowledge test from 97% to 34%.</li>
+<li>The wall between image models and language models is officially a suggestion.</li></ul>
+<p class="src">Source: <a href="https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/" rel="noopener">the-decoder</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Nex N3-266B ships its data pipeline too</h3></div>
+<p class="lead">Shanghai Innovation Institute published <strong>Nex N3-266B-Base</strong>: 265.4B parameters, 13.8B active per token.</p>
+<ul><li>Under an identical fine-tune it beat Nvidia's Nemotron-3-Ultra-Base, which activates four times as many parameters, at 76.30 across 18 benchmarks.</li>
+<li>Both checkpoints and the data pipeline shipped alongside the weights.</li>
+<li>The weights were never the interesting part. The data was.</li></ul>
+<p class="src">Source: <a href="https://techthoughtleaders.io/nex-n3-266b-base-open-weights-license-split/" rel="noopener">Tech Thought Leaders</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>BerryLM OS: Russia's open-weight MoE</h3></div>
+<p class="lead">RWB, the parent of Wildberries, released <strong>BerryLM OS</strong> under Apache 2.0.</p>
+<ul><li>18B parameters in total, ~3B active, trained on Russian-language data.</li>
+<li>256,000-token context window.</li>
+<li>The model map is now being drawn by retailers.</li></ul>
+<p class="src">Source: <a href="https://mlllm.io/articles/4048-rwb-releases-open-source-moe-model-berrylm-os-with-256k-context/" rel="noopener">mlllm.io</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>FM-Pochi-32B: fully open, IMO-medalist maths</h3></div>
+<p class="lead">A European research group published <strong>FM-Pochi-32B</strong>, which it calls the first fully open model to reach IMO-medalist level in maths.</p>
+<ul><li>Fully open means weights, training data, code and intermediate checkpoints.</li>
+<li>Fully open is the only way anyone can audit these numbers.</li></ul>
+<p class="src">Source: <a href="https://arxiv.org/abs/2612.17241v1" rel="noopener">arXiv</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>NemesIIS is now a free-for-all</h3></div>
+<p class="lead">The Windows flaw flagged yesterday is under mass exploitation: <strong>2,200+ IIS servers at 2,000+ organizations</strong>, per SecurityWeek.</p>
+<ul><li>CVE-2026-142748, CVSS 9.8; patched Tuesday, added to CISA's KEV list Wednesday.</li>
+<li>Kaspersky saw an automated wave across more than 1,000 organizations within hours of the patch.</li>
+<li>Attackers are dropping Cobalt Strike beacons and ransomware.</li></ul>
+<p class="src">Source: <a href="https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/" rel="noopener">SecurityWeek</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Palo Alto firewalls under attack</h3></div>
+<p class="lead">Palo Alto Networks warns attackers are targeting a <strong>high-severity PAN-OS flaw</strong> in its firewalls.</p>
+<ul><li>A SAML signature-verification bug lets a crafted response make the device send unauthorised requests to internal services.</li>
+<li>Repeated attempts reboot the firewall into maintenance mode.</li>
+<li>The thing guarding the door has a door.</li></ul>
+<p class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/" rel="noopener">BleepingComputer</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Australia's retail breach count climbs</h3></div>
+<p class="lead"><strong>Bunnings</strong> is contacting customers and suppliers after a breach exposed about 70,000 people's and businesses' contact details.</p>
+<ul><li>Endeavour says some of its systems were caught up in the Woolworths incident; BWS and Dan Murphy's kept trading.</li>
+<li>The third Australian name in a week.</li></ul>
+<p class="src">Source: <a href="https://www.ipcrime.com/2026/12/10/underground-briefing-december-10-2026/" rel="noopener">Underground Briefing</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>SpaceX: Starships several times a week by end of next year</h3></div>
+<p class="lead">SpaceX says it will be launching <strong>Starships multiple times a week</strong> by the end of next year, as full reuse arrives and new pads open.</p>
+<ul><li>Musk wants 30 launches a day by 2030: more than 10,000 a year.</li>
+<li>The company says air travel will be fine.</li></ul>
+<p class="src">Source: <a href="https://spacenews.com/spacex-predicts-rapid-increase-in-starship-launches/" rel="noopener">SpaceNews</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Artemis III's short stack heads for the pad</h3></div>
+<p class="lead">NASA will roll the <strong>Artemis III short stack</strong> to Pad 39B no earlier than December 28 for a fuelling test of new hydrogen fittings.</p>
+<ul><li>Core stage plus twin solid boosters: no upper stage, no crew capsule.</li>
+<li>Plumbing first, poetry later.</li></ul>
+<p class="src">Source: <a href="https://spaceodysseyhub.com/news/artemis-iii-short-stack-rollout-tanking-test-december-28" rel="noopener">SpaceOdysseyHub</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>NROL-53 to a retrograde orbit</h3></div>
+<p class="lead">SpaceX launched <strong>NROL-53</strong> from Vandenberg for the National Reconnaissance Office: a classified payload bound for a rarely used retrograde orbit.</p>
+<ul><li>The eighth NRO mission of 2026.</li>
+<li>Somebody wanted a different angle on the planet.</li></ul>
+<p class="src">Source: <a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/" rel="noopener">Spaceflight Now</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>SPHEREx and PUNCH slip for rocket checkouts</h3></div>
+<p class="lead">NASA delayed the launch of its <strong>SPHEREx</strong> space telescope and the PUNCH solar mission from Vandenberg to allow more Falcon 9 checkouts.</p>
+<ul><li>Originally set for Saturday; no new date yet.</li>
+<li>A rocket that is not quite ready beats a telescope that does not arrive.</li></ul>
+<p class="src">Source: <a href="https://ilkha.com/english/science-technology/nasa-postpones-launch-of-space-telescope-for-final-rocket-checkouts-446387" rel="noopener">Ilke News Agency</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Guggenheim Abu Dhabi finally opens</h3></div>
+<p class="lead"><strong>Frank Gehry's Guggenheim Abu Dhabi</strong> opens to the public on December 11, nearly two decades after it was announced.</p>
+<ul><li>88-metre cones, 28 galleries, 11,600 square metres.</li>
+<li>More than 500 artists from over 80 countries, weighted towards West Asia, North Africa and South Asia.</li>
+<li>Gehry's last major museum, in a city that spent twenty years building the future.</li></ul>
+<p class="src">Source: <a href="https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/" rel="noopener">Dezeen</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Memphis bets against the icon</h3></div>
+<p class="lead">Herzog &amp; de Meuron opened a <strong>waterfront art museum in Memphis</strong> the city hopes will do what Bilbao did for Spain.</p>
+<ul><li>The architects insist they did not want it to be too awe-inspiring.</li>
+<li>A raw, anti-iconic building on two acres of riverfront.</li>
+<li>The honest cities now ask for a museum that works on a Tuesday.</li></ul>
+<p class="src">Source: <a href="https://www.theguardian.com/artanddesign/2026/dec/10/memphis-art-museum-herzog-and-de-meuron-waterfront" rel="noopener">The Guardian</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>A pyramid for Canary Wharf</h3></div>
+<p class="lead">Foster + Partners unveiled a <strong>265-metre pyramid</strong> in Canary Wharf for JPMorgan.</p>
+<ul><li>Would become the third-tallest building in Britain.</li>
+<li>The pharaohs had better weather and fewer planning committees.</li></ul>
+<p class="src">Source: <a href="https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan/" rel="noopener">Dezeen</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" rel="noopener">CNBC</a></li>
+<li><a href="https://www.investordatadigest.com/news/idd-daily-brief-2026-12-10" rel="noopener">IDD Daily Brief</a></li>
+<li><a href="https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html" rel="noopener">CNBC</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" rel="noopener">TechCrunch</a></li>
+<li><a href="https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/" rel="noopener">SiliconANGLE</a></li>
+<li><a href="https://easternnewsline.com/news/technology/news/pubg-parent-tencent-releases-open-source-ai-model-coding-and-research-4261136" rel="noopener">Eastern Newsline</a></li>
+<li><a href="https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/" rel="noopener">the-decoder</a></li>
+<li><a href="https://techthoughtleaders.io/nex-n3-266b-base-open-weights-license-split/" rel="noopener">Tech Thought Leaders</a></li>
+<li><a href="https://mlllm.io/articles/4048-rwb-releases-open-source-moe-model-berrylm-os-with-256k-context/" rel="noopener">mlllm.io</a></li>
+<li><a href="https://arxiv.org/abs/2612.17241v1" rel="noopener">arXiv</a></li>
+<li><a href="https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/" rel="noopener">SecurityWeek</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/" rel="noopener">BleepingComputer</a></li>
+<li><a href="https://www.ipcrime.com/2026/12/10/underground-briefing-december-10-2026/" rel="noopener">Underground Briefing</a></li>
+<li><a href="https://spacenews.com/spacex-predicts-rapid-increase-in-starship-launches/" rel="noopener">SpaceNews</a></li>
+<li><a href="https://spaceodysseyhub.com/news/artemis-iii-short-stack-rollout-tanking-test-december-28" rel="noopener">SpaceOdysseyHub</a></li>
+<li><a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/" rel="noopener">Spaceflight Now</a></li>
+<li><a href="https://ilkha.com/english/science-technology/nasa-postpones-launch-of-space-telescope-for-final-rocket-checkouts-446387" rel="noopener">Ilke News Agency</a></li>
+<li><a href="https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/" rel="noopener">Dezeen</a></li>
+<li><a href="https://www.theguardian.com/artanddesign/2026/dec/10/memphis-art-museum-herzog-and-de-meuron-waterfront" rel="noopener">The Guardian</a></li>
+<li><a href="https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan/" rel="noopener">Dezeen</a></li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant; today's edition was written in-house because the Razer model was offline. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
+</main>
+<script>
+const root=document.documentElement,btn=document.getElementById('themeBtn');
+const saved=localStorage.getItem('edit-theme');
+if(saved) root.dataset.theme=saved;
+btn.textContent=root.dataset.theme==='dark'?'Light':'Dark';
+btn.onclick=()=>{const t=root.dataset.theme==='dark'?'':'dark';root.dataset.theme=t;localStorage.setItem('edit-theme',t);btn.textContent=t==='dark'?'Light':'Dark';};
+const a=document.getElementById('audio'),pb=document.getElementById('playBtn'),pf=document.getElementById('pfill'),pt=document.getElementById('ptime'),bar=document.getElementById('pbar');
+const fmt=s=>{s=Math.floor(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
+pb.onclick=()=>{a.paused?a.play():a.pause();};
+a.onplay=()=>pb.innerHTML='&#10073;&#10073;';
+a.onpause=()=>pb.innerHTML='&#9654;';
+a.ontimeupdate=()=>{if(a.duration){pf.style.width=(a.currentTime/a.duration*100)+'%';pt.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}};
+bar.onclick=e=>{const r=bar.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration;};
+</script>
+</body>
+</html>
