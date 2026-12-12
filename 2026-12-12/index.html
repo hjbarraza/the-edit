@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit — Saturday, December 12, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Saturday, December 12, 2026 — the culture edition: architecture, design, art, craft, food, stage, music.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia, 'Times New Roman', serif; transition:background .2s,color .2s; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); padding:.55rem 1rem; display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; }
+.brand { font:700 1.05rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; box-shadow:0 4px 18px rgba(0,0,0,.06); }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0%; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem/1 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; color:var(--fg); }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.03em; }
+.src a { color:var(--accent); text-decoration:none; }
+footer { margin-top:3rem; border-top:1px solid var(--line); padding-top:1.2rem; font-size:.9rem; color:var(--muted); }
+footer ol { margin:.6rem 0 1rem 1.2rem; font-size:.82rem; }
+footer a { color:var(--accent); text-decoration:none; }
+.colophon { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.04em; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav>
+    <a href="#architecture">Architecture</a><a href="#design">Design</a><a href="#art">Art</a><a href="#craft">Craft</a><a href="#food">Food</a><a href="#stage">Stage</a><a href="#music">Music</a>
+  </nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekend edition &middot; daily snapshot, not a live feed</p>
+<h1>Saturday, December 12, 2026</h1>
+<p class="dek">A twenty-year museum finally opens in Abu Dhabi, Copenhagen spends public money on swimming, a coffee served like dinner, and a Greek tragedy from a guitarist and a Nobel poet.</p>
+<p class="meta">22 stories &middot; 14:26 listen &middot; the culture edition</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 14:26</div>
+  <audio id="audio" src="./3-edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="architecture"><h2 class="cat">Architecture</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Guggenheim Abu Dhabi opens, twenty years late and worth it</h3></div>
+<p class="lead">Frank Gehry's <strong>last major building</strong> opened to the public on Friday: ten sculptural cones up to 88 metres, 28 galleries around a central atrium, and a collection of more than 1,000 works from 85 countries.</p>
+<ul><li>Announced in 2006, begun in 2011, paused, resumed in 2019, opened 11 December 2026.</li>
+<li>The cones double as climate devices: they shade the courtyards and pull warm air up and out.</li>
+<li>Gehry died in December 2025, at 96. This is the closing bracket on the career.</li>
+<li>It is the fourth Guggenheim and the largest, on Saadiyat Island beside the Louvre Abu Dhabi.</li></ul>
+<p class="src">Source: <a href="https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public" rel="noopener">ArchDaily</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Copenhagen spends public money on two civic icons</h3></div>
+<p class="lead">Kai, a <strong>water culture house</strong> on the Paper Island, opened on 5 December; the new Natural History Museum follows on 6 March.</p>
+<ul><li>Kai cost close to 1bn Danish kroner (about &euro;133m), roughly half of it public money, the rest from the Nordea Foundation.</li>
+<li>Kengo Kuma designed it: ten pools, a heated rooftop pool, saunas, and 300,000 handmade bricks from Petersen Tegl.</li>
+<li>The museum dug 14 metres down and puts 5,000 objects from a collection of 14 million into eight halls.</li></ul>
+<p class="src">Source: <a href="https://monocle.com/affairs/urbanism/copenhagen-natural-history-museum-swimming/" rel="noopener">Monocle</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Suzhou's new museum is a garden with a roof</h3></div>
+<p class="lead">BIG's <strong>first completed art museum</strong> opened on Jinji Lake: 60,000 square metres, twelve pavilions under one continuous ribbon of roof.</p>
+<ul><li>Designed with ARTS Group, VIA and SHUISHI; the <em>lang</em>, the covered outdoor corridor, becomes the organising idea.</li>
+<li>Bjarke Ingels: the museum dissolves into a Chinese garden of galleries so it connects the city to the lake rather than blocking it.</li>
+<li>The opening programme runs a Picasso show alongside a survey of contemporary Chinese art.</li></ul>
+<p class="src">Source: <a href="https://www.bdcnetwork.com/building-sector-reports/cultural-facilities/museums/article/55424346/bjarke-ingels-group-designed-suzhou-museum-of-contemporary-art-features-12-pavilions-beneath-a-ribbon-like-roof" rel="noopener">BD+C</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>The buildings that finally opened in 2026</h3></div>
+<p class="lead">Domus collects the <strong>long waits that ended</strong> this year: the Sagrada Fam&iacute;lia, one of Zaha Hadid's last theatres, Sn&oslash;hetta's opera house in Shanghai.</p>
+<ul><li>Some of these projects broke ground before the people who commissioned them retired.</li>
+<li>The pattern of 2026: cultural buildings finishing late, over budget, and full anyway.</li></ul>
+<p class="src">Source: <a href="https://www.domusweb.it/en/architecture/2026/12/10/buildings-architecture-opened-2026.html" rel="noopener">Domus</a></p>
+</article>
+</section>
+<section id="design"><h2 class="cat">Design</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Design Miami closes on 'Unveiling'</h3></div>
+<p class="lead">The <strong>22nd edition</strong> drew more than 34,000 visitors and 75 exhibitors over six days, showing about 1,000 works spanning nearly three centuries.</p>
+<ul><li>Curated by Charlene Prempeh around the theme Unveiling: materials and techniques, looked at closely.</li>
+<li>Korean craft had the strongest showing: 25 artists in furniture, lighting, ceramics, glass, textiles and lacquer under the title A New Horizon.</li>
+<li>Sales were described as strong across the fair, from Brazilian modernist furniture to contemporary sculpture.</li></ul>
+<p class="src">Source: <a href="https://mymodernmet.com/design-miami-wrap-up-2026/" rel="noopener">My Modern Met</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Three clocks that argue with the wall</h3></div>
+<p class="lead">Humans Since 1982 and Studio Sabine Marcelis made <strong>three limited-edition clocks</strong>: programmed analogue hands set into translucent cast resin.</p>
+<ul><li>Choreographed movement rather than a screen.</li>
+<li>The clock is the last domestic object that designers keep trying to redeem.</li></ul>
+<p class="src">Source: <a href="https://visualatelier8.com/humans-since-1982-sabine-marcelis-clocks/" rel="noopener">Visual Atelier 8</a></p>
+</article>
+</section>
+<section id="art"><h2 class="cat">Art</h2>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Tate Britain's nineties show is really about paper</h3></div>
+<p class="lead">Edward Enninful's <strong>The 90s: Art and Fashion</strong> runs at Tate Britain until 14 February, laid out like a magazine.</p>
+<ul><li>Critics may find it thin; the real subject is the last decade when print set the agenda.</li>
+<li>It opens with a photograph of Kate Moss with bubblegum-pink hair.</li>
+<li>An elegy to the magazine spread, now behind glass.</li></ul>
+<p class="src">Source: <a href="https://monocle.com/culture/tate-britain-1990s-art-and-fashion/" rel="noopener">Monocle</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Murakami's largest show yet, in Sydney</h3></div>
+<p class="lead">The <strong>biggest Murakami exhibition to date</strong> has opened at the Art Gallery of New South Wales.</p>
+<ul><li>High art and low art, the grotesque and the cute, and a great many eyeballs.</li>
+<li>The show sets the kawaii work against the traditional Japanese painting tradition he keeps returning to.</li></ul>
+<p class="src">Source: <a href="https://www.thesaturdaypaper.com.au/culture/visual-art/2026/12/12/playful-traditional-murakamis-largest-show-arrives-agnsw" rel="noopener">The Saturday Paper</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Melbourne's Triennial is a choose-your-own-adventure</h3></div>
+<p class="lead">The <strong>NGV Triennial</strong> returns with close to 200 works, opening on Pamela Rosenkranz's towering pink <em>Old Tree</em>.</p>
+<ul><li>The Guardian's read: packed, playful, occasionally overwhelming, and free.</li>
+<li>A blockbuster that behaves like a public square rather than a treasure house.</li></ul>
+<p class="src">Source: <a href="https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/11/ngv-triennial-2026-melbournes-blockbuster-show-is-a-packed-and-playful-choose-your-own-adventure" rel="noopener">The Guardian</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Richard Prince, vindicated by the group chat</h3></div>
+<p class="lead"><strong>Tell Me Everything</strong> at Museo Jumex in Mexico City spans the career: cowboys, jokes, appropriated photographs, all of it.</p>
+<ul><li>Observer argues the show feels unusually timely in an age of memes and remixes.</li>
+<li>The most litigated artist of his generation, now reading as a prophet.</li></ul>
+<p class="src">Source: <a href="https://observer.com/2026/12/art-review-richard-prince-tell-me-everything-is-on-view-at-museo-jumex/" rel="noopener">Observer</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Anadol turns two million NASA images into light</h3></div>
+<p class="lead"><strong>Machine Memoirs: Space</strong>, Refik Anadol's solo show at Centre Pompidou Hanwha in Seoul, is built from more than two million NASA images.</p>
+<ul><li>Hubble and other archives, turned into an installation of light and sound.</li>
+<li>The dataset is the material; the room is the instrument.</li></ul>
+<p class="src">Source: <a href="https://www.newsminimalist.com/articles/refik-anadol-turns-nasa-archives-into-immersive-art-at-centre-pompidou-hanwha-c7c37f8a" rel="noopener">News Minimalist</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Chintz, the fabric that started a fight</h3></div>
+<p class="lead">Antwerp's fashion museum MoMu has an exhibition on <strong>chintz</strong>: printed Indian cotton that crossed oceans, decorated European rooms and prompted a ban.</p>
+<ul><li>One of the earliest recorded cases of cultural appropriation, and of industrial espionage in reverse.</li>
+<li>The show traces the craft, the trade and the backlash.</li></ul>
+<p class="src">Source: <a href="https://airmail.news/issues/2026-12-12/printed-matter" rel="noopener">Air Mail</a></p>
+</article>
+</section>
+<section id="craft"><h2 class="cat">Craft</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>A hotel where every room was made by a woodcarver</h3></div>
+<p class="lead"><strong>Bed and Craft</strong>, in Inami, Toyama Prefecture, is seven suites across historic buildings, each created with a local craftsperson.</p>
+<ul><li>Above one bed: a carved baku, the mythological creature said to eat bad dreams.</li>
+<li>Guests can try the craft themselves during the stay.</li>
+<li>The town's carving tradition is the product, not the decoration.</li></ul>
+<p class="src">Source: <a href="https://luxedigest.org/edition-travel/ld-experiences/bed-and-craft-inami-a-japanese-hotel-shaped-by-local-woodcarvers/" rel="noopener">Luxe Digest</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Cherry bark, layered until it shines</h3></div>
+<p class="lead">In Kakunodate, a centre on a street of samurai houses is devoted to <strong>kabazaiku</strong>, the craft of wild cherry bark stripped and layered into tea caddies and boxes.</p>
+<ul><li>The pieces take on a deep lustre from handling, by design.</li>
+<li>The director wants visitors to compare bark types, shine and decoration side by side.</li>
+<li>A material that improves because it was touched daily for thirty years.</li></ul>
+<p class="src">Source: <a href="https://latitudedays.com/en/places/kakunodate/interview/kakunodate-kabazaiku-craft-center" rel="noopener">Latitude</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Van Cleef's Poetic Complications, up close</h3></div>
+<p class="lead">Hodinkee's photo report goes inside the <strong>Van Cleef &amp; Arpels</strong> workshops, where a serious mechanical movement shares a room with enamellers, engravers and stone setters.</p>
+<ul><li>The collection began in 2006 and has run on that collaboration since.</li>
+<li>The mechanism is the easy part; the hand that paints a sky on a dial is the cost.</li></ul>
+<p class="src">Source: <a href="https://www.hodinkee.com/articles/behind-the-poetic-complications-at-les-ateliers-horlogers-van-cleef-and-arpels" rel="noopener">Hodinkee</a></p>
+</article>
+</section>
+<section id="food"><h2 class="cat">Food &amp; Drink</h2>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>A single coffee, served as a tasting course</h3></div>
+<p class="lead"><strong>Koffee Mameya Kakeru</strong> in Kiyosumi-Shirakawa, Tokyo, serves one coffee as a seated course, the way a restaurant serves dinner.</p>
+<ul><li>Founder Eiichi Kunitomo on the format, the beans and where to drink in Tokyo.</li>
+<li>His line: conversation is another form of extraction.</li>
+<li>Ninety minutes on a glass of wine, four on a flat white: a failure of attention, not of time.</li></ul>
+<p class="src">Source: <a href="https://www.hotel-insiders.com/en/interview-with-eiichi-kunitomo-from-koffee-mameya-kakeru-turning-a-cup-of-coffee-into-a-seated-tasting-course" rel="noopener">Hotel Insiders</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Amsterdam pairs coffee with a hi-fi system</h3></div>
+<p class="lead">A Sense of Place treats <strong>coffee as gastronomy</strong> and pairs it with a custom sound system.</p>
+<ul><li>The menu changes every week.</li>
+<li>Pour-overs arrive in wine glasses; there is a smoked coffee built on an old fashioned.</li>
+<li>The sound is treated as part of the recipe.</li></ul>
+<p class="src">Source: <a href="https://amuse-media.com/en/drinks/sense-place-amsterdam-coffee-hifi" rel="noopener">AMUSE</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Wine, out of the tasting room and into the room</h3></div>
+<p class="lead">Two sommeliers, Gargi Kothari and Devati Mallick, run <strong>Viva La Vino</strong>, a travelling wine festival built around food, music and conversation.</p>
+<ul><li>Wine moved out of formal tasting rooms and into company.</li>
+<li>India's drinking culture is being reshaped by people who would rather host a dinner than a masterclass.</li></ul>
+<p class="src">Source: <a href="https://thepunchmagazine.com/culture/food-drinks/gargi-kothari-and-devati-mallick-on-how-viva-la-vino-is-changing-india-amp-rsquo-s-wine-culture" rel="noopener">The Punch Magazine</a></p>
+</article>
+</section>
+<section id="stage"><h2 class="cat">Stage</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>A Greek tragedy from a guitarist, a Nobel poet and an Icelander</h3></div>
+<p class="lead"><strong>Herakles Mad</strong> premieres at Theater Basel in May 2027: Bryce Dessner composing, Anne Carson writing, Ragnar Kjartansson co-directing with Benedikt von Peter.</p>
+<ul><li>Carson won this year's Nobel Prize in Literature; the source is her <em>H of H Playbook</em>, after Euripides.</li>
+<li>Robert Gleadow sings the title role, with Nicole Chevalier as Megara.</li>
+<li>A hero comes home and does the unthinkable, staged by three people who have never been polite about form.</li></ul>
+<p class="src">Source: <a href="https://operawire.com/theater-basel-to-world-premiere-herakles-mad/" rel="noopener">OperaWire</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Birmingham gets a new full-length ballet</h3></div>
+<p class="lead">Birmingham Royal Ballet will stage the <strong>world premiere</strong> of <em>The Maiden of Venice</em>, a new full-length work by director Carlos Acosta.</p>
+<ul><li>New evening-length ballets are rare enough that the announcement is the news.</li>
+<li>Acosta has spent his tenure making the company bigger than its own history.</li></ul>
+<p class="src">Source: <a href="https://www.greaterbirminghamchambers.com/resource/birmingham-royal-ballet-to-stage-world-premiere-of-carlos-acosta-s-the-maiden-of-venice.html" rel="noopener">Greater Birmingham Chambers</a></p>
+</article>
+</section>
+<section id="music"><h2 class="cat">Music</h2>
+<article class="story" id="s21">
+<div class="story-head"><span class="num">21</span><h3>NOON, by Skelton English</h3></div>
+<p class="lead">Richard Skelton and Lawrence English's collaboration <strong>NOON</strong> is built out of pauses as much as tone.</p>
+<ul><li>Melancholic, meditative, and demanding of complete attention.</li>
+<li>Two of the most patient men in ambient music, in the same room.</li></ul>
+<p class="src">Source: <a href="https://spectrumculture.com/2026/12/10/skelton-english-noon-review/" rel="noopener">Spectrum Culture</a></p>
+</article>
+<article class="story" id="s22">
+<div class="story-head"><span class="num">22</span><h3>Louise Sell records the place before the piano</h3></div>
+<p class="lead"><strong>Home</strong> is a neoclassical piano album written after seven years abroad, with field recordings from around Scotland woven into the pieces.</p>
+<ul><li>The landscape arrived first; the compositions answer it.</li>
+<li>A return-home record that went to the trouble of recording home.</li></ul>
+<p class="src">Source: <a href="https://www.obscuresound.com/2026/12/louise-sell-home/" rel="noopener">Obscure Sound</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public" rel="noopener">ArchDaily</a> &mdash; Guggenheim Abu Dhabi opens, twenty years late and worth it</li>
+<li><a href="https://monocle.com/affairs/urbanism/copenhagen-natural-history-museum-swimming/" rel="noopener">Monocle</a> &mdash; Copenhagen spends public money on two civic icons</li>
+<li><a href="https://www.bdcnetwork.com/building-sector-reports/cultural-facilities/museums/article/55424346/bjarke-ingels-group-designed-suzhou-museum-of-contemporary-art-features-12-pavilions-beneath-a-ribbon-like-roof" rel="noopener">BD+C</a> &mdash; Suzhou's new museum is a garden with a roof</li>
+<li><a href="https://www.domusweb.it/en/architecture/2026/12/10/buildings-architecture-opened-2026.html" rel="noopener">Domus</a> &mdash; The buildings that finally opened in 2026</li>
+<li><a href="https://mymodernmet.com/design-miami-wrap-up-2026/" rel="noopener">My Modern Met</a> &mdash; Design Miami closes on 'Unveiling'</li>
+<li><a href="https://visualatelier8.com/humans-since-1982-sabine-marcelis-clocks/" rel="noopener">Visual Atelier 8</a> &mdash; Three clocks that argue with the wall</li>
+<li><a href="https://monocle.com/culture/tate-britain-1990s-art-and-fashion/" rel="noopener">Monocle</a> &mdash; Tate Britain's nineties show is really about paper</li>
+<li><a href="https://www.thesaturdaypaper.com.au/culture/visual-art/2026/12/12/playful-traditional-murakamis-largest-show-arrives-agnsw" rel="noopener">The Saturday Paper</a> &mdash; Murakami's largest show yet, in Sydney</li>
+<li><a href="https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/11/ngv-triennial-2026-melbournes-blockbuster-show-is-a-packed-and-playful-choose-your-own-adventure" rel="noopener">The Guardian</a> &mdash; Melbourne's Triennial is a choose-your-own-adventure</li>
+<li><a href="https://observer.com/2026/12/art-review-richard-prince-tell-me-everything-is-on-view-at-museo-jumex/" rel="noopener">Observer</a> &mdash; Richard Prince, vindicated by the group chat</li>
+<li><a href="https://www.newsminimalist.com/articles/refik-anadol-turns-nasa-archives-into-immersive-art-at-centre-pompidou-hanwha-c7c37f8a" rel="noopener">News Minimalist</a> &mdash; Anadol turns two million NASA images into light</li>
+<li><a href="https://airmail.news/issues/2026-12-12/printed-matter" rel="noopener">Air Mail</a> &mdash; Chintz, the fabric that started a fight</li>
+<li><a href="https://luxedigest.org/edition-travel/ld-experiences/bed-and-craft-inami-a-japanese-hotel-shaped-by-local-woodcarvers/" rel="noopener">Luxe Digest</a> &mdash; A hotel where every room was made by a woodcarver</li>
+<li><a href="https://latitudedays.com/en/places/kakunodate/interview/kakunodate-kabazaiku-craft-center" rel="noopener">Latitude</a> &mdash; Cherry bark, layered until it shines</li>
+<li><a href="https://www.hodinkee.com/articles/behind-the-poetic-complications-at-les-ateliers-horlogers-van-cleef-and-arpels" rel="noopener">Hodinkee</a> &mdash; Van Cleef's Poetic Complications, up close</li>
+<li><a href="https://www.hotel-insiders.com/en/interview-with-eiichi-kunitomo-from-koffee-mameya-kakeru-turning-a-cup-of-coffee-into-a-seated-tasting-course" rel="noopener">Hotel Insiders</a> &mdash; A single coffee, served as a tasting course</li>
+<li><a href="https://amuse-media.com/en/drinks/sense-place-amsterdam-coffee-hifi" rel="noopener">AMUSE</a> &mdash; Amsterdam pairs coffee with a hi-fi system</li>
+<li><a href="https://thepunchmagazine.com/culture/food-drinks/gargi-kothari-and-devati-mallick-on-how-viva-la-vino-is-changing-india-amp-rsquo-s-wine-culture" rel="noopener">The Punch Magazine</a> &mdash; Wine, out of the tasting room and into the room</li>
+<li><a href="https://operawire.com/theater-basel-to-world-premiere-herakles-mad/" rel="noopener">OperaWire</a> &mdash; A Greek tragedy from a guitarist, a Nobel poet and an Icelander</li>
+<li><a href="https://www.greaterbirminghamchambers.com/resource/birmingham-royal-ballet-to-stage-world-premiere-of-carlos-acosta-s-the-maiden-of-venice.html" rel="noopener">Greater Birmingham Chambers</a> &mdash; Birmingham gets a new full-length ballet</li>
+<li><a href="https://spectrumculture.com/2026/12/10/skelton-english-noon-review/" rel="noopener">Spectrum Culture</a> &mdash; NOON, by Skelton English</li>
+<li><a href="https://www.obscuresound.com/2026/12/louise-sell-home/" rel="noopener">Obscure Sound</a> &mdash; Louise Sell records the place before the piano</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
+</main>
+<script>
+const root=document.documentElement,btn=document.getElementById('themeBtn');
+const saved=localStorage.getItem('edit-theme');
+if(saved) root.dataset.theme=saved;
+btn.textContent=root.dataset.theme==='dark'?'Light':'Dark';
+btn.onclick=()=>{const t=root.dataset.theme==='dark'?'':'dark';root.dataset.theme=t;localStorage.setItem('edit-theme',t);btn.textContent=t==='dark'?'Light':'Dark';};
+const a=document.getElementById('audio'),pb=document.getElementById('playBtn'),pf=document.getElementById('pfill'),pt=document.getElementById('ptime'),bar=document.getElementById('pbar');
+const fmt=s=>{s=Math.floor(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
+pb.onclick=()=>{a.paused?a.play():a.pause();};
+a.onplay=()=>pb.innerHTML='&#10073;&#10073;';
+a.onpause=()=>pb.innerHTML='&#9654;';
+a.ontimeupdate=()=>{if(a.duration){pf.style.width=(a.currentTime/a.duration*100)+'%';pt.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}};
+bar.onclick=e=>{const r=bar.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration;};
+</script>
+</body>
+</html>
