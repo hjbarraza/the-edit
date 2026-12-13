@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit — Sunday, December 13, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Sunday, December 13, 2026 — the culture edition: architecture, design, art, craft, food, travel, music, books.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; color:var(--fg); }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#architecture">Architecture</a><a href="#design">Design</a><a href="#art">Art</a><a href="#craft">Craft</a><a href="#food">Food</a><a href="#travel">Travel</a><a href="#music">Music</a><a href="#books">Books</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekend edition &middot; daily snapshot, not a live feed</p>
+<h1>Sunday, December 13, 2026</h1>
+<p class="dek">Memphis gets a museum worth the trip, India builds the largest one on earth, 24 seats inside a caviar shop, and three towns worth a train ride.</p>
+<p class="meta">22 stories &middot; the culture edition</p>
+
+  <div class="ptime" id="ptime">0:00 / 0:00</div>
+  <audio id="audio" src="none" preload="metadata"></audio>
+</div>
+<section id="architecture"><h2 class="cat">Architecture</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Memphis finally gets its monument</h3></div>
+<p class="lead">The Memphis Art Museum opened a <strong>$222 million</strong> campus by Herzog &amp; de Meuron: 123,500 square feet, more than double the space it had.</p>
+<ul><li>Mayor Paul Young, at the preview, paraphrasing John Hope Bryant: history does not feel like history while you are sitting in it.</li>
+<li>A city better known for what it lost now has a building worth the trip on its own.</li>
+<li>Pritzker-winning architects, a Southern city, and no talk of starchitecture.</li></ul>
+<p class="src">Source: <a href="https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011/" rel="noopener">ARTnews</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>India is building the largest museum on earth</h3></div>
+<p class="lead">The <strong>Yuge Yugeen Bharat Museum</strong> in Delhi opens its first phase in 2027, designed to tell 5,000 years in one continuous walk.</p>
+<ul><li>Architect Kulapat Yantrasast, whose recent work includes a wing of the Met and the Dib Bangkok.</li>
+<li>The claim is scale; the harder task is telling a civilisation's story without a colonial hand on the label.</li></ul>
+<p class="src">Source: <a href="https://www.bbc.com/travel/article/20261210-india-is-opening-the-worlds-largest-museum" rel="noopener">BBC Travel</a></p>
+</article>
+</section>
+<section id="design"><h2 class="cat">Design</h2>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Can design do more than serve commerce?</h3></div>
+<p class="lead">The Walker Art Center has opened <strong>Beyond Materialism</strong>, its first design triennial, and the premise is unusually blunt.</p>
+<ul><li>Design positioned as a tool for belonging, memory and agency rather than production and accumulation.</li>
+<li>A design triennial that is sceptical about things is a brave thing for a museum full of them.</li></ul>
+<p class="src">Source: <a href="https://www.worldarchidesign.com/article/walker-art-center-design-triennial-beyond-materialism" rel="noopener">World Archi Design</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>26 watch brands, one auction, $4 million</h3></div>
+<p class="lead"><strong>TimeForArt</strong>, the Swiss Institute's auction with Phillips, raised $4m from one-of-a-kind pieces made by 26 brands.</p>
+<ul><li>Top of the pile: Zenith's Defy Chronograph made with USM, mirror-polished dial, El Primero 400 inside.</li>
+<li>The money goes to contemporary art programmes, not to the brands' own foundations.</li></ul>
+<p class="src">Source: <a href="https://en.worldtempus.com/article/top-5/top-5-timeforart-watches-time-art-83900.html" rel="noopener">WorldTempus</a></p>
+</article>
+</section>
+<section id="art"><h2 class="cat">Art</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>The arithmetic behind a silhouette</h3></div>
+<p class="lead">The Palais Galliera has opened <strong>In Volume! Giving Body to Fashion</strong>, running to 17 October 2027, with more than 300 rarely shown works.</p>
+<ul><li>Patterns, fans and atelier tools: how flat cloth becomes a silhouette.</li>
+<li>Most fashion shows exhibit the miracle; this one exhibits the working.</li></ul>
+<p class="src">Source: <a href="https://www.arts-in-the-city.com/en/274505-exposition-en-volume-la-mode-sculptee-au-palais-galliera" rel="noopener">Arts in the City</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Adolescence, fashion and rebellion at the Grand Palais</h3></div>
+<p class="lead"><strong>GIRLS</strong> runs at the Grand Palais from 9 December to 21 March 2027.</p>
+<ul><li>The subject is the most photographed years of a life, described by the people living them rather than by the camera.</li>
+<li>A rare attempt to hand the lens over.</li></ul>
+<p class="src">Source: <a href="https://www.arts-in-the-city.com/en/274498-exposition-girls-adolescence-mode-rebellion-au-grand-palais" rel="noopener">Arts in the City</a></p>
+</article>
+</section>
+<section id="craft"><h2 class="cat">Craft</h2>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Clay that records every hesitation</h3></div>
+<p class="lead">Le Temps profiles the ceramicist <strong>Adrien Chevalley</strong>, who says he sees what he does as drawing.</p>
+<ul><li>His bas-relief figures run from a snail-soldier to something close to portraiture.</li>
+<li>Clay keeps a record of every uncertain movement of the hand, which is why the honest ones work in it.</li></ul>
+<p class="src">Source: <a href="https://www.letemps.ch/en/culture/arts/i-see-what-i-do-as-drawing-through-ceramics-adrien-chevalley-offers-a-different-perception-of-reality" rel="noopener">Le Temps</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Furniture that looks dredged from the sea floor</h3></div>
+<p class="lead"><strong>Mare Florum</strong> brings together the Parisian collective Uchronia, the Lefebvre &amp; Fils gallery and the ceramicist David Hicks: eleven stoneware pieces.</p>
+<ul><li>A table shaped like a flower, a chair with the roundness of an anemone, mirrors with pink petals.</li>
+<li>Furniture that looks grown rather than assembled is the oldest trick in the craft book and still the best one.</li></ul>
+<p class="src">Source: <a href="https://unidivers.fr/mare-florum-uchronia-mobilier-ceramique/" rel="noopener">Unidivers</a></p>
+</article>
+</section>
+<section id="food"><h2 class="cat">Food &amp; Drink</h2>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>24 seats inside a caviar boutique</h3></div>
+<p class="lead">Ryan Ratino, multi-Michelin-starred in Washington, opens <strong>Ode by Jont</strong> in West Hollywood on 19 December: 24 seats inside Petrossian.</p>
+<ul><li>His first West Coast restaurant, and a tasting counter rather than a dining room.</li>
+<li>The shop already knows more about one ingredient than any kitchen can.</li></ul>
+<p class="src">Source: <a href="https://www.hollywoodreporter.com/news/general-news/chef-ryan-ratino-ode-by-jont-west-coast-debut-1236775130/" rel="noopener">The Hollywood Reporter</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>A listening room with dinner attached</h3></div>
+<p class="lead"><strong>Bajo</strong> has opened in a basement on Blagden Alley in Washington: Spanish-Japanese cooking from a husband-and-wife team, vinyl instead of a playlist.</p>
+<ul><li>Chef Max Rivera and Sarah Montell's first project under their own group.</li>
+<li>The listening bar has quietly become the most interesting restaurant format going.</li></ul>
+<p class="src">Source: <a href="https://hoodline.com/2026/12/shaw-s-new-bajo-pairs-wagyu-by-the-ounce-with-vinyl-djs-and-a-listening-room/" rel="noopener">Hoodline</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Dinner as the first hour of a longer night</h3></div>
+<p class="lead"><strong>Sonico</strong> has opened in West Hollywood with a model that is becoming the house style there.</p>
+<ul><li>The meal is the opening act, not the whole event.</li>
+<li>Restaurants spent twenty years selling food and forgetting the evening.</li></ul>
+<p class="src">Source: <a href="https://la.eater.com/restaurant-openings/309221/sonico-restaurant-bar-west-hollywood-opening-nightlife" rel="noopener">Eater LA</a></p>
+</article>
+</section>
+<section id="travel"><h2 class="cat">Travel</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Takayama, the Japan most visitors skip</h3></div>
+<p class="lead">A 16th-century mountain town in the Hida region of Gifu: wooden merchant houses, morning markets, and cold that keeps the crowds honest.</p>
+<ul><li>The Independent takes the train up from the Alps route rather than the bullet-train blur.</li>
+<li>The Japanese Alps are the least discussed great landscape in the developed world.</li></ul>
+<p class="src">Source: <a href="https://www.independent.co.uk/travel/asia/japan/takayama-city-guide-japan-alps-mountains-b3099902.html" rel="noopener">The Independent</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Hot springs, 69 minutes from Shinagawa</h3></div>
+<p class="lead"><strong>Atami</strong> is 104.6 km down the coast, an hour and nine minutes on the Saphir Odoriko.</p>
+<ul><li>Onsen, sea views, and restaurants built for the view rather than the review.</li>
+<li>A hot-spring town that is easy to reach by train is the most Japanese of luxuries.</li></ul>
+<p class="src">Source: <a href="https://japanrailandtravel.com/itineraries/hot-springs-by-train-atami/" rel="noopener">Japan Rail &amp; Travel</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Padua, without the lagoon</h3></div>
+<p class="lead">Twenty-five minutes from Venice by train, for people who want Giotto's Scrovegni Chapel and a university town's cafes instead of a crowd.</p>
+<ul><li>Book the chapel first; everything else falls in behind it.</li>
+<li>A useful rule for any trip built around one room.</li></ul>
+<p class="src">Source: <a href="https://enjoythetrip.org/padua-travel-guide/" rel="noopener">Enjoy the Trip</a></p>
+</article>
+</section>
+<section id="music"><h2 class="cat">Music</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Flute, drums and mbira in a North Carolina wood</h3></div>
+<p class="lead"><strong>Written in the Universe</strong> is Nicole Mitchell and Joe Westerlund improvising on flute, drums, mbira and electronics.</p>
+<ul><li>Two musicians who have each spent decades being the most interesting person in the room.</li>
+<li>Recorded in a wood, with nobody listening.</li></ul>
+<p class="src">Source: <a href="https://www.hwaelmag.com/nicole-mitchell-joe-westerlund-written-in-the-universe/" rel="noopener">Hwael Mag</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>A pianist who leaves the piano</h3></div>
+<p class="lead">Pablo Held has made a record under his own name in which he puts the piano aside and works on synthesizers.</p>
+<ul><li>A crisis or a holiday, depending on the track.</li>
+<li>It sounds like the second.</li></ul>
+<p class="src">Source: <a href="https://www.thatericalper.com/2026/12/11/jazz-pianist-pablo-held-trades-his-piano-for-synthesizers-on-adventurous-new-album-pablo-held/" rel="noopener">That Eric Alper</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Robbie Bennett's Steloken</h3></div>
+<p class="lead">A solo album out on 11 December, reviewed as a tonic for winter, which is the highest compliment a December record can get.</p>
+<ul><li>The taste that gets suppressed in someone else's band finally gets an airing.</li>
+<li>Quiet, unhurried, and better for it.</li></ul>
+<p class="src">Source: <a href="https://www.thelineofbestfit.com/albums/robbie-bennett-finds-his-own-lane-with-steloken" rel="noopener">The Line of Best Fit</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>VIRID, from Michigan</h3></div>
+<p class="lead"><strong>So Many Versions of the Same Place</strong> puts jazz-informed percussion, experimental electronics and pop instincts in the same room.</p>
+<ul><li>The most interesting music now is made by people who never decided which shelf they belonged on.</li></ul>
+<p class="src">Source: <a href="https://www.obscuresound.com/2026/12/virid-so-many-versions-of-the-same-place/" rel="noopener">Obscure Sound</a></p>
+</article>
+</section>
+<section id="books"><h2 class="cat">Books</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>The small presses doing the publishing</h3></div>
+<p class="lead">The Guardian looks at the indie presses publishing the most exciting new writers: shoestring operations winning prizes, selling TV rights, getting books onto school curriculums.</p>
+<ul><li>The interesting part of publishing has moved to the smallest rooms in it.</li>
+<li>Roughly what happened to music, and to magazines before that.</li></ul>
+<p class="src">Source: <a href="https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers" rel="noopener">The Guardian</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>A playwright takes Book of the Year in Kyiv</h3></div>
+<p class="lead">The BBC Book of the Year award went to <strong>Natalka Vorozhbyt</strong> for a collection of plays.</p>
+<ul><li>One of the more closely watched literary prizes in Europe, decided in Kyiv.</li>
+<li>A playwright winning a book prize is a reminder of where the durable writing has been.</li></ul>
+<p class="src">Source: <a href="https://en.lb.ua/news/2026/12/11/53931_winners_announced_bbc_book_year.html" rel="noopener">LB.ua</a></p>
+</article>
+<article class="story" id="s21">
+<div class="story-head"><span class="num">21</span><h3>Eleven years on the same river</h3></div>
+<p class="lead">The 2026 <strong>Nature Writing Prize</strong> went to an essay about an echidna swimming past a man who had walked the same river for eleven years.</p>
+<ul><li>Eleven years of looking, and still something new in the water.</li>
+<li>The entire argument for walking the same route twice.</li></ul>
+<p class="src">Source: <a href="https://www.earthtoseanews.com/swimming-echidna/" rel="noopener">Earth to Sea</a></p>
+</article>
+</section>
+<section id="season"><h2 class="cat">Season</h2>
+<article class="story" id="s22">
+<div class="story-head"><span class="num">22</span><h3>Two Christmas markets worth the trip</h3></div>
+<p class="lead">The seasonal advice worth taking: <strong>Stockholm</strong> for the old-town stalls and the warm rooms behind them, and <strong>Le Bon March&eacute;</strong> in Paris, which treats the whole thing as a design commission.</p>
+<ul><li>The best markets are the ones where somebody has clearly said no to most of the applicants.</li></ul>
+<p class="src">Source: <a href="https://monocle.com/the-faster-lane/monocle-christmas-markets/" rel="noopener">Monocle</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011/" rel="noopener">ARTnews</a> &mdash; Memphis finally gets its monument</li>
+<li><a href="https://www.bbc.com/travel/article/20261210-india-is-opening-the-worlds-largest-museum" rel="noopener">BBC Travel</a> &mdash; India is building the largest museum on earth</li>
+<li><a href="https://www.worldarchidesign.com/article/walker-art-center-design-triennial-beyond-materialism" rel="noopener">World Archi Design</a> &mdash; Can design do more than serve commerce?</li>
+<li><a href="https://en.worldtempus.com/article/top-5/top-5-timeforart-watches-time-art-83900.html" rel="noopener">WorldTempus</a> &mdash; 26 watch brands, one auction, $4 million</li>
+<li><a href="https://www.arts-in-the-city.com/en/274505-exposition-en-volume-la-mode-sculptee-au-palais-galliera" rel="noopener">Arts in the City</a> &mdash; The arithmetic behind a silhouette</li>
+<li><a href="https://www.arts-in-the-city.com/en/274498-exposition-girls-adolescence-mode-rebellion-au-grand-palais" rel="noopener">Arts in the City</a> &mdash; Adolescence, fashion and rebellion at the Grand Palais</li>
+<li><a href="https://www.letemps.ch/en/culture/arts/i-see-what-i-do-as-drawing-through-ceramics-adrien-chevalley-offers-a-different-perception-of-reality" rel="noopener">Le Temps</a> &mdash; Clay that records every hesitation</li>
+<li><a href="https://unidivers.fr/mare-florum-uchronia-mobilier-ceramique/" rel="noopener">Unidivers</a> &mdash; Furniture that looks dredged from the sea floor</li>
+<li><a href="https://www.hollywoodreporter.com/news/general-news/chef-ryan-ratino-ode-by-jont-west-coast-debut-1236775130/" rel="noopener">The Hollywood Reporter</a> &mdash; 24 seats inside a caviar boutique</li>
+<li><a href="https://hoodline.com/2026/12/shaw-s-new-bajo-pairs-wagyu-by-the-ounce-with-vinyl-djs-and-a-listening-room/" rel="noopener">Hoodline</a> &mdash; A listening room with dinner attached</li>
+<li><a href="https://la.eater.com/restaurant-openings/309221/sonico-restaurant-bar-west-hollywood-opening-nightlife" rel="noopener">Eater LA</a> &mdash; Dinner as the first hour of a longer night</li>
+<li><a href="https://www.independent.co.uk/travel/asia/japan/takayama-city-guide-japan-alps-mountains-b3099902.html" rel="noopener">The Independent</a> &mdash; Takayama, the Japan most visitors skip</li>
+<li><a href="https://japanrailandtravel.com/itineraries/hot-springs-by-train-atami/" rel="noopener">Japan Rail &amp; Travel</a> &mdash; Hot springs, 69 minutes from Shinagawa</li>
+<li><a href="https://enjoythetrip.org/padua-travel-guide/" rel="noopener">Enjoy the Trip</a> &mdash; Padua, without the lagoon</li>
+<li><a href="https://www.hwaelmag.com/nicole-mitchell-joe-westerlund-written-in-the-universe/" rel="noopener">Hwael Mag</a> &mdash; Flute, drums and mbira in a North Carolina wood</li>
+<li><a href="https://www.thatericalper.com/2026/12/11/jazz-pianist-pablo-held-trades-his-piano-for-synthesizers-on-adventurous-new-album-pablo-held/" rel="noopener">That Eric Alper</a> &mdash; A pianist who leaves the piano</li>
+<li><a href="https://www.thelineofbestfit.com/albums/robbie-bennett-finds-his-own-lane-with-steloken" rel="noopener">The Line of Best Fit</a> &mdash; Robbie Bennett's Steloken</li>
+<li><a href="https://www.obscuresound.com/2026/12/virid-so-many-versions-of-the-same-place/" rel="noopener">Obscure Sound</a> &mdash; VIRID, from Michigan</li>
+<li><a href="https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers" rel="noopener">The Guardian</a> &mdash; The small presses doing the publishing</li>
+<li><a href="https://en.lb.ua/news/2026/12/11/53931_winners_announced_bbc_book_year.html" rel="noopener">LB.ua</a> &mdash; A playwright takes Book of the Year in Kyiv</li>
+<li><a href="https://www.earthtoseanews.com/swimming-echidna/" rel="noopener">Earth to Sea</a> &mdash; Eleven years on the same river</li>
+<li><a href="https://monocle.com/the-faster-lane/monocle-christmas-markets/" rel="noopener">Monocle</a> &mdash; Two Christmas markets worth the trip</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
+</main>
+<script>
+const root=document.documentElement,btn=document.getElementById('themeBtn');
+const saved=localStorage.getItem('edit-theme');
+if(saved) root.dataset.theme=saved;
+btn.textContent=root.dataset.theme==='dark'?'Light':'Dark';
+btn.onclick=()=>{const t=root.dataset.theme==='dark'?'':'dark';root.dataset.theme=t;localStorage.setItem('edit-theme',t);btn.textContent=t==='dark'?'Light':'Dark';};
+const a=document.getElementById('audio'),pb=document.getElementById('playBtn'),pf=document.getElementById('pfill'),pt=document.getElementById('ptime'),bar=document.getElementById('pbar');
+const fmt=s=>{s=Math.floor(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
+pb.onclick=()=>{a.paused?a.play():a.pause();};
+a.onplay=()=>pb.innerHTML='&#10073;&#10073;';
+a.onpause=()=>pb.innerHTML='&#9654;';
+a.ontimeupdate=()=>{if(a.duration){pf.style.width=(a.currentTime/a.duration*100)+'%';pt.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}};
+bar.onclick=e=>{const r=bar.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration;};
+</script>
+</body>
+</html>
