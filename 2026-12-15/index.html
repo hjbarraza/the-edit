@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit — Tuesday, December 15, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Tuesday, December 15, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#chips">Chips</a><a href="#ai">Models</a><a href="#security">Security</a><a href="#tools">Tools</a><a href="#space">Space</a><a href="#culture">Culture</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Tuesday, December 15, 2026</h1>
+<p class="dek">Banks slide into a bear market, a 9.8 that is already deploying ransomware, a world model for robot hands, and a telescope that looks at everything at once.</p>
+<p class="meta">20 stories</p>
+
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Stocks slip again, and banks are the tell</h3></div>
+<p class="lead">US stocks fell to start the week and Asian shares were lower overnight, with <strong>bonds climbing</strong> and investors still arguing about whether AI demand is real.</p>
+<ul><li>The KBW Bank Index has slid into a bear market, a signal that worries people more than any single earnings miss.</li>
+<li>Producer prices land today; the Fed's hawkish shift is still being priced.</li>
+<li>Banks and AI capital spending are the same trade in different jackets.</li></ul>
+<p class="src">Source: <a href="https://www.morningstar.com/news/dow-jones/202612146406/dow-jones-top-markets-headlines-at-3-pm-et-us-stocks-slip-to-start-the-week-world" rel="noopener">Morningstar</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Oracle is the honest scoreboard</h3></div>
+<p class="lead">Oracle reported, and the number that matters is the <strong>backlog</strong>: how much of the AI buildout is contracted rather than hoped for.</p>
+<ul><li>The one company whose results cannot be waved away as a platform story.</li>
+<li>The AI trade gets tested here first.</li></ul>
+<p class="src">Source: <a href="https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" rel="noopener">Yahoo Finance</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Perplexity at $35B, ClickHouse at $25B</h3></div>
+<p class="lead"><strong>Perplexity</strong> raised at a $35 billion valuation with Nvidia participating; <strong>ClickHouse</strong> raised $500 million at $25 billion led by Goldman Sachs.</p>
+<ul><li>Money is chasing the picks and shovels of the agent economy rather than the models.</li>
+<li>A database company and a search engine, both priced like frontier labs.</li></ul>
+<p class="src">Source: <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" rel="noopener">TechCrunch</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Rogo: $2B to $3.75B in eight months</h3></div>
+<p class="lead">The AI fintech raised <strong>$400 million</strong> at $3.75 billion, up from two billion in April.</p>
+<ul><li>The fastest valuations now sit in vertical software banks are finally allowed to buy.</li>
+<li>Not in models.</li></ul>
+<p class="src">Source: <a href="https://www.fintechfutures.com/venture-capital-funding/ai-fintech-rogo-hits-3-75bn-valuation-with-400m-series-e" rel="noopener">FinTech Futures</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>TSMC's Arizona number reaches $365 billion</h3></div>
+<p class="lead">TSMC has lifted its Arizona commitment to <strong>$365 billion</strong>, with the President visiting the site to applaud it.</p>
+<ul><li>Large enough to stop being an investment case.</li>
+<li>It is industrial policy with a share price.</li></ul>
+<p class="src">Source: <a href="https://azbigmedia.com/business/tsmc-boosts-arizona-investment-to-365-billion-as-trump-visits/" rel="noopener">AZ Big Media</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Nvidia puts $3.5B into MediaTek</h3></div>
+<p class="lead">Nvidia is investing <strong>$3.5 billion</strong> in MediaTek to develop chips for its ecosystem.</p>
+<ul><li>Nvidia has spent a decade being the company everyone buys from.</li>
+<li>It is now also the company everyone is partly owned by.</li></ul>
+<p class="src">Source: <a href="https://www.akm.ru/eng/news/nvidia-invests-3-5-billion-in-taiwanese-chipmaker-mediatek-/" rel="noopener">AK&amp;M</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Samsung buys, SK builds</h3></div>
+<p class="lead">The AI rivalry is spreading beyond memory: Samsung is buying while SK Hynix builds, Samsung is also putting <strong>$1 billion</strong> into US AI infrastructure, and Ardian raised &euro;1 billion for a semiconductor fund.</p>
+<ul><li>When memory makers behave like conglomerates and private equity arrives, a cycle is nearer its middle than its beginning.</li></ul>
+<p class="src">Source: <a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202612150003" rel="noopener">KED Global</a></p>
+</article>
+</section>
+<section id="ai"><h2 class="cat">AI Models</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Mochi 2, a world model for robot hands</h3></div>
+<p class="lead"><strong>Genmo</strong> released Mochi 2, a 45-billion-parameter world model built for robot control.</p>
+<ul><li>A world model learns how the physical world behaves and predicts it.</li>
+<li>The difference between a robot that reacts and one that anticipates.</li></ul>
+<p class="src">Source: <a href="https://huggingnews.com/ai/genmo-launches-45b-parameter-mochi-2-world-model-for-robot-control-94df1b94" rel="noopener">HuggingNews</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Flint: a 40B coding model built by an automated researcher</h3></div>
+<p class="lead"><strong>Recursive</strong> released Flint, a 40B mixture of experts coding model that runs locally, built in four months by the company's own automated research system.</p>
+<ul><li>The claim is about the process, not the model.</li>
+<li>That is the part worth watching.</li></ul>
+<p class="src">Source: <a href="https://agihunt.info/en/p/1a15f51379e2cfeb4c8b30ab335" rel="noopener">AGI Hunt</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>A new lab: Ricursive and Ripple 65B</h3></div>
+<p class="lead">Ricursive Intelligence has published a preview of <strong>Ripple</strong>, a 65-billion-parameter model.</p>
+<ul><li>A 65B release from a lab nobody has heard of is now a Tuesday, not an event.</li>
+<li>The frontier has become crowded.</li></ul>
+<p class="src">Source: <a href="https://krakowiak.eu/frontier-labs/ricursive" rel="noopener">Krakowiak</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>NemesIIS is now a ransomware delivery service</h3></div>
+<p class="lead">The flaw in Microsoft's ASP.NET framework, <strong>CVE-2026-142748</strong>, carries a severity of 9.8 and is being hammered: at least 80 US government servers breached, one tally puts it at 96 organisations.</p>
+<ul><li>Hits include NASA, the Department of Energy and the Patent Office.</li>
+<li>Ransomware crews are now using it to deploy payloads.</li>
+<li>Kaspersky says automated attacks hit more than 1,000 organisations worldwide within hours of the patch.</li></ul>
+<p class="src">Source: <a href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/" rel="noopener">SecurityWeek</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Etherscan confirms it was breached</h3></div>
+<p class="lead">Etherscan disclosed that some servers were breached via <strong>NemesIIS</strong> and a second IIS flaw, IIS2Bleed.</p>
+<ul><li>The chain is fine; the website you read it on is not.</li>
+<li>A reminder for anyone holding keys.</li></ul>
+<p class="src">Source: <a href="https://dfirwire.com/articles/etherscan-confirms-server-breach-via-asp-net-and-iis-flaws" rel="noopener">DFIR Wire</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>A critical Vite flaw was exploited before its CVE existed</h3></div>
+<p class="lead">CVE-2026-140097 lets unauthenticated attackers achieve <strong>remote code execution</strong> in Vite, the build tool under a very large share of modern JavaScript projects.</p>
+<ul><li>Exploited before the CVE was published.</li>
+<li>The supply chain is a dependency file, and someone is reading yours.</li></ul>
+<p class="src">Source: <a href="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/" rel="noopener">SecurityWeek</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Britain and the alleged Russian attack on its energy grid</h3></div>
+<p class="lead">The question of the day: how should the UK respond to an alleged <strong>Russian cyberattack</strong> on its energy infrastructure?</p>
+<ul><li>Attribution without consequence is a press release.</li>
+<li>The consequence has to be something other than another advisory.</li></ul>
+<p class="src">Source: <a href="https://monocle.com/radio/shows/the-monocle-daily/3424/" rel="noopener">Monocle</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">AI Tools &amp; Open Source</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Haystack 3.6 gives agents budgets and a way out</h3></div>
+<p class="lead"><strong>Haystack v3.6.0</strong> adds spend budgets and fallback answers for agents: a cap on what an agent can use, and a backup when the model will not answer.</p>
+<ul><li>The least glamorous release of the week.</li>
+<li>Probably the most useful: production agents need both.</li></ul>
+<p class="src">Source: <a href="https://feynmain.com/article/haystack-v3-6-0" rel="noopener">FeynmAIn</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>The OpenAI Agents SDK reaches 1.0-alpha</h3></div>
+<p class="lead">The <strong>OpenAI Agents SDK</strong> shipped v1.0.0-alpha.7, with the API settling down.</p>
+<ul><li>An SDK reaching 1.0 is the industry saying the experiment is over.</li>
+<li>The maintenance begins.</li></ul>
+<p class="src">Source: <a href="https://newreleases.io/project/github/openai/openai-agents-python/release/v1.0.0-alpha.7" rel="noopener">NewReleases</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Roman launches</h3></div>
+<p class="lead">NASA's <strong>Nancy Grace Roman Space Telescope</strong> has launched: built to survey huge swathes of sky at once, hunting dark energy and catching transients other instruments miss.</p>
+<ul><li>The telescope that finds what nobody was looking for is the one that earns its budget.</li></ul>
+<p class="src">Source: <a href="https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/" rel="noopener">NASA</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Three constellations and a capsule in one week</h3></div>
+<p class="lead">A busy launch week: <strong>SatNet</strong>, more Starlink, and Amazon's <strong>Leo</strong> constellation all scheduled, with NASA taking media accreditation for Boeing's Starliner.</p>
+<ul><li>Orbit has become infrastructure rather than exploration.</li></ul>
+<p class="src">Source: <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" rel="noopener">NASASpaceflight</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>What the year of summits actually achieved</h3></div>
+<p class="lead">Monocle's question: <strong>style versus substance</strong> across this year's calendar of global summits.</p>
+<ul><li>Summits are now mostly a way for governments to signal that they still exist.</li>
+<li>The ones that produce anything are the ones nobody flies to.</li></ul>
+<p class="src">Source: <a href="https://monocle.com/radio/shows/the-briefing/3968/" rel="noopener">Monocle</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>The quiet window</h3></div>
+<p class="lead">A seasonal note: the shops worth visiting this month have mostly declined to shout, and the windows have got quieter rather than bigger.</p>
+<ul><li>Scarcity of attention is doing what scarcity of stock used to do.</li>
+<li>Taste is the only thing left that cannot be discounted.</li></ul>
+<p class="src">Source: <a href="https://hjbarraza.github.io/the-edit/2026-12-15/" rel="noopener">The Edit</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.morningstar.com/news/dow-jones/202612146406/dow-jones-top-markets-headlines-at-3-pm-et-us-stocks-slip-to-start-the-week-world" rel="noopener">Morningstar</a> &mdash; Stocks slip again, and banks are the tell</li>
+<li><a href="https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" rel="noopener">Yahoo Finance</a> &mdash; Oracle is the honest scoreboard</li>
+<li><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" rel="noopener">TechCrunch</a> &mdash; Perplexity at $35B, ClickHouse at $25B</li>
+<li><a href="https://www.fintechfutures.com/venture-capital-funding/ai-fintech-rogo-hits-3-75bn-valuation-with-400m-series-e" rel="noopener">FinTech Futures</a> &mdash; Rogo: $2B to $3.75B in eight months</li>
+<li><a href="https://azbigmedia.com/business/tsmc-boosts-arizona-investment-to-365-billion-as-trump-visits/" rel="noopener">AZ Big Media</a> &mdash; TSMC's Arizona number reaches $365 billion</li>
+<li><a href="https://www.akm.ru/eng/news/nvidia-invests-3-5-billion-in-taiwanese-chipmaker-mediatek-/" rel="noopener">AK&amp;M</a> &mdash; Nvidia puts $3.5B into MediaTek</li>
+<li><a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202612150003" rel="noopener">KED Global</a> &mdash; Samsung buys, SK builds</li>
+<li><a href="https://huggingnews.com/ai/genmo-launches-45b-parameter-mochi-2-world-model-for-robot-control-94df1b94" rel="noopener">HuggingNews</a> &mdash; Mochi 2, a world model for robot hands</li>
+<li><a href="https://agihunt.info/en/p/1a15f51379e2cfeb4c8b30ab335" rel="noopener">AGI Hunt</a> &mdash; Flint: a 40B coding model built by an automated researcher</li>
+<li><a href="https://krakowiak.eu/frontier-labs/ricursive" rel="noopener">Krakowiak</a> &mdash; A new lab: Ricursive and Ripple 65B</li>
+<li><a href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/" rel="noopener">SecurityWeek</a> &mdash; NemesIIS is now a ransomware delivery service</li>
+<li><a href="https://dfirwire.com/articles/etherscan-confirms-server-breach-via-asp-net-and-iis-flaws" rel="noopener">DFIR Wire</a> &mdash; Etherscan confirms it was breached</li>
+<li><a href="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/" rel="noopener">SecurityWeek</a> &mdash; A critical Vite flaw was exploited before its CVE existed</li>
+<li><a href="https://monocle.com/radio/shows/the-monocle-daily/3424/" rel="noopener">Monocle</a> &mdash; Britain and the alleged Russian attack on its energy grid</li>
+<li><a href="https://feynmain.com/article/haystack-v3-6-0" rel="noopener">FeynmAIn</a> &mdash; Haystack 3.6 gives agents budgets and a way out</li>
+<li><a href="https://newreleases.io/project/github/openai/openai-agents-python/release/v1.0.0-alpha.7" rel="noopener">NewReleases</a> &mdash; The OpenAI Agents SDK reaches 1.0-alpha</li>
+<li><a href="https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/" rel="noopener">NASA</a> &mdash; Roman launches</li>
+<li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" rel="noopener">NASASpaceflight</a> &mdash; Three constellations and a capsule in one week</li>
+<li><a href="https://monocle.com/radio/shows/the-briefing/3968/" rel="noopener">Monocle</a> &mdash; What the year of summits actually achieved</li>
+<li><a href="https://hjbarraza.github.io/the-edit/2026-12-15/" rel="noopener">The Edit</a> &mdash; The quiet window</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
+</main>
+<script>
+const root=document.documentElement,btn=document.getElementById('themeBtn');
+const saved=localStorage.getItem('edit-theme');
+if(saved) root.dataset.theme=saved;
+btn.textContent=root.dataset.theme==='dark'?'Light':'Dark';
+btn.onclick=()=>{const t=root.dataset.theme==='dark'?'':'dark';root.dataset.theme=t;localStorage.setItem('edit-theme',t);btn.textContent=t==='dark'?'Light':'Dark';};
+const a=document.getElementById('audio'),pb=document.getElementById('playBtn'),pf=document.getElementById('pfill'),pt=document.getElementById('ptime'),bar=document.getElementById('pbar');
+if(a&&pb){const fmt=s=>{s=Math.floor(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
+pb.onclick=()=>{a.paused?a.play():a.pause();};
+a.onplay=()=>pb.innerHTML='&#10073;&#10073;';
+a.onpause=()=>pb.innerHTML='&#9654;';
+a.ontimeupdate=()=>{if(a.duration){pf.style.width=(a.currentTime/a.duration*100)+'%';pt.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}};
+bar.onclick=e=>{const r=bar.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration;};}
+</script>
+</body>
+</html>
