@@ -55,8 +55,13 @@ footer ol a { color:var(--accent); }
 <p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
 <h1>Tuesday, December 15, 2026</h1>
 <p class="dek">Banks slide into a bear market, a 9.8 that is already deploying ransomware, a world model for robot hands, and a telescope that looks at everything at once.</p>
-<p class="meta">20 stories</p>
-
+<p class="meta">20 stories &middot; 10:20 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 10:20</div>
+  <audio id="audio" src="./3-edit-audio.mp3" preload="metadata"></audio>
+</div>
 <section id="business"><h2 class="cat">Business &amp; Markets</h2>
 <article class="story featured" id="s1">
 <div class="story-head"><span class="num">01</span><h3>Stocks slip again, and banks are the tell</h3></div>
