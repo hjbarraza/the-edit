@@ -1,164 +1,226 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Edit &middot; 17 December 2026</title>
-<meta name="description" content="The Edit, 17 December 2026. Business, chips, AI, security, space.">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Thursday, December 17, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Thursday, December 17, 2026 — markets, chips, AI models, security, space, culture.">
 <style>
-:root{--bg:#f6f4ef;--fg:#17161a;--muted:#6d6a63;--card:#fffdf9;--line:#e2ded4;--accent:#2b4acb;--accent2:#c7352b}
-html[data-theme="dark"]{--bg:#101014;--fg:#ecebe6;--muted:#9a978f;--card:#191920;--line:#2a2a33;--accent:#7d92ff;--accent2:#ff6b5e}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font:17px/1.55 Georgia,'Times New Roman',serif}
-.topbar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;padding:.55rem 1rem}
-.brand{font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.brand span{color:var(--accent2)}
-.topbar nav{margin-left:auto;display:flex;gap:.9rem;font:600 .72rem -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;flex-wrap:wrap}
-.topbar nav a{color:var(--muted);text-decoration:none}.topbar nav a:hover{color:var(--accent)}
-#themeBtn{background:none;border:1px solid var(--line);border-radius:999px;color:var(--fg);padding:.3rem .7rem;font:600 .72rem -apple-system,Helvetica,Arial,sans-serif;cursor:pointer}
-.wrap{max-width:760px;margin:0 auto;padding:1.2rem 1rem 4rem}
-.kicker{font:700 .72rem -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);margin:.8rem 0 .4rem}
-h1{font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif;letter-spacing:-.02em}
-.dek{color:var(--muted);margin:.6rem 0 1rem;font-size:1.02rem}
-.meta{font:600 .75rem -apple-system,Helvetica,Arial,sans-serif;color:var(--muted);letter-spacing:.04em;margin-bottom:1.4rem}
-.player{position:sticky;top:52px;z-index:40;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;display:flex;align-items:center;gap:.9rem;margin-bottom:2rem}
-#playBtn{width:44px;height:44px;border-radius:50%;border:none;background:var(--accent);color:#fff;font-size:1rem;cursor:pointer;flex:none}
-.pbar{flex:1;height:6px;background:var(--line);border-radius:3px;cursor:pointer;position:relative}
-.pfill{position:absolute;inset:0 auto 0 0;width:0;background:var(--accent);border-radius:3px}
-.ptime{font:600 .72rem -apple-system,Helvetica,Arial,sans-serif;color:var(--muted);min-width:86px;text-align:right}
-h2.cat{font:800 .85rem -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);border-top:3px solid var(--fg);padding-top:.7rem;margin:2.2rem 0 1rem}
-.story{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:1rem}
-.story.featured{border-color:var(--accent)}
-.story-head{display:flex;gap:.7rem;align-items:baseline}
-.num{font:800 .8rem -apple-system,Helvetica,Arial,sans-serif;color:var(--accent2)}
-h3{font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif;letter-spacing:-.01em}
-.lead{margin:.55rem 0 .5rem}.story ul{margin:0 0 .5rem 1.1rem}.story li{margin:.18rem 0}
-.src{font:600 .72rem -apple-system,Helvetica,Arial,sans-serif;color:var(--muted)}.src a{color:var(--accent)}
-footer{margin-top:2.5rem}footer ol{margin-left:1.2rem;font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif}footer ol a{color:var(--accent)}
-.colophon{font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif;color:var(--muted);margin-top:1.5rem}
-@media (max-width:480px){.player{top:96px}.ptime{min-width:70px}}
-</style></head><body>
-<div class="topbar"><div class="brand">The <span>Edit</span></div><nav><a href="/the-edit/">Archive</a><a href="#listen">Listen</a><a href="#sources">Sources</a></nav><button id="themeBtn">Dark</button></div>
-<div class="wrap">
-<div class="kicker">Thursday, 17 December 2026</div>
-<h1>The rally that saved the year</h1>
-<p class="dek">Twenty stories. Markets, chips, models, ransomware, and a double catch on Sunday.</p>
-<div class="meta">20 items &middot; 10:11 &middot; read by Sadachbia</div>
-<div class="player" id="listen"><button id="playBtn">&#9654;</button><div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div><div class="ptime" id="ptime">0:00 / 10:11</div></div>
-<audio id="audio" preload="metadata" src="edit-audio.mp3"></audio>
-<h2 class="cat" id="business">Business &amp; Markets</h2>
-<article class="story featured"><div class="story-head"><span class="num">01</span><h3>The rally that saved the year</h3></div>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#chips">Chips</a><a href="#ai">Models</a><a href="#security">Security</a><a href="#tools">Tools</a><a href="#space">Space</a><a href="#culture">Culture</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Thursday, December 17, 2026</h1>
+<p class="dek">A rally that saved the year, three chipmakers writing nine-figure checks in one week, and an open model trained to work as a team.</p>
+<p class="meta">20 stories &middot; 10:11 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 10:11</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>The rally that saved the year</h3></div>
 <p class="lead">US stocks rallied on tech and futures were higher again overnight, with the <strong>S&amp;P 500 fighting to hold its 2026 gains</strong> after last week's rout.</p>
 <ul><li>Micron surged on an $8.5 billion agreement and did most of the work.</li><li>One memory maker's order book is now the difference between a good year and a flat one for the index.</li></ul>
-<div class="src">Reuters &middot; <a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">02</span><h3>Asia buys the AI trade back</h3></div>
+<p class="src">Source: <a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" rel="noopener">Reuters</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Asia buys the AI trade back</h3></div>
 <p class="lead">Asian shares rose as <strong>AI optimism rebuilt itself</strong>, and oil gained.</p>
 <ul><li>The same investors who priced in the end of the buildout last week bought it back this week.</li><li>The only thing that changed was the calendar.</li></ul>
-<div class="src">Economic Times &middot; <a href="https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">03</span><h3>Micron's $8.5 billion order</h3></div>
+<p class="src">Source: <a href="https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms" rel="noopener">Economic Times</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Micron's $8.5 billion order</h3></div>
 <p class="lead">Micron signed the <strong>largest single agreement in its history</strong>, at the end of a year in which memory went from commodity to constraint.</p>
 <ul><li>Memory is the least glamorous part of AI and the only part that has sold out.</li></ul>
-<div class="src">Reuters &middot; <a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">04</span><h3>The EU and India sign the mother of all deals</h3></div>
+<p class="src">Source: <a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" rel="noopener">Reuters</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>The EU and India sign the mother of all deals</h3></div>
 <p class="lead">The EU and India signed a trade agreement that would <strong>lower or scrap tariffs</strong> across most goods; it still needs European Parliament consent.</p>
 <ul><li>Two awkward negotiating partners agreed on something.</li><li>The interesting question is what China does with the answer.</li></ul>
-<div class="src">Dow Jones / Morningstar &middot; <a href="https://www.morningstar.com/news/dow-jones/202612169979/dow-jones-top-markets-headlines-at-11-pm-et-asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-wall" target="_blank" rel="noopener">source</a></div></article>
-<h2 class="cat" id="chips">Chips &amp; Industry</h2>
-<article class="story"><div class="story-head"><span class="num">05</span><h3>Samsung goes to $133 billion in Texas</h3></div>
+<p class="src">Source: <a href="https://www.morningstar.com/news/dow-jones/202612169979/dow-jones-top-markets-headlines-at-11-pm-et-asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-wall" rel="noopener">Dow Jones / Morningstar</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Samsung goes to $133 billion in Texas</h3></div>
 <p class="lead">Samsung will lift its Texas investment from <strong>$37 billion to $133 billion</strong> and build three more fabs.</p>
 <ul><li>Not a supply chain decision; a bet that Washington keeps paying for the privilege of hosting it.</li></ul>
-<div class="src">Samsung &middot; <a href="https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">06</span><h3>TSMC puts $22.6 billion into Brazos County</h3></div>
+<p class="src">Source: <a href="https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/" rel="noopener">Samsung</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>TSMC puts $22.6 billion into Brazos County</h3></div>
 <p class="lead">TSMC has committed <strong>$22.6 billion</strong> to a manufacturing campus in Brazos County, Texas.</p>
 <ul><li>Two of the three biggest chipmakers announced Texas expansions in the same week.</li><li>Either coordination or the same consultant.</li></ul>
-<div class="src">Data Centre Dynamics &middot; <a href="https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">07</span><h3>Merry Chipmas</h3></div>
+<p class="src">Source: <a href="https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/" rel="noopener">Data Centre Dynamics</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Merry Chipmas</h3></div>
 <p class="lead">TSMC, Samsung and Micron closed the year with <strong>American investments announced within days</strong> of each other, and the industry association applauding all of it.</p>
 <ul><li>The chip cycle and the political cycle have synchronised.</li><li>Neither wants to be the one that blinks.</li></ul>
-<div class="src">The Register &middot; <a href="https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155" target="_blank" rel="noopener">source</a></div></article>
-<h2 class="cat" id="ai">AI &amp; Models</h2>
-<article class="story"><div class="story-head"><span class="num">08</span><h3>Hydra 1 Flash: open weights trained to work as a team</h3></div>
+<p class="src">Source: <a href="https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155" rel="noopener">The Register</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Hydra 1 Flash: open weights trained to work as a team</h3></div>
 <p class="lead">Perplexity released <strong>Hydra 1 Flash</strong>: 321B parameters, 8 of 288 experts active per token, post-trained from GLM-5.3-Flash, MIT licence.</p>
 <ul><li>Peers share the same weights, run searches and code in a sandbox, and coordinate over a message board, with no supervision on what they say to each other.</li><li>On Perplexity's own WANDR benchmark it beats GLM-5.3-Flash by 35+ points, and four peers lift the score from 65.5 to 80.6.</li><li>Caveats: the numbers are Perplexity's, not reproduced; and open weights you cannot self-host are a licence, not a product.</li></ul>
-<div class="src">Hugging Face &middot; <a href="https://huggingface.co/perplexity-ai/hydra-1-flash" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">09</span><h3>Physical Intelligence's pi-1 generalises across robots</h3></div>
+<p class="src">Source: <a href="https://huggingface.co/perplexity-ai/hydra-1-flash" rel="noopener">Hugging Face</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Physical Intelligence's pi-1 generalises across robots</h3></div>
 <p class="lead">Physical Intelligence released an <strong>8B model, pi-1</strong>, that generalises to robot platforms it was not trained on, after raising $1.5 billion.</p>
 <ul><li>Generalisation across hardware is what turns a demo into a product.</li></ul>
-<div class="src">SiliconANGLE &middot; <a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">10</span><h3>Baidu open-sources ERNIE 5.5 Flash Base</h3></div>
+<p class="src">Source: <a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/" rel="noopener">SiliconANGLE</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Baidu open-sources ERNIE 5.5 Flash Base</h3></div>
 <p class="lead">Baidu has officially <strong>open-sourced ERNIE 5.5 Flash Base</strong>.</p>
 <ul><li>The Chinese open-weight releases keep coming at a pace that makes the American labs look cautious.</li><li>The licence is doing the work a sales team used to do.</li></ul>
-<div class="src">GMT Eight &middot; <a href="https://gmteight.com/flash/detail/1594611" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">11</span><h3>Sabi's Noema-1.5</h3></div>
+<p class="src">Source: <a href="https://gmteight.com/flash/detail/1594611" rel="noopener">GMT Eight</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Sabi's Noema-1.5</h3></div>
 <p class="lead">Sabi released <strong>Noema-1.5</strong>, a frontier model aimed at production workloads.</p>
 <ul><li>Another lab shipping a model with a version number and no drama.</li><li>That is now the normal way for a model to arrive.</li></ul>
-<div class="src">Sabi &middot; <a href="https://www.sabi.ai/noema-1-5" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">12</span><h3>Sage-Decision-1.5-2B: a small model for hard calls</h3></div>
+<p class="src">Source: <a href="https://www.sabi.ai/noema-1-5" rel="noopener">Sabi</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Sage-Decision-1.5-2B: a small model for hard calls</h3></div>
 <p class="lead">Sage released <strong>Sage-Decision-1.5-2B</strong>, a 2B model specialised for decision tasks.</p>
 <ul><li>Two billion parameters for judgement, which is a claim worth watching.</li></ul>
-<div class="src">Hugging Face &middot; <a href="https://huggingface.co/sagea/decision-1.5-2b" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">13</span><h3>Google ships ADK for Java 2.0</h3></div>
+<p class="src">Source: <a href="https://huggingface.co/sagea/decision-1.5-2b" rel="noopener">Hugging Face</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">AI Tools &amp; Open Source</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Google ships ADK for Java 2.0</h3></div>
 <p class="lead">Google released <strong>Agent Development Kit for Java 2.0</strong>, with a dev UI, live telemetry and multi-agent patterns.</p>
 <ul><li>Agent frameworks are consolidating around whichever vendor the enterprise already pays.</li></ul>
-<div class="src">Google &middot; <a href="https://developers.googleblog.com/announcing-adk-for-java-20/" target="_blank" rel="noopener">source</a></div></article>
-<h2 class="cat" id="security">Security</h2>
-<article class="story"><div class="story-head"><span class="num">14</span><h3>Ransomware in 57 seconds</h3></div>
+<p class="src">Source: <a href="https://developers.googleblog.com/announcing-adk-for-java-20/" rel="noopener">Google</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Ransomware in 57 seconds</h3></div>
 <p class="lead">Researchers found a ransomware group using the <strong>NemesIIS backdoor</strong> to go from initial access to encryption in 57 seconds.</p>
 <ul><li>Fifty-seven seconds is not an intrusion; it is a demolition.</li><li>Backups that restore in an hour are the only defence that matches that clock.</li></ul>
-<div class="src">BleepingComputer &middot; <a href="https://www.bleepingcomputer.com/news/security/nemesiis-backdoor-lets-ransomware-gang-encrypt-servers-in-57-seconds/" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">15</span><h3>Cyera raises $1 billion</h3></div>
+<p class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/nemesiis-backdoor-lets-ransomware-gang-encrypt-servers-in-57-seconds/" rel="noopener">BleepingComputer</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Cyera raises $1 billion</h3></div>
 <p class="lead">Cyera raised <strong>$1 billion</strong> for AI-driven data security at a $12 billion valuation.</p>
 <ul><li>Data security is where the money went this year, because nobody can say where their data actually is.</li></ul>
-<div class="src">Calcalist &middot; <a href="https://www.calcalistech.com/ctechnews/article/rjk11o0111ge" target="_blank" rel="noopener">source</a></div></article>
-<h2 class="cat" id="space">Space</h2>
-<article class="story"><div class="story-head"><span class="num">16</span><h3>Starship Flight 16 will try a double catch</h3></div>
+<p class="src">Source: <a href="https://www.calcalistech.com/ctechnews/article/rjk11o0111ge" rel="noopener">Calcalist</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Starship Flight 16 will try a double catch</h3></div>
 <p class="lead">SpaceX plans <strong>Flight 16 for December 20</strong>, attempting to catch both Ship and Booster.</p>
 <ul><li>Two catches in one flight, which a year ago sounded like a wish.</li></ul>
-<div class="src">NextBigFuture &middot; <a href="https://www.nextbigfuture.com/2026/12/spacex-starship-flight-16-will-try-to-catch-both-ship-and-booster-on-december-20.html" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">17</span><h3>Booster 24 heads for Florida</h3></div>
+<p class="src">Source: <a href="https://www.nextbigfuture.com/2026/12/spacex-starship-flight-16-will-try-to-catch-both-ship-and-booster-on-december-20.html" rel="noopener">NextBigFuture</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Booster 24 heads for Florida</h3></div>
 <p class="lead">A <strong>Booster 24</strong> pathfinder is being moved to Florida, evidence of Starship work on a second coast.</p>
 <ul><li>Cape Canaveral and Boca Chica, one programme.</li></ul>
-<div class="src">NextBigFuture &middot; <a href="https://www.nextbigfuture.com/2026/12/booster-24-pathfinder-is-heading-to-florida.html" target="_blank" rel="noopener">source</a></div></article>
-<h2 class="cat" id="ideas">Ideas</h2>
-<article class="story"><div class="story-head"><span class="num">18</span><h3>Automation and judgement</h3></div>
+<p class="src">Source: <a href="https://www.nextbigfuture.com/2026/12/booster-24-pathfinder-is-heading-to-florida.html" rel="noopener">NextBigFuture</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Automation and judgement</h3></div>
 <p class="lead">A research note argues that the gains from automation depend on <strong>where human judgement enters</strong>, not on how much of the task is automated.</p>
 <ul><li>Which is why the useful question about any agent is who signs off, not what it can do.</li></ul>
-<div class="src">arXiv &middot; <a href="https://arxiv.org/abs/2512.14463" target="_blank" rel="noopener">source</a></div></article>
-<h2 class="cat" id="world">World</h2>
-<article class="story"><div class="story-head"><span class="num">19</span><h3>Reporting from Kyiv in wartime</h3></div>
+<p class="src">Source: <a href="https://arxiv.org/abs/2512.14463" rel="noopener">arXiv</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Reporting from Kyiv in wartime</h3></div>
 <p class="lead">A correspondent's account of <strong>reporting from Kyiv</strong> describes how the press corps works through blackouts and strikes.</p>
 <ul><li>Worth reading for the logistics, which are the story.</li></ul>
-<div class="src">The New Yorker &middot; <a href="https://www.newyorker.com/news/dispatch/the-kyiv-press-corps-in-wartime" target="_blank" rel="noopener">source</a></div></article>
-<article class="story"><div class="story-head"><span class="num">20</span><h3>Mike Waltz named press secretary</h3></div>
+<p class="src">Source: <a href="https://www.newyorker.com/news/dispatch/the-kyiv-press-corps-in-wartime" rel="noopener">The New Yorker</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Mike Waltz named press secretary</h3></div>
 <p class="lead">Mike Waltz was named <strong>White House press secretary</strong>.</p>
 <ul><li>Another personnel move at the podium, and the briefing room keeps its own calendar.</li></ul>
-<div class="src">Reuters &middot; <a href="https://www.reuters.com/world/us/" target="_blank" rel="noopener">source</a></div></article>
-<footer><h2 class="cat" id="sources">Sources</h2><ol>
-<li>Reuters &mdash; <a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" target="_blank" rel="noopener">www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/</a></li>
-<li>Economic Times &mdash; <a href="https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms" target="_blank" rel="noopener">economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms</a></li>
-<li>Reuters &mdash; <a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" target="_blank" rel="noopener">www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/</a></li>
-<li>Dow Jones / Morningstar &mdash; <a href="https://www.morningstar.com/news/dow-jones/202612169979/dow-jones-top-markets-headlines-at-11-pm-et-asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-wall" target="_blank" rel="noopener">www.morningstar.com/news/dow-jones/202612169979/dow-jones-top-markets-headlines-at-11-pm-et-asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-wall</a></li>
-<li>Samsung &mdash; <a href="https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/" target="_blank" rel="noopener">semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/</a></li>
-<li>Data Centre Dynamics &mdash; <a href="https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/" target="_blank" rel="noopener">www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/</a></li>
-<li>The Register &mdash; <a href="https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155" target="_blank" rel="noopener">www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155</a></li>
-<li>Hugging Face &mdash; <a href="https://huggingface.co/perplexity-ai/hydra-1-flash" target="_blank" rel="noopener">huggingface.co/perplexity-ai/hydra-1-flash</a></li>
-<li>SiliconANGLE &mdash; <a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/" target="_blank" rel="noopener">siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/</a></li>
-<li>GMT Eight &mdash; <a href="https://gmteight.com/flash/detail/1594611" target="_blank" rel="noopener">gmteight.com/flash/detail/1594611</a></li>
-<li>Sabi &mdash; <a href="https://www.sabi.ai/noema-1-5" target="_blank" rel="noopener">www.sabi.ai/noema-1-5</a></li>
-<li>Hugging Face &mdash; <a href="https://huggingface.co/sagea/decision-1.5-2b" target="_blank" rel="noopener">huggingface.co/sagea/decision-1.5-2b</a></li>
-<li>Google &mdash; <a href="https://developers.googleblog.com/announcing-adk-for-java-20/" target="_blank" rel="noopener">developers.googleblog.com/announcing-adk-for-java-20/</a></li>
-<li>BleepingComputer &mdash; <a href="https://www.bleepingcomputer.com/news/security/nemesiis-backdoor-lets-ransomware-gang-encrypt-servers-in-57-seconds/" target="_blank" rel="noopener">www.bleepingcomputer.com/news/security/nemesiis-backdoor-lets-ransomware-gang-encrypt-servers-in-57-seconds/</a></li>
-<li>Calcalist &mdash; <a href="https://www.calcalistech.com/ctechnews/article/rjk11o0111ge" target="_blank" rel="noopener">www.calcalistech.com/ctechnews/article/rjk11o0111ge</a></li>
-<li>NextBigFuture &mdash; <a href="https://www.nextbigfuture.com/2026/12/spacex-starship-flight-16-will-try-to-catch-both-ship-and-booster-on-december-20.html" target="_blank" rel="noopener">www.nextbigfuture.com/2026/12/spacex-starship-flight-16-will-try-to-catch-both-ship-and-booster-on-december-20.html</a></li>
-<li>NextBigFuture &mdash; <a href="https://www.nextbigfuture.com/2026/12/booster-24-pathfinder-is-heading-to-florida.html" target="_blank" rel="noopener">www.nextbigfuture.com/2026/12/booster-24-pathfinder-is-heading-to-florida.html</a></li>
-<li>arXiv &mdash; <a href="https://arxiv.org/abs/2512.14463" target="_blank" rel="noopener">arxiv.org/abs/2512.14463</a></li>
-<li>The New Yorker &mdash; <a href="https://www.newyorker.com/news/dispatch/the-kyiv-press-corps-in-wartime" target="_blank" rel="noopener">www.newyorker.com/news/dispatch/the-kyiv-press-corps-in-wartime</a></li>
-<li>Reuters &mdash; <a href="https://www.reuters.com/world/us/" target="_blank" rel="noopener">www.reuters.com/world/us/</a></li>
-</ol><div class="colophon">The Edit, 17 December 2026. Music: The Edit sting. Written and produced with Instinct; the Razer was offline, so this edition was written by the assistant.</div></footer>
-</div><script>
-const root=document.documentElement,btn=document.getElementById('themeBtn');
-const saved=localStorage.getItem('edit-theme');if(saved)root.dataset.theme=saved;
-btn.textContent=root.dataset.theme==='dark'?'Light':'Dark';
-btn.onclick=()=>{const t=root.dataset.theme==='dark'?'':'dark';root.dataset.theme=t;localStorage.setItem('edit-theme',t);btn.textContent=t==='dark'?'Light':'Dark';};
-const a=document.getElementById('audio'),pb=document.getElementById('playBtn'),pf=document.getElementById('pfill'),pt=document.getElementById('ptime'),bar=document.getElementById('pbar');
-if(a&&pb){const fmt=s=>{s=Math.floor(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
-pb.onclick=()=>{a.paused?a.play():a.pause();};a.onplay=()=>pb.innerHTML='&#10073;&#10073;';a.onpause=()=>pb.innerHTML='&#9654;';
-a.ontimeupdate=()=>{if(a.duration){pf.style.width=(a.currentTime/a.duration*100)+'%';pt.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}};
-bar.onclick=e=>{const r=bar.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration;};}
-</script></body></html>
+<p class="src">Source: <a href="https://www.reuters.com/world/us/" rel="noopener">Reuters</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" rel="noopener">Reuters</a> &mdash; The rally that saved the year</li>
+<li><a href="https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms" rel="noopener">Economic Times</a> &mdash; Asia buys the AI trade back</li>
+<li><a href="https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/" rel="noopener">Reuters</a> &mdash; Micron's $8.5 billion order</li>
+<li><a href="https://www.morningstar.com/news/dow-jones/202612169979/dow-jones-top-markets-headlines-at-11-pm-et-asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-wall" rel="noopener">Dow Jones / Morningstar</a> &mdash; The EU and India sign the mother of all deals</li>
+<li><a href="https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/" rel="noopener">Samsung</a> &mdash; Samsung goes to $133 billion in Texas</li>
+<li><a href="https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/" rel="noopener">Data Centre Dynamics</a> &mdash; TSMC puts $22.6 billion into Brazos County</li>
+<li><a href="https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155" rel="noopener">The Register</a> &mdash; Merry Chipmas</li>
+<li><a href="https://huggingface.co/perplexity-ai/hydra-1-flash" rel="noopener">Hugging Face</a> &mdash; Hydra 1 Flash: open weights trained to work as a team</li>
+<li><a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/" rel="noopener">SiliconANGLE</a> &mdash; Physical Intelligence's pi-1 generalises across robots</li>
+<li><a href="https://gmteight.com/flash/detail/1594611" rel="noopener">GMT Eight</a> &mdash; Baidu open-sources ERNIE 5.5 Flash Base</li>
+<li><a href="https://www.sabi.ai/noema-1-5" rel="noopener">Sabi</a> &mdash; Sabi's Noema-1.5</li>
+<li><a href="https://huggingface.co/sagea/decision-1.5-2b" rel="noopener">Hugging Face</a> &mdash; Sage-Decision-1.5-2B: a small model for hard calls</li>
+<li><a href="https://developers.googleblog.com/announcing-adk-for-java-20/" rel="noopener">Google</a> &mdash; Google ships ADK for Java 2.0</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/nemesiis-backdoor-lets-ransomware-gang-encrypt-servers-in-57-seconds/" rel="noopener">BleepingComputer</a> &mdash; Ransomware in 57 seconds</li>
+<li><a href="https://www.calcalistech.com/ctechnews/article/rjk11o0111ge" rel="noopener">Calcalist</a> &mdash; Cyera raises $1 billion</li>
+<li><a href="https://www.nextbigfuture.com/2026/12/spacex-starship-flight-16-will-try-to-catch-both-ship-and-booster-on-december-20.html" rel="noopener">NextBigFuture</a> &mdash; Starship Flight 16 will try a double catch</li>
+<li><a href="https://www.nextbigfuture.com/2026/12/booster-24-pathfinder-is-heading-to-florida.html" rel="noopener">NextBigFuture</a> &mdash; Booster 24 heads for Florida</li>
+<li><a href="https://arxiv.org/abs/2512.14463" rel="noopener">arXiv</a> &mdash; Automation and judgement</li>
+<li><a href="https://www.newyorker.com/news/dispatch/the-kyiv-press-corps-in-wartime" rel="noopener">The New Yorker</a> &mdash; Reporting from Kyiv in wartime</li>
+<li><a href="https://www.reuters.com/world/us/" rel="noopener">Reuters</a> &mdash; Mike Waltz named press secretary</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
