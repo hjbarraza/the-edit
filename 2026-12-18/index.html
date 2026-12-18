@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Friday, December 18, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Friday, December 18, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#chips">Chips</a><a href="#ai">Models</a><a href="#security">Security</a><a href="#tools">Tools</a><a href="#space">Space</a><a href="#culture">Culture</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Friday, December 18, 2026</h1>
+<p class="dek">Micron beaten by its own capex, Anthropic borrowing against chips, Mistral's NemoChonks, and a rocket launch with contingency days.</p>
+<p class="meta">21 stories &middot; 13:41 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 13:41</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Micron beats, then gets sold</h3></div>
+<p class="lead">Micron beat on revenue and earnings and guided above consensus, and its shares still fell as much as <strong>9% after hours</strong> on a capex number nobody liked.</p>
+<ul><li>$24bn of capital spending planned for the first half of fiscal 2027, close to the whole of last year.</li><li>S&amp;P futures -0.45%, Nasdaq 100 futures -0.86% overnight.</li><li>Good numbers no longer suffice if the capex line frightens.</li></ul>
+<p class="src">Source: <a href="https://in.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5764225" rel="noopener">Investing.com</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Micron's order book is full</h3></div>
+<p class="lead">The 2027 high-bandwidth memory supply is <strong>priced and committed</strong>, with a first custom HBM5 programme signed and 29 strategic customer agreements - none with China-based buyers.</p>
+<ul><li>80% of FY2027 volume committed through SCAs and annual contracts.</li><li>HBM4 shipments expected to pass HBM3E in early 2027.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/" rel="noopener">TrendForce</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>The warning under the beat</h3></div>
+<p class="lead">Micron flagged <strong>elevated consumer NAND inventories in China</strong>, and Alibaba, ByteDance and Tencent are reportedly trying to scale back multiyear purchases from Samsung and SK hynix.</p>
+<ul><li>Chinese hyperscalers are re-planning a build-out they had already provisioned for.</li><li>Micron expects its own NAND bit shipments to grow below the industry rate in 2027.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/" rel="noopener">TrendForce / The Information</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Anthropic borrows to buy chips</h3></div>
+<p class="lead">Anthropic is in talks to raise <strong>$17 billion</strong> from Apollo, Blackstone and Goldman Sachs, earmarked for Nvidia chips.</p>
+<ul><li>First deal out of Nvidia's arrangement with six large asset managers.</li><li>Comes weeks after Anthropic's record listing.</li></ul>
+<p class="src">Source: <a href="https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601" rel="noopener">Bloomberg via Investing.com</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Nvidia jumps 12% on a hearing</h3></div>
+<p class="lead">Nvidia rose nearly <strong>12%</strong> after Commerce Secretary Howard Lutnick told Congress he did not consider Jensen Huang a national security threat.</p>
+<ul><li>Lutnick said he expected a businesswoman at the centre of the affair to be indicted.</li><li>The stock gave back 2.4% after hours.</li></ul>
+<p class="src">Source: <a href="https://in.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5764225" rel="noopener">Investing.com</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Chips that report where they are</h3></div>
+<p class="lead">New rules requiring <strong>location-verification software</strong> on advanced chips could arrive within weeks, Lutnick said.</p>
+<ul><li>Export control moves from what you may ship to a live tracker on where it went.</li><li>Announced in the same Senate hearing on Nvidia and China.</li></ul>
+<p class="src">Source: <a href="https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says" rel="noopener">Nikkei Asia</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>TSMC's Texas numbers</h3></div>
+<p class="lead">TSMC's Brazos County campus is <strong>$22.6 billion</strong>: roughly 3,200 acres, 2nm-class process, construction 2027-2031.</p>
+<ul><li>About 2,099 jobs in the first phase, hiring from 2028.</li><li>More than $260m in Texas grants, including $230m from the Texas Semiconductor Innovation Fund.</li><li>Local approvals still pending.</li></ul>
+<p class="src">Source: <a href="https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-18/" rel="noopener">Bits &amp; Bites</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Mistral's NemoChonks</h3></div>
+<p class="lead">Mistral previewed <strong>Mistral 5 Nano and Flash</strong>, built with Nvidia and the Nemotron Coalition, under a modified-MIT open-weight licence.</p>
+<ul><li>Nano: 95B parameters, 7B active, runnable on a single Hopper GPU.</li><li>Flash: 422B with 24B active, 40.4 on the Artificial Analysis intelligence index by Mistral's citation.</li><li>Licence free to use unless you are making a lot of money from it.</li></ul>
+<p class="src">Source: <a href="https://mistral.ai/news/mistral-5/" rel="noopener">Mistral</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>GPT-6.3 Astra</h3></div>
+<p class="lead">OpenAI introduced <strong>GPT-6.3 Astra</strong>, with native audio and video understanding and a persistent mode that keeps working on an assignment.</p>
+<ul><li>Reported to beat Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1.</li><li>Benchmark claims are as reported, not reproduced.</li></ul>
+<p class="src">Source: <a href="https://www.geo.tv/latest/695493-what-is-gpt-63-astra-everything-to-know-about-openais-new-flagship-model" rel="noopener">Geo News (secondary)</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>A 9B agent from Latvia</h3></div>
+<p class="lead">Ajelix open-sourced <strong>Prelude-9B-Agent</strong> under Apache 2.0, a 9B dense model built on a European base model and trained on its own EU GPUs.</p>
+<ul><li>BF16 weights and GGUF quantisations published.</li><li>Built for 12-24GB single-GPU inference in regulated European buyers.</li></ul>
+<p class="src">Source: <a href="https://ajelix.com/news/prelude-9b-building-a-reliable-open-weight-agent/" rel="noopener">Ajelix</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Diffusion for language, funded</h3></div>
+<p class="lead">Shenzhen's <strong>DiffuSpace</strong> raised several hundred million yuan across two rounds for diffusion language models.</p>
+<ul><li>Led by Matrix Partners China, Shunwei Capital and Legend Capital.</li><li>Co-founded by HKU NLP co-director Kong Lingpeng.</li></ul>
+<p class="src">Source: <a href="http://www.gmt8press.com/flash/detail/1549955" rel="noopener">GMT Eight</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">AI Tools &amp; Open Source</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Perplexity for Engineering</h3></div>
+<p class="lead">Perplexity shipped a coding agent that <strong>switches frontier models mid-task</strong>, runs on your own machine and keeps working after the laptop closes.</p>
+<ul><li>Model-switching inside one task, rather than one model for everything.</li></ul>
+<p class="src">Source: <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" rel="noopener">Perplexity</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Cohere's sovereign coding kit</h3></div>
+<p class="lead">Cohere released <strong>North Code</strong>, an enterprise coding platform whose agents build, review and audit code on models the company chooses.</p>
+<ul><li>Aimed at buyers who will not send code outside their walls.</li></ul>
+<p class="src">Source: <a href="https://cohere.com/blog/introducing-north-code" rel="noopener">Cohere</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Antigravity's Agent View</h3></div>
+<p class="lead">Google added an <strong>Agent View</strong> to its Antigravity command line, for watching several agents work at once.</p>
+<ul><li>Three vendors shipped multi-agent interfaces on the same day.</li></ul>
+<p class="src">Source: <a href="https://antigravity.google/blog/agent-view-in-antigravity-cli/" rel="noopener">Google</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Ardian confirms a major incident</h3></div>
+<p class="lead">Paris investment firm <strong>Ardian</strong> confirmed a major cyber incident after WhiteArmor listed it, and took its Trustview platform offline.</p>
+<ul><li>WhiteArmor claims 581GB including 135,934 investor contacts, and demands $10m with a release set for 5 January.</li><li>None of the group's claims is verified; Ardian has not confirmed data theft.</li><li>CNIL and the Paris prosecutor's office did not immediately respond to Reuters.</li></ul>
+<p class="src">Source: <a href="https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/" rel="noopener">BreachNews</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>The supplier nobody stress-tested</h3></div>
+<p class="lead">Anthropic said it has <strong>no evidence</strong> its models or customer data were affected in the reported breach at supplier Mercor.</p>
+<ul><li>Supplier exposure is the untested part of the AI stack.</li></ul>
+<p class="src">Source: <a href="https://www.ipcrime.com/2026/12/17/underground-briefing-december-17-2026/" rel="noopener">ipcrime Underground Briefing</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Starship goes for a double catch</h3></div>
+<p class="lead">SpaceX targets <strong>Sunday 20 December</strong> for Flight 16, attempting to catch both ship and booster - the first full recovery of an orbital launch system.</p>
+<ul><li>75-minute window from 3pm Central; backup attempts 21 and 22 December, then 4 January.</li><li>24 Starlink V3 satellites, each adding a terabit of capacity.</li></ul>
+<p class="src">Source: <a href="https://www.spacex.com/launches/starship-flight-16" rel="noopener">SpaceX</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>A robot for the living room</h3></div>
+<p class="lead">AIROB, Seres' robotics brand, launched <strong>Brio</strong>, a consumer quadruped with a wheeled-leg design, developed with ByteDance.</p>
+<ul><li>Two small displays serve as eyes.</li><li>Seres launched the AIROB brand on 14 December.</li></ul>
+<p class="src">Source: <a href="https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/" rel="noopener">CnEVPost</a></p>
+</article>
+</section>
+<section id="world"><h2 class="cat">World</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Europe's last summit of the year</h3></div>
+<p class="lead">EU leaders closed 2026 with Ukraine support and competitiveness on the agenda, and the <strong>long-term budget pushed to January</strong>.</p>
+<ul><li>Commission proposes a further €45bn loan for Ukraine in 2027, on top of €90bn agreed a year ago.</li><li>502 prisoners exchanged each side, part of a deal to free more than 3,400 by month end.</li><li>A Christmas and New Year ceasefire was welcomed by both sides.</li></ul>
+<p class="src">Source: <a href="http://global.chinadaily.com.cn/a/202612/18/WS6b248fcae4b03ebf851a30cc.html" rel="noopener">China Daily</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Copenhagen's brick pool</h3></div>
+<p class="lead">Copenhagen opened <strong>KAI</strong>, a water culture house on Paper Island by Kengo Kuma, clad in 300,000 handmade bricks.</p>
+<ul><li>The King attended the ceremony.</li><li>A swimming pool that behaves like a public square.</li></ul>
+<p class="src">Source: <a href="https://www.archpaper.com/2026/12/kengo-kuma-kai-water-culture-house-copenhagen/" rel="noopener">The Architect's Newspaper</a></p>
+</article>
+<article class="story" id="s21">
+<div class="story-head"><span class="num">21</span><h3>Reddit's contract clock</h3></div>
+<p class="lead">Reddit says there are <strong>120 days left</strong> in its data-sharing agreement with Google, and renewal talks are still going.</p>
+<ul><li>The agreement is a major revenue stream.</li><li>Earlier reporting suggested Google might not renew.</li></ul>
+<p class="src">Source: <a href="https://in.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5764225" rel="noopener">Investing.com</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://in.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5764225" rel="noopener">Investing.com</a> &mdash; Micron beats, then gets sold</li>
+<li><a href="https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/" rel="noopener">TrendForce</a> &mdash; Micron's order book is full</li>
+<li><a href="https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/" rel="noopener">TrendForce / The Information</a> &mdash; The warning under the beat</li>
+<li><a href="https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601" rel="noopener">Bloomberg via Investing.com</a> &mdash; Anthropic borrows to buy chips</li>
+<li><a href="https://in.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5764225" rel="noopener">Investing.com</a> &mdash; Nvidia jumps 12% on a hearing</li>
+<li><a href="https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says" rel="noopener">Nikkei Asia</a> &mdash; Chips that report where they are</li>
+<li><a href="https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-18/" rel="noopener">Bits &amp; Bites</a> &mdash; TSMC's Texas numbers</li>
+<li><a href="https://mistral.ai/news/mistral-5/" rel="noopener">Mistral</a> &mdash; Mistral's NemoChonks</li>
+<li><a href="https://www.geo.tv/latest/695493-what-is-gpt-63-astra-everything-to-know-about-openais-new-flagship-model" rel="noopener">Geo News (secondary)</a> &mdash; GPT-6.3 Astra</li>
+<li><a href="https://ajelix.com/news/prelude-9b-building-a-reliable-open-weight-agent/" rel="noopener">Ajelix</a> &mdash; A 9B agent from Latvia</li>
+<li><a href="http://www.gmt8press.com/flash/detail/1549955" rel="noopener">GMT Eight</a> &mdash; Diffusion for language, funded</li>
+<li><a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" rel="noopener">Perplexity</a> &mdash; Perplexity for Engineering</li>
+<li><a href="https://cohere.com/blog/introducing-north-code" rel="noopener">Cohere</a> &mdash; Cohere's sovereign coding kit</li>
+<li><a href="https://antigravity.google/blog/agent-view-in-antigravity-cli/" rel="noopener">Google</a> &mdash; Antigravity's Agent View</li>
+<li><a href="https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/" rel="noopener">BreachNews</a> &mdash; Ardian confirms a major incident</li>
+<li><a href="https://www.ipcrime.com/2026/12/17/underground-briefing-december-17-2026/" rel="noopener">ipcrime Underground Briefing</a> &mdash; The supplier nobody stress-tested</li>
+<li><a href="https://www.spacex.com/launches/starship-flight-16" rel="noopener">SpaceX</a> &mdash; Starship goes for a double catch</li>
+<li><a href="https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/" rel="noopener">CnEVPost</a> &mdash; A robot for the living room</li>
+<li><a href="http://global.chinadaily.com.cn/a/202612/18/WS6b248fcae4b03ebf851a30cc.html" rel="noopener">China Daily</a> &mdash; Europe's last summit of the year</li>
+<li><a href="https://www.archpaper.com/2026/12/kengo-kuma-kai-water-culture-house-copenhagen/" rel="noopener">The Architect's Newspaper</a> &mdash; Copenhagen's brick pool</li>
+<li><a href="https://in.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5764225" rel="noopener">Investing.com</a> &mdash; Reddit's contract clock</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
