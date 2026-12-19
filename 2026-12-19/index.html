@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Saturday, December 19, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Saturday, December 19, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#architecture">Architecture</a><a href="#museums">Museums</a><a href="#food">Food</a><a href="#hotels">Hotels</a><a href="#craft">Craft</a><a href="#print">Print</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekend edition &middot; daily snapshot, not a live feed</p>
+<h1>Saturday, December 19, 2026</h1>
+<p class="dek">A library in Turin, two streets handed back to the people who walk them, and a weekend's worth of tables worth travelling for.</p>
+<p class="meta">20 stories &middot; 10:05 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 10:05</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="architecture"><h2 class="cat">Architecture &amp; Cities</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Turin's library, in a brutalist shell</h3></div>
+<p class="lead">Turin has opened the <strong>Biblioteca Centrale</strong>, one of Europe's largest libraries, inside a reworked Pier Luigi Nervi structure.</p>
+<ul><li>Reading rooms, archives, and a great deal of concrete left exactly where it was.</li><li>Adaptive reuse at the scale of a city block.</li></ul>
+<p class="src">Source: <a href="https://www.archpaper.com/2026/12/turin-biblioteca-centrale/" rel="noopener">The Architect's Newspaper</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Fifth Avenue, redesigned for walking</h3></div>
+<p class="lead">New York has unveiled a redesign of <strong>Fifth Avenue</strong>: wider sidewalks, fewer lanes, trees along the spine.</p>
+<ul><li>An attempt to turn a street you drive past into one you walk down.</li></ul>
+<p class="src">Source: <a href="https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-unveils-transformational-redesign-of-manhattan-s-i" rel="noopener">NYC Mayor's Office</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Oxford Street goes car-free</h3></div>
+<p class="lead">Oxford Street is now <strong>permanently closed to motor vehicles</strong> along its main stretch, after a campaign by the mayor.</p>
+<ul><li>Thirty years of argument, settled in a week.</li></ul>
+<p class="src">Source: <a href="https://www.newyorker.com/magazine/2026/12/21/oxford-street-is-for-the-people" rel="noopener">The New Yorker</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>A new civic room for Peckham</h3></div>
+<p class="lead">Plans have been submitted for a <strong>£12m transformation of Peckham Square</strong>, linking it to the civic buildings around it.</p>
+<ul><li>The unglamorous projects where quality of life is actually decided.</li></ul>
+<p class="src">Source: <a href="https://www.southwark.gov.uk/news/2026/new-civic-heart-peckham-plans-ps12m-peckham-square-transformation-are-submitted" rel="noopener">Southwark Council</a></p>
+</article>
+</section>
+<section id="museums"><h2 class="cat">Museums &amp; Art</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Gehry's last building opens</h3></div>
+<p class="lead">The <strong>Guggenheim Abu Dhabi</strong> has opened on Saadiyat Island, twenty years after it was announced.</p>
+<ul><li>Frank Gehry's last major building, and the largest of the four Guggenheims.</li><li>The argument now is whether the collection justifies the building.</li></ul>
+<p class="src">Source: <a href="https://news.artnet.com/art-world/the-guggenheim-abu-dhabi-has-huge-ambitions-does-it-deliver-2847635" rel="noopener">ARTnews</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Fantasy across Asia, at M+</h3></div>
+<p class="lead"><strong>Myths and Monsters</strong> at M+ in Hong Kong gathers shadow puppets, thangkas, surrealist canvases and cult animation with work by Cao Fei, Lu Yang and Murakami.</p>
+<ul><li>Fantasy as the place a region puts what it cannot say directly.</li></ul>
+<p class="src">Source: <a href="https://observer.com/2026/12/exhibition-review-myths-and-monsters-the-art-of-fantasy-in-asia-at-m/" rel="noopener">Observer</a></p>
+</article>
+</section>
+<section id="food"><h2 class="cat">Food &amp; Drink</h2>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Eight seats in Silver Lake</h3></div>
+<p class="lead">The team behind Izakaya Osen has opened <strong>Zui</strong>, an eight-seat chef's counter serving an 11-course French-Japanese menu.</p>
+<ul><li>Eight seats is the most honest number in restaurants.</li></ul>
+<p class="src">Source: <a href="https://www.theinfatuation.com/los-angeles/reviews/zui-by-osen" rel="noopener">The Infatuation</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Jônt's chef goes west</h3></div>
+<p class="lead">Ryan Ratino, chef of DC's two-Michelin-starred Jônt, has opened <strong>Ôde by Jônt</strong> in West Hollywood.</p>
+<ul><li>His first restaurant on the West Coast.</li></ul>
+<p class="src">Source: <a href="https://la.eater.com/restaurant-news/309427/ode-by-jont-opening-los-angeles-west-hollywood" rel="noopener">Eater LA</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Ohio's first tasting-menu room</h3></div>
+<p class="lead"><strong>Auteur</strong> has opened in Fairport Harbor: 11 courses, tasting menu only, the first of its kind in greater Cleveland.</p>
+<ul><li>Chef Rusty James, of The Pompadour.</li></ul>
+<p class="src">Source: <a href="https://www.ohiomagazine.com/food-drink/article/inside-auteur-s-11-course-culinary-experience-opening-in-fairport-harbor" rel="noopener">Ohio Magazine</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Sake by the glass at Yurakucho</h3></div>
+<p class="lead">A takeaway stand serving <strong>Dassai sake by the glass</strong> has opened on the ground floor of Yurakucho Marui in Tokyo.</p>
+<ul><li>Open 11am to 8pm, a minute from the station.</li></ul>
+<p class="src">Source: <a href="https://eatdrinktokyo.com/news/miroku-dassai-yurakucho-marui/" rel="noopener">EatDrinkTokyo</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>A drink with every plate</h3></div>
+<p class="lead"><strong>Mowgen</strong> has opened in Shibuya with 10- and 12-course menus, each dish paired with its own drink.</p>
+<ul><li>No guests aged 21 or under.</li></ul>
+<p class="src">Source: <a href="https://wheretoeatintokyo.com/en/news/mowgen-shibuya-sake-pairing-izakaya/" rel="noopener">Where to Eat in Tokyo</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Keeping the old bones</h3></div>
+<p class="lead"><strong>COZENE BASE</strong> has opened in Yutenji in a former sushi restaurant whose structure it keeps, with a wine list built on cool regions.</p>
+<ul><li>Alsace to Tasmania, and up to Yoichi in Hokkaido.</li></ul>
+<p class="src">Source: <a href="https://dodai-studio.com/en/tokyo-openings/cozene-base-yutenji/" rel="noopener">Dodai Studio</a></p>
+</article>
+</section>
+<section id="hotels"><h2 class="cat">Hotels &amp; Travel</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>NoMad lands on Orchard Road</h3></div>
+<p class="lead"><strong>NoMad Singapore</strong> has opened in a WOHA tower on Orchard Road, with Kevin Klein interiors and more than 1,800 artworks.</p>
+<ul><li>The hotel as gallery is standard in Asia and still rare in Europe.</li></ul>
+<p class="src">Source: <a href="https://hoteldesigns.net/2026/nomad-arrives-in-singapore-orchard-roads-lush-new-landmark/" rel="noopener">Hotel Designs</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Courchevel's old institution returns</h3></div>
+<p class="lead"><strong>Le Saint Roch</strong> has reopened in Courchevel under Maisons Pariente, the family collection's fifth address.</p>
+<ul><li>Renovating without sanding off the reason people came.</li></ul>
+<p class="src">Source: <a href="https://www.thenewstays.com/hotel/le-saint-roch-courchevel/" rel="noopener">The New Stays</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Mama Shelter on the freight yard</h3></div>
+<p class="lead"><strong>Mama Shelter Lake Como</strong> has opened on the old freight yard by Como San Giovanni, with 150 rooms and a rooftop bar.</p>
+<ul><li>A hotel on a disused freight yard is the most reliable sign a place has changed.</li></ul>
+<p class="src">Source: <a href="https://lovecomo.eu/en/news/mama-shelter-arriva-a-como-un-hotel-4-stelle-pop-sull-ex-scalo-merci/" rel="noopener">LoveComo</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Riviera Maya's new house</h3></div>
+<p class="lead">The <strong>Park Hyatt Riviera Maya</strong> has opened, the first of the season's big Mexican coastal openings.</p>
+<ul><li>Judged now on what it does with water and what it leaves of the jungle.</li></ul>
+<p class="src">Source: <a href="https://www.travelermag.com/new-hotels-opening-december-2026/" rel="noopener">Traveler Magazine</a></p>
+</article>
+</section>
+<section id="craft"><h2 class="cat">Craft</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Craft as something you collect</h3></div>
+<p class="lead">Seoul is holding the <strong>Craft Trend Fair</strong> at Coex under the title Collectible Craft, bringing makers, dealers and the public into one hall.</p>
+<ul><li>Craft stopped being a souvenir and became something people build a room around.</li></ul>
+<p class="src">Source: <a href="https://www.crafttrendfair.co.kr/en/" rel="noopener">Craft Trend Fair</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Two craft fairs, one supply chain</h3></div>
+<p class="lead">The <strong>K-Handmade Fair</strong> runs alongside it in Seoul with 550 exhibitors and 600 booths across four days.</p>
+<ul><li>Why Korean ceramics are now in shops in Copenhagen.</li></ul>
+<p class="src">Source: <a href="https://k-handmade.com/seoul/page/51" rel="noopener">K-Handmade Fair</a></p>
+</article>
+</section>
+<section id="print"><h2 class="cat">Print</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>A magazine about one plant</h3></div>
+<p class="lead"><strong>Agave Today</strong> has published its first issue in full colour, devoted entirely to tequila and the plant it comes from.</p>
+<ul><li>Either the most confident publishing decision of the year or the most expensive.</li></ul>
+<p class="src">Source: <a href="https://agavetoday.com/uncategorized/agave-today-magazine-issue-1-free-to-subscribers-print-december-18/" rel="noopener">Agave Today</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>The digital publisher starts a print journal</h3></div>
+<p class="lead">The Logic has launched <strong>The Logic Journal</strong>, a print quarterly built from its own reporting.</p>
+<ul><li>A website is not a thing you keep.</li></ul>
+<p class="src">Source: <a href="https://thelogic.co/commentary/letter-from-the-editor-introducing-the-logic-journal/" rel="noopener">The Logic</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.archpaper.com/2026/12/turin-biblioteca-centrale/" rel="noopener">The Architect's Newspaper</a> &mdash; Turin's library, in a brutalist shell</li>
+<li><a href="https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-unveils-transformational-redesign-of-manhattan-s-i" rel="noopener">NYC Mayor's Office</a> &mdash; Fifth Avenue, redesigned for walking</li>
+<li><a href="https://www.newyorker.com/magazine/2026/12/21/oxford-street-is-for-the-people" rel="noopener">The New Yorker</a> &mdash; Oxford Street goes car-free</li>
+<li><a href="https://www.southwark.gov.uk/news/2026/new-civic-heart-peckham-plans-ps12m-peckham-square-transformation-are-submitted" rel="noopener">Southwark Council</a> &mdash; A new civic room for Peckham</li>
+<li><a href="https://news.artnet.com/art-world/the-guggenheim-abu-dhabi-has-huge-ambitions-does-it-deliver-2847635" rel="noopener">ARTnews</a> &mdash; Gehry's last building opens</li>
+<li><a href="https://observer.com/2026/12/exhibition-review-myths-and-monsters-the-art-of-fantasy-in-asia-at-m/" rel="noopener">Observer</a> &mdash; Fantasy across Asia, at M+</li>
+<li><a href="https://www.theinfatuation.com/los-angeles/reviews/zui-by-osen" rel="noopener">The Infatuation</a> &mdash; Eight seats in Silver Lake</li>
+<li><a href="https://la.eater.com/restaurant-news/309427/ode-by-jont-opening-los-angeles-west-hollywood" rel="noopener">Eater LA</a> &mdash; Jônt's chef goes west</li>
+<li><a href="https://www.ohiomagazine.com/food-drink/article/inside-auteur-s-11-course-culinary-experience-opening-in-fairport-harbor" rel="noopener">Ohio Magazine</a> &mdash; Ohio's first tasting-menu room</li>
+<li><a href="https://eatdrinktokyo.com/news/miroku-dassai-yurakucho-marui/" rel="noopener">EatDrinkTokyo</a> &mdash; Sake by the glass at Yurakucho</li>
+<li><a href="https://wheretoeatintokyo.com/en/news/mowgen-shibuya-sake-pairing-izakaya/" rel="noopener">Where to Eat in Tokyo</a> &mdash; A drink with every plate</li>
+<li><a href="https://dodai-studio.com/en/tokyo-openings/cozene-base-yutenji/" rel="noopener">Dodai Studio</a> &mdash; Keeping the old bones</li>
+<li><a href="https://hoteldesigns.net/2026/nomad-arrives-in-singapore-orchard-roads-lush-new-landmark/" rel="noopener">Hotel Designs</a> &mdash; NoMad lands on Orchard Road</li>
+<li><a href="https://www.thenewstays.com/hotel/le-saint-roch-courchevel/" rel="noopener">The New Stays</a> &mdash; Courchevel's old institution returns</li>
+<li><a href="https://lovecomo.eu/en/news/mama-shelter-arriva-a-como-un-hotel-4-stelle-pop-sull-ex-scalo-merci/" rel="noopener">LoveComo</a> &mdash; Mama Shelter on the freight yard</li>
+<li><a href="https://www.travelermag.com/new-hotels-opening-december-2026/" rel="noopener">Traveler Magazine</a> &mdash; Riviera Maya's new house</li>
+<li><a href="https://www.crafttrendfair.co.kr/en/" rel="noopener">Craft Trend Fair</a> &mdash; Craft as something you collect</li>
+<li><a href="https://k-handmade.com/seoul/page/51" rel="noopener">K-Handmade Fair</a> &mdash; Two craft fairs, one supply chain</li>
+<li><a href="https://agavetoday.com/uncategorized/agave-today-magazine-issue-1-free-to-subscribers-print-december-18/" rel="noopener">Agave Today</a> &mdash; A magazine about one plant</li>
+<li><a href="https://thelogic.co/commentary/letter-from-the-editor-introducing-the-logic-journal/" rel="noopener">The Logic</a> &mdash; The digital publisher starts a print journal</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
