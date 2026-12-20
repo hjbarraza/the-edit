@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Sunday, December 20, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Sunday, December 20, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#books">Books</a><a href="#stage">Stage</a><a href="#museums">Museums</a><a href="#gardens">Gardens</a><a href="#heritage">Heritage</a><a href="#food">Food</a><a href="#travel">Travel</a><a href="#wine">Wine</a><a href="#music">Music</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekend edition &middot; daily snapshot, not a live feed</p>
+<h1>Sunday, December 20, 2026</h1>
+<p class="dek">A year of prizes for the strange books, Pugin's chapels given back, a garden in Oman, and a champagne harvest that arrived in August.</p>
+<p class="meta">20 stories &middot; 10:11 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 10:11</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="books"><h2 class="cat">Books</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>A year of prizes for the awkward books</h3></div>
+<p class="lead">The Nobel went to <strong>Anne Carson</strong>, the Booker to <strong>M John Harrison</strong> and the Goldsmiths to <strong>China Mieville</strong>.</p>
+<ul><li>Three writers admired by other writers rather than bought at airports.</li><li>A correction, or a coincidence, or both.</li></ul>
+<p class="src">Source: <a href="https://www.scotsman.com/arts-and-culture/books/the-year-in-books-what-went-right-and-wrong-with-this-years-literary-prizes-9509173" rel="noopener">The Scotsman</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>The Pulitzer goes to a fallen angel</h3></div>
+<p class="lead">Daniel Kraus won the Pulitzer for a novel about a <strong>fallen angel on a First World War battlefield</strong>, with Hannah Lillith Assadi honoured for a portrait of Palestinian exile.</p>
+<ul><li>This year the American prizes were argued about as prose, not politics.</li></ul>
+<p class="src">Source: <a href="https://lithub.com/the-award-winning-novels-of-2026/" rel="noopener">Literary Hub</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>208 pages, biggest prize in English</h3></div>
+<p class="lead">M John Harrison's <strong>The End of Everything</strong>, 208 pages from a small imprint, was the surprise of the literary year.</p>
+<ul><li>A short book from a small publisher winning the Booker is publishing's closest thing to a miracle.</li></ul>
+<p class="src">Source: <a href="https://www.thesaturdaypaper.com.au/culture/books/2026/12/19/best-books-2026" rel="noopener">The Saturday Paper</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Won the prize, made the enemies list</h3></div>
+<p class="lead">The Booker winner also turned up on a list of the <strong>most hated books of the year</strong>, and two critics have been arguing about it.</p>
+<ul><li>The worst outcome is a book everybody agrees is fine.</li></ul>
+<p class="src">Source: <a href="https://chireviewofbooks.com/2026/12/17/critics-in-conversation-two-chirb-editors-discuss-booker-prize-winner-the-end-of-everything/" rel="noopener">Chicago Review of Books</a></p>
+</article>
+</section>
+<section id="stage"><h2 class="cat">Stage</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Bourne's Cinderella at thirty</h3></div>
+<p class="lead"><strong>Matthew Bourne's Cinderella</strong> has opened at Sadler's Wells for Christmas, set in the 1940s with newsreel footage and no pumpkins.</p>
+<ul><li>A Christmas run before a national tour; in rep to 17 January 2027.</li><li>Bourne takes the fairy tale out of the fairy tale and leaves the feeling.</li></ul>
+<p class="src">Source: <a href="https://observer.co.uk/culture/dance/article/matthew-bournes-cinderella-is-a-magical-anti-fairytale" rel="noopener">The Observer</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Afro-Cuban ritual on a New Jersey stage</h3></div>
+<p class="lead"><strong>Sacred Visions: Oru de Oro</strong> played the Victoria Theater at NJPAC: dance and drumming rooted in Afro-Cuban ritual.</p>
+<ul><li>The most interesting dance in America happens in the rooms the orchestra does not use.</li></ul>
+<p class="src">Source: <a href="https://www.njpac.org/event/sacred-visions/" rel="noopener">NJPAC</a></p>
+</article>
+</section>
+<section id="museums"><h2 class="cat">Museums &amp; Photography</h2>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>The Broad opens the store room</h3></div>
+<p class="lead">The Broad has opened a <strong>new ground-floor gallery</strong> in space that used to hold art storage, on view to 4 April 2027.</p>
+<ul><li>Every museum has a room like that. The honest ones open it.</li></ul>
+<p class="src">Source: <a href="https://www.thebroad.org/art/collection-exhibitions/view" rel="noopener">The Broad</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Two centuries of choosing how to be seen</h3></div>
+<p class="lead"><strong>Sites of Agency: Studio Photography</strong> at the National Gallery of Canada covers nearly 200 years of self-representation through the camera.</p>
+<ul><li>The studio portrait is the oldest form of self-representation we have, and the most honest.</li></ul>
+<p class="src">Source: <a href="https://www.gallery.ca/for-professionals/media/press-releases/sites-of-agency-studio-photography" rel="noopener">National Gallery of Canada</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Science photography in San Sebastian</h3></div>
+<p class="lead">The touring <strong>FOTCIENCIA</strong> exhibition has arrived in San Sebastian, chosen from a national competition.</p>
+<ul><li>The last place you can look at something beautiful without being sold anything.</li></ul>
+<p class="src">Source: <a href="https://cfm.ehu.es/outreach/fotciencia21/" rel="noopener">CFM (CSIC-UPV)</a></p>
+</article>
+</section>
+<section id="gardens"><h2 class="cat">Gardens &amp; Landscapes</h2>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>A seed bank with a visitor centre</h3></div>
+<p class="lead">The <strong>Oman Botanic Garden</strong> has opened at the foot of the Al Hajar mountains: 496 hectares, designed by Grimshaw, holding about 1,500 native plants.</p>
+<ul><li>Commissioned by the late Sultan Qaboos, 35km west of Muscat.</li><li>A garden that only grows what is already there is the most useful building a country can open.</li></ul>
+<p class="src">Source: <a href="https://www.archdaily.com/1190010/oman-botanic-garden-designed-by-grimshaw-arup-and-haley-sharpe-opens-to-the-public" rel="noopener">ArchDaily</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>A park as a condition of the housing</h3></div>
+<p class="lead"><strong>Wilsonia Park</strong> has opened at Melrose Park in western Sydney: two hectares, A$20m, built as part of a housing scheme.</p>
+<ul><li>How Australian cities quietly got better while everybody argued about house prices.</li></ul>
+<p class="src">Source: <a href="https://www.architectureanddesign.com.au/editorial/industry-news/wilsonia-park-melrose-park-nsw" rel="noopener">Architecture &amp; Design</a></p>
+</article>
+</section>
+<section id="heritage"><h2 class="cat">Heritage</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>A tenth-century castle reopens</h3></div>
+<p class="lead">The castle at <strong>Cervera del Maestre</strong> in Castellon has reopened after more than twenty years, just before Christmas.</p>
+<ul><li>A village of a few hundred people restoring a castle is not tourism policy. It is stubbornness.</li></ul>
+<p class="src">Source: <a href="https://www.olivepress.es/spain-news/2026/12/14/cervera-del-maestre-spanish-castle/" rel="noopener">The Olive Press</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Pugin's chapels given back</h3></div>
+<p class="lead">The <strong>Pugin chapels</strong> at Nottingham Cathedral have reopened after restoration, with more work to come in 2027.</p>
+<ul><li>The diocese's phrase was that they were giving the chapels back.</li></ul>
+<p class="src">Source: <a href="https://www.dioceseofnottingham.uk/news/were-giving-it-back-pugins-chapels-reopen-at-nottingham-cathedral" rel="noopener">Diocese of Nottingham</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Naples opens another floor</h3></div>
+<p class="lead">Naples Cathedral opens its <strong>monumental archaeological area</strong> to visitors on 22 December, free of charge.</p>
+<ul><li>A city standing on top of itself for 28 centuries.</li></ul>
+<p class="src">Source: <a href="https://en.cronachedellacampania.it/2026/12/Naples-Cathedral-opens-its-monumental-archaeological-area-on-December-22nd/" rel="noopener">Cronache dell Campania</a></p>
+</article>
+</section>
+<section id="food"><h2 class="cat">Food</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>A bakery crosses the Hudson</h3></div>
+<p class="lead"><strong>The Hive</strong>, the New Jersey bakery known for its cinnamon rolls, has opened its first Manhattan shop on Greenwich Avenue.</p>
+<ul><li>The queues in Hoboken were long enough to pay Manhattan rent.</li></ul>
+<p class="src">Source: <a href="https://www.villagereader.com/food-and-drink/a-new-jersey-bakery-known-for-its-cinnamon-rolls-is-opening-its-first-nyc-shop-on-greenwich-avenue/" rel="noopener">Village Reader</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Pookie opens on First Avenue</h3></div>
+<p class="lead"><strong>Pookie Bakery</strong> opened at noon on Saturday at 139 First Avenue in the East Village.</p>
+<ul><li>Two bakeries in one week is a neighbourhood deciding what it wants to smell like in the morning.</li></ul>
+<p class="src">Source: <a href="https://evgrieve.com/2026/12/signage-and-opening-alert-for-pookie.html" rel="noopener">EV Grieve</a></p>
+</article>
+</section>
+<section id="travel"><h2 class="cat">Travel</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>The sleeper reaches Eindhoven</h3></div>
+<p class="lead">The <strong>European Sleeper</strong> night train from Brussels to Milan now also calls at Antwerp, Breda and Eindhoven.</p>
+<ul><li>The only transport that gives you a city you did not pay for.</li></ul>
+<p class="src">Source: <a href="https://www.euronews.com/2026/12/15/this-night-train-now-connects-the-netherlands-to-lake-como-and-milan" rel="noopener">Euronews</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>The timetable that matters</h3></div>
+<p class="lead">Europe's railways switched to their <strong>2027 timetables on 13 December</strong>, bringing a handful of new winter routes.</p>
+<ul><li>The least glamorous date in travel, and the one everybody's Christmas depends on.</li></ul>
+<p class="src">Source: <a href="https://culture.org/travel/europe-new-train-routes-winter-2026/" rel="noopener">Culture.org</a></p>
+</article>
+</section>
+<section id="wine"><h2 class="cat">Wine</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Champagne's strangest harvest</h3></div>
+<p class="lead">Champagne has closed a harvest that began in <strong>early August</strong>, after heat and drought, which the growers' association called historic and pivotal.</p>
+<ul><li>Consistency is now a decision rather than a guarantee.</li></ul>
+<p class="src">Source: <a href="https://www.vitisphere.com/actualite-107916-la-champagne-en-a-encore-des-sueurs-froides-2026-nous-secoue-brutalement-nous-netions-pas-prepares-a-vendanger-debut-aout.html" rel="noopener">Vitisphere</a></p>
+</article>
+</section>
+<section id="music"><h2 class="cat">Music</h2>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>The oud, from maqam to jazz</h3></div>
+<p class="lead"><strong>Dhafer Youssef</strong> brought his quintet to Abu Dhabi for a premiere, running from Arabic maqam to something closer to jazz.</p>
+<ul><li>The most quietly influential instrument in European music for twenty years.</li></ul>
+<p class="src">Source: <a href="https://www.abudhabifestival.ae/events/dhafer-youssef" rel="noopener">Abu Dhabi Festival</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.scotsman.com/arts-and-culture/books/the-year-in-books-what-went-right-and-wrong-with-this-years-literary-prizes-9509173" rel="noopener">The Scotsman</a> &mdash; A year of prizes for the awkward books</li>
+<li><a href="https://lithub.com/the-award-winning-novels-of-2026/" rel="noopener">Literary Hub</a> &mdash; The Pulitzer goes to a fallen angel</li>
+<li><a href="https://www.thesaturdaypaper.com.au/culture/books/2026/12/19/best-books-2026" rel="noopener">The Saturday Paper</a> &mdash; 208 pages, biggest prize in English</li>
+<li><a href="https://chireviewofbooks.com/2026/12/17/critics-in-conversation-two-chirb-editors-discuss-booker-prize-winner-the-end-of-everything/" rel="noopener">Chicago Review of Books</a> &mdash; Won the prize, made the enemies list</li>
+<li><a href="https://observer.co.uk/culture/dance/article/matthew-bournes-cinderella-is-a-magical-anti-fairytale" rel="noopener">The Observer</a> &mdash; Bourne's Cinderella at thirty</li>
+<li><a href="https://www.njpac.org/event/sacred-visions/" rel="noopener">NJPAC</a> &mdash; Afro-Cuban ritual on a New Jersey stage</li>
+<li><a href="https://www.thebroad.org/art/collection-exhibitions/view" rel="noopener">The Broad</a> &mdash; The Broad opens the store room</li>
+<li><a href="https://www.gallery.ca/for-professionals/media/press-releases/sites-of-agency-studio-photography" rel="noopener">National Gallery of Canada</a> &mdash; Two centuries of choosing how to be seen</li>
+<li><a href="https://cfm.ehu.es/outreach/fotciencia21/" rel="noopener">CFM (CSIC-UPV)</a> &mdash; Science photography in San Sebastian</li>
+<li><a href="https://www.archdaily.com/1190010/oman-botanic-garden-designed-by-grimshaw-arup-and-haley-sharpe-opens-to-the-public" rel="noopener">ArchDaily</a> &mdash; A seed bank with a visitor centre</li>
+<li><a href="https://www.architectureanddesign.com.au/editorial/industry-news/wilsonia-park-melrose-park-nsw" rel="noopener">Architecture &amp; Design</a> &mdash; A park as a condition of the housing</li>
+<li><a href="https://www.olivepress.es/spain-news/2026/12/14/cervera-del-maestre-spanish-castle/" rel="noopener">The Olive Press</a> &mdash; A tenth-century castle reopens</li>
+<li><a href="https://www.dioceseofnottingham.uk/news/were-giving-it-back-pugins-chapels-reopen-at-nottingham-cathedral" rel="noopener">Diocese of Nottingham</a> &mdash; Pugin's chapels given back</li>
+<li><a href="https://en.cronachedellacampania.it/2026/12/Naples-Cathedral-opens-its-monumental-archaeological-area-on-December-22nd/" rel="noopener">Cronache dell Campania</a> &mdash; Naples opens another floor</li>
+<li><a href="https://www.villagereader.com/food-and-drink/a-new-jersey-bakery-known-for-its-cinnamon-rolls-is-opening-its-first-nyc-shop-on-greenwich-avenue/" rel="noopener">Village Reader</a> &mdash; A bakery crosses the Hudson</li>
+<li><a href="https://evgrieve.com/2026/12/signage-and-opening-alert-for-pookie.html" rel="noopener">EV Grieve</a> &mdash; Pookie opens on First Avenue</li>
+<li><a href="https://www.euronews.com/2026/12/15/this-night-train-now-connects-the-netherlands-to-lake-como-and-milan" rel="noopener">Euronews</a> &mdash; The sleeper reaches Eindhoven</li>
+<li><a href="https://culture.org/travel/europe-new-train-routes-winter-2026/" rel="noopener">Culture.org</a> &mdash; The timetable that matters</li>
+<li><a href="https://www.vitisphere.com/actualite-107916-la-champagne-en-a-encore-des-sueurs-froides-2026-nous-secoue-brutalement-nous-netions-pas-prepares-a-vendanger-debut-aout.html" rel="noopener">Vitisphere</a> &mdash; Champagne's strangest harvest</li>
+<li><a href="https://www.abudhabifestival.ae/events/dhafer-youssef" rel="noopener">Abu Dhabi Festival</a> &mdash; The oud, from maqam to jazz</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
