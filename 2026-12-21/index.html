@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Monday, December 21, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Monday, December 21, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#chips">Chips</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#security">Security</a><a href="#space">Space</a><a href="#world">World</a><a href="#policy">Policy</a><a href="#culture">Culture</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Monday, December 21, 2026</h1>
+<p class="dek">A rocket stopped on the pad by a leak, chip controls passed on a Sunday, and a small model that fits on a laptop.</p>
+<p class="meta">21 stories &middot; 11:25 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:25</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Futures steady into a short week</h3></div>
+<p class="lead">US futures were little changed to slightly higher overnight after Wall Street's <strong>first winning week in a month</strong>.</p>
+<ul><li>AI spending and the Fed's next move are the two open arguments.</li><li>Thin holiday tape: small orders move prices a long way.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html" rel="noopener">CNBC / Investing.com</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>A short week, front-loaded</h3></div>
+<p class="lead">November's <strong>core PCE</strong> lands Wednesday, markets close early Thursday and stay shut Friday, and bond desks warn thin liquidity could add volatility.</p>
+<ul><li>The most dangerous trading days are the ones nobody is watching.</li></ul>
+<p class="src">Source: <a href="https://www.yardeniquicktakes.com/economic-week-ahead-december-21-25/" rel="noopener">Yardeni / Morningstar</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Dalpha's social world model</h3></div>
+<p class="lead">Seoul's <strong>Dalpha</strong> has closed a 47 billion won Series A to build what it calls a social world model.</p>
+<ul><li>World models have been a research phrase for two years and a product phrase for six months.</li></ul>
+<p class="src">Source: <a href="https://en.sedaily.com/business/2026/12/21/dalpha-raises-47-billion-won-to-build-social-world-model" rel="noopener">Seoul Economic Daily</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Two months old, $4.5 billion</h3></div>
+<p class="lead"><strong>Unconventional AI</strong>, founded two months ago, has raised $475m at a $4.5bn valuation.</p>
+<ul><li>Two months from incorporation to a $4.5bn price is not investing, it is queueing.</li></ul>
+<p class="src">Source: <a href="https://www.akm.ru/eng/news/unconventional-startup-has-increased-its-value-to-4-5-billion-in-funding/" rel="noopener">AK&amp;M</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Chip controls pass the Senate</h3></div>
+<p class="lead">The Senate passed sweeping <strong>chip export-control legislation</strong> on Sunday, bundling the AI Overwatch Act, the Chip Security Act and the MATCH Act; a House vote is expected today.</p>
+<ul><li>Export control has been executive improvisation for three years. Congress wants the pen.</li><li>House vote had not taken place at the time of writing.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/" rel="noopener">TrendForce</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>TSMC studies 3D DRAM</h3></div>
+<p class="lead">TSMC is reportedly evaluating <strong>3D DRAM</strong> - capacitorless designs and vertical stacking - at the request of Nvidia and others.</p>
+<ul><li>When your best customer decides the supply chain is the product.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/" rel="noopener">TrendForce</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>LG beats Broadcom to Meta's chip</h3></div>
+<p class="lead"><strong>LG Electronics</strong> has reportedly won Meta's Instagram ASIC project through its own SoC centre, targeting the second half of 2027.</p>
+<ul><li>An appliance company winning hyperscaler silicon is a sign of how open the ASIC business now is.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/21/news-lg-electronics-reportedly-beats-broadcom-to-metas-instagram-asic-project-eyes-2h27-completion/" rel="noopener">TrendForce</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>INTELLECT-4: 284B, open weights</h3></div>
+<p class="lead">Prime Intellect has released <strong>INTELLECT-4</strong>, a 284B open-weight model built for agents.</p>
+<ul><li>Started as a distributed-training experiment, now shipping frontier-class weights.</li></ul>
+<p class="src">Source: <a href="https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/" rel="noopener">MarkTechPost</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Muse Glimmer 1.5 goes local</h3></div>
+<p class="lead">Meta released <strong>Muse Glimmer 1.5</strong>, a 30B dense model aimed at local agentic work, with full-precision weights on Hugging Face.</p>
+<ul><li>Thirty billion is the sweet spot nobody advertises.</li></ul>
+<p class="src">Source: <a href="https://research.meta.ai/blog/muse-glimmer-1-5" rel="noopener">Meta AI Research</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Speech modelling, quietly</h3></div>
+<p class="lead">Facebook published <strong>GSLM2</strong>, a collection on multi-stream speech representation and generative spoken language modelling.</p>
+<ul><li>This decides whether voice interfaces understand a conversation or just transcribe one.</li></ul>
+<p class="src">Source: <a href="https://huggingface.co/collections/facebook/gslm2" rel="noopener">Hugging Face</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">AI Tools &amp; Open Source</h2>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>A 9B model in 2.47GB</h3></div>
+<p class="lead">Literal Labs released <strong>Whittle 9B</strong>, a ternary model that weighs 2.47GB and is built to run locally.</p>
+<ul><li>Ternary arithmetic is why it fits on a laptop.</li></ul>
+<p class="src">Source: <a href="https://ainews.leverageai.com.au/case/literal-labs-whittle-9b-release" rel="noopener">AI News Radar</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>The draft model doing the work</h3></div>
+<p class="lead">Tencent published <strong>DSpine2</strong>, a 0.6B draft model for speculative decoding with Qwen4, trained on 128K-token sequences.</p>
+<ul><li>Proposing eight-token blocks: one anchor and seven drafts.</li><li>The fastest model in the stack is the small one nobody markets.</li></ul>
+<p class="src">Source: <a href="https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8" rel="noopener">Hugging Face</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Home Affairs hit</h3></div>
+<p class="lead">Australia's <strong>Department of Home Affairs</strong> has been hit by a cyber attack affecting its online services.</p>
+<ul><li>The department that writes the country's cyber strategy has the least comfortable briefing in government.</li></ul>
+<p class="src">Source: <a href="https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296" rel="noopener">ABC News</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Eighteen a day</h3></div>
+<p class="lead">Deloitte is dealing with a breach exposing staff data, and Sunday's leak-site tally stood at <strong>18 organisations in 24 hours</strong> from seven operators.</p>
+<ul><li>A number that arrives every day stops being news, and the attackers count on that.</li></ul>
+<p class="src">Source: <a href="https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/" rel="noopener">Help Net Security / Ransomnews</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>A leak holds the rocket</h3></div>
+<p class="lead">Starship Flight 16 was <strong>scrubbed 21 minutes before liftoff</strong> on Sunday after a leak in the ground-side propellant loading system; SpaceX is targeting today for the first double catch.</p>
+<ul><li>The hardest part of a rocket programme is the plumbing on the pad.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html" rel="noopener">CNBC</a></p>
+</article>
+</section>
+<section id="world"><h2 class="cat">World</h2>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Takaichi holds at 50.3%</h3></div>
+<p class="lead">Approval for Prime Minister <strong>Sanae Takaichi's</strong> cabinet is holding at 50.3%, with opinion split on a proposed nuclear submarine programme.</p>
+<ul><li>A stable Japanese prime minister with a contested defence question.</li></ul>
+<p class="src">Source: <a href="https://english.kyodonews.net/articles/-/95143" rel="noopener">Kyodo News</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Seoul's court takes the case</h3></div>
+<p class="lead">Korea's <strong>Constitutional Court</strong> is moving to full-bench deliberations in Jo's impeachment trial.</p>
+<ul><li>Courts have become where the hardest political arguments get settled.</li></ul>
+<p class="src">Source: <a href="https://en.yna.co.kr/view/AEN20261221004100315" rel="noopener">Yonhap</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Who gets to build the next model</h3></div>
+<p class="lead">Anthropic is expanding its <strong>safeguards on AI research</strong> and will block the use of Claude to pretrain new models.</p>
+<ul><li>Model providers are deciding who may build the next model: a power nobody voted for.</li></ul>
+<p class="src">Source: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="noopener">Anthropic / CNBC</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>A permanent room for Ponti</h3></div>
+<p class="lead">Milan's <strong>ADI Design Museum</strong> has opened a permanent space devoted to Gio Ponti.</p>
+<ul><li>Buildings, chairs, lamps and a magazine, all with the same hand.</li></ul>
+<p class="src">Source: <a href="https://www.initaly.it/en/articolo/a-milano-l-adi-design-museum-dedica-uno-spazio-permanente-a-gio-ponti-48469" rel="noopener">inITALY</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Architecture and geopolitics</h3></div>
+<p class="lead"><strong>MAXXI</strong> in Rome has opened an exhibition on how borders, territory and political authority shape the built environment, with ten participants.</p>
+<ul><li>Architecture's claim to be above politics no longer holds.</li></ul>
+<p class="src">Source: <a href="https://eutoday.net/rome-maxxi-frontiere-geopolitics-of-architecture/" rel="noopener">EU Today</a></p>
+</article>
+<article class="story" id="s21">
+<div class="story-head"><span class="num">21</span><h3>Twenty-four exhibitions in the Gulf</h3></div>
+<p class="lead">A guide published this weekend counts <strong>24 exhibitions</strong> across Abu Dhabi, Dubai and Al Ain, from the new Guggenheim to the Zayed National Museum.</p>
+<ul><li>A region can buy buildings quickly and a culture slowly.</li></ul>
+<p class="src">Source: <a href="https://www.thenationalnews.com/arts-culture/art-design/2026/12/20/uae-guide-museum-gallery-exhibitions-to-see-abu-dhabi-dubai/" rel="noopener">The National</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html" rel="noopener">CNBC / Investing.com</a> &mdash; Futures steady into a short week</li>
+<li><a href="https://www.yardeniquicktakes.com/economic-week-ahead-december-21-25/" rel="noopener">Yardeni / Morningstar</a> &mdash; A short week, front-loaded</li>
+<li><a href="https://en.sedaily.com/business/2026/12/21/dalpha-raises-47-billion-won-to-build-social-world-model" rel="noopener">Seoul Economic Daily</a> &mdash; Dalpha's social world model</li>
+<li><a href="https://www.akm.ru/eng/news/unconventional-startup-has-increased-its-value-to-4-5-billion-in-funding/" rel="noopener">AK&amp;M</a> &mdash; Two months old, $4.5 billion</li>
+<li><a href="https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/" rel="noopener">TrendForce</a> &mdash; Chip controls pass the Senate</li>
+<li><a href="https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/" rel="noopener">TrendForce</a> &mdash; TSMC studies 3D DRAM</li>
+<li><a href="https://www.trendforce.com/news/2026/12/21/news-lg-electronics-reportedly-beats-broadcom-to-metas-instagram-asic-project-eyes-2h27-completion/" rel="noopener">TrendForce</a> &mdash; LG beats Broadcom to Meta's chip</li>
+<li><a href="https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/" rel="noopener">MarkTechPost</a> &mdash; INTELLECT-4: 284B, open weights</li>
+<li><a href="https://research.meta.ai/blog/muse-glimmer-1-5" rel="noopener">Meta AI Research</a> &mdash; Muse Glimmer 1.5 goes local</li>
+<li><a href="https://huggingface.co/collections/facebook/gslm2" rel="noopener">Hugging Face</a> &mdash; Speech modelling, quietly</li>
+<li><a href="https://ainews.leverageai.com.au/case/literal-labs-whittle-9b-release" rel="noopener">AI News Radar</a> &mdash; A 9B model in 2.47GB</li>
+<li><a href="https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8" rel="noopener">Hugging Face</a> &mdash; The draft model doing the work</li>
+<li><a href="https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296" rel="noopener">ABC News</a> &mdash; Home Affairs hit</li>
+<li><a href="https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/" rel="noopener">Help Net Security / Ransomnews</a> &mdash; Eighteen a day</li>
+<li><a href="https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html" rel="noopener">CNBC</a> &mdash; A leak holds the rocket</li>
+<li><a href="https://english.kyodonews.net/articles/-/95143" rel="noopener">Kyodo News</a> &mdash; Takaichi holds at 50.3%</li>
+<li><a href="https://en.yna.co.kr/view/AEN20261221004100315" rel="noopener">Yonhap</a> &mdash; Seoul's court takes the case</li>
+<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="noopener">Anthropic / CNBC</a> &mdash; Who gets to build the next model</li>
+<li><a href="https://www.initaly.it/en/articolo/a-milano-l-adi-design-museum-dedica-uno-spazio-permanente-a-gio-ponti-48469" rel="noopener">inITALY</a> &mdash; A permanent room for Ponti</li>
+<li><a href="https://eutoday.net/rome-maxxi-frontiere-geopolitics-of-architecture/" rel="noopener">EU Today</a> &mdash; Architecture and geopolitics</li>
+<li><a href="https://www.thenationalnews.com/arts-culture/art-design/2026/12/20/uae-guide-museum-gallery-exhibitions-to-see-abu-dhabi-dubai/" rel="noopener">The National</a> &mdash; Twenty-four exhibitions in the Gulf</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
