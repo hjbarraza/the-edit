@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Tuesday, December 22, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Tuesday, December 22, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#chips">Chips</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#security">Security</a><a href="#space">Space</a><a href="#policy">Policy</a><a href="#culture">Culture</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Tuesday, December 22, 2026</h1>
+<p class="dek">A booster caught at last, a chip bill that passed unanimously, a model that hunts exploits, and a tax authority that lost 600,000 records.</p>
+<p class="meta">20 stories &middot; 11:01 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:01</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Fourth straight session, and a short week</h3></div>
+<p class="lead">US futures were little changed overnight after Wall Street's <strong>fourth consecutive up session</strong>, and desks have started saying Santa rally out loud.</p>
+<ul><li>The week is short and the calendar thin.</li><li>A real statistical pattern and a terrible investment thesis.</li></ul>
+<p class="src">Source: <a href="https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206" rel="noopener">Investing.com</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Lambda's $33 billion Alabama campus</h3></div>
+<p class="lead">Lambda is planning a <strong>$33bn gigawatt-scale campus</strong> in Alabama, with nearly 70% of the investment going to machines rather than concrete.</p>
+<ul><li>A power station that happens to have a roof.</li></ul>
+<p class="src">Source: <a href="https://www.datacenterfrontier.com/colocation/article/55421653/inside-lambdas-33-billion-plan-for-a-gigawatt-scale-alabama-data-center-campus" rel="noopener">Data Center Frontier</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>The power bill arrives</h3></div>
+<p class="lead"><strong>CoreWeave</strong> has committed more than $6.1bn in Ellisville, Mississippi, and South Korea approved another <strong>$7.6bn for a 6.5GW Texas gas plant</strong> for AI data centres, taking its total to $10bn.</p>
+<ul><li>The AI boom has become a gas-fired electricity business.</li></ul>
+<p class="src">Source: <a href="https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/" rel="noopener">Mississippi Development Authority / AI Agent Update</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>House passes the chip bill</h3></div>
+<p class="lead">The House passed the semiconductor <strong>export bill unanimously</strong>; it now goes to the president. Beijing has threatened retaliation and European allies have warned about its reach.</p>
+<ul><li>Unanimous votes in a divided Congress are usually about something nobody defends at home.</li><li>Signature had not happened at the time of writing.</li></ul>
+<p class="src">Source: <a href="https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china" rel="noopener">France 24</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Batteries change customer</h3></div>
+<p class="lead">South Korea's battery makers are moving beyond cars into <strong>robots, drones and physical AI</strong>.</p>
+<ul><li>The battery business spent a decade being a car business.</li></ul>
+<p class="src">Source: <a href="https://www.ajupress.com/view/20261221144601380" rel="noopener">Aju Press</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Claude Opus 5.6 and Sonnet 5.6</h3></div>
+<p class="lead">Anthropic released <strong>Claude Opus 5.6 and Sonnet 5.6</strong>, aimed at coding and professional work.</p>
+<ul><li>Version numbers now arrive faster than evals can absorb.</li></ul>
+<p class="src">Source: <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener">Anthropic</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>A model that writes exploits and fixes</h3></div>
+<p class="lead"><strong>GPT-6.2 Cyber</strong> is built for autonomous security research: working exploits and tested fixes, even without source code.</p>
+<ul><li>A model that writes the exploit is a weapon; one that writes the fix is a business.</li></ul>
+<p class="src">Source: <a href="https://openai.com/index/introducing-gpt-6-2-cyber" rel="noopener">OpenAI</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Early access as a product</h3></div>
+<p class="lead">OpenAI launched <strong>Voyager</strong>, giving selected companies and researchers access to capabilities before everyone else.</p>
+<ul><li>The most valuable product in the industry, and the one nobody can audit.</li></ul>
+<p class="src">Source: <a href="https://openai.com/index/voyager/" rel="noopener">OpenAI / CNBC</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Sage-A1.5-27B, Apache 2.0</h3></div>
+<p class="lead">Shanghai AI Lab released <strong>Sage-A1.5-27B</strong>: dense 27B on Qwen3.8, 262,144-token context, 93.2 on GAIA in its own evaluation, Apache 2.0.</p>
+<ul><li>An Apache licence on a research agent is the Chinese labs' strategy, and it is working.</li></ul>
+<p class="src">Source: <a href="https://aiexplorershub.com/news/2026-12-21-shanghai-ai-laboratory-releases-sage-a1-5-27b-an-apache-2-0-dense-27b-research-a/" rel="noopener">AI Explorers Hub</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">AI Tools &amp; Open Source</h2>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Earendil funds the harness</h3></div>
+<p class="lead"><strong>Earendil</strong> raised $25m in seed funding to build open-source harnesses for AI agents.</p>
+<ul><li>The harness, not the model, is where the engineering lives.</li></ul>
+<p class="src">Source: <a href="https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/" rel="noopener">SiliconANGLE</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>EUR 21m for on-device AI</h3></div>
+<p class="lead"><strong>Desert Ant Labs</strong> raised EUR 21m to work on on-device AI.</p>
+<ul><li>The device is where the data already is.</li></ul>
+<p class="src">Source: <a href="https://docs.cubence.com/en/news/2026-12-22/20261222-desert-ant-on-device-ai-funding" rel="noopener">Cubence</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>A day arguing about a tokenizer</h3></div>
+<p class="lead">A Hacker News thread with hundreds of points reported <strong>Opus 5.6 refusing to write a tokenizer</strong>.</p>
+<ul><li>Not a story about capability, but about what the model was taught to be careful of.</li></ul>
+<p class="src">Source: <a href="https://news.ycombinator.com/item?id=50999227" rel="noopener">Hacker News</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>600,000 records at the tax office</h3></div>
+<p class="lead">Belgium's tax authority was hit by a cyber attack affecting <strong>600,000 people</strong>; about 27,000 also had addresses and bank account numbers exposed.</p>
+<ul><li>The one dataset every citizen cannot opt out of, four days before Christmas.</li></ul>
+<p class="src">Source: <a href="https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people" rel="noopener">Euronews</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Eurostar's supplier problem</h3></div>
+<p class="lead"><strong>Eurostar</strong> disclosed a data breach through a third-party software provider, with customer names, emails and travel details possibly taken.</p>
+<ul><li>The second hack of a big European rail operator in a few weeks.</li></ul>
+<p class="src">Source: <a href="https://therecord.media/eurostar-cyberattack-europe-trains" rel="noopener">The Record</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space &amp; Science</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>The booster comes back</h3></div>
+<p class="lead">Starship Flight 16 launched from Starbase and <strong>caught the Super Heavy booster</strong> about 6.5 minutes in: first catch since Flight 8 and the first of a V3 booster. Ship 43 is in orbit, with its own return attempt today.</p>
+<ul><li>Two years of catching nothing, then a clean one.</li></ul>
+<p class="src">Source: <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites" rel="noopener">Space.com</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>The two unglamorous quantum problems</h3></div>
+<p class="lead">Two papers in one week: learned <strong>parallel decoding for real-time error correction</strong>, and a long-lived <strong>photonic quantum memory</strong> at a magic magnetic field.</p>
+<ul><li>Error correction and memory decide whether quantum computing ever becomes useful.</li></ul>
+<p class="src">Source: <a href="https://www.nature.com/articles/s42256-026-01337-2" rel="noopener">Nature Machine Intelligence / Nature Communications</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Europe bans the worst use, delays the rest</h3></div>
+<p class="lead">The EU's ban on AI applications generating <strong>non-consensual intimate imagery</strong> took effect this month, while high-risk obligations moved to December 2027 under the omnibus.</p>
+<ul><li>Seen to act, without paying for it yet.</li></ul>
+<p class="src">Source: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" rel="noopener">European Commission / Diginomica</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Architecture for other species</h3></div>
+<p class="lead"><strong>Flyway City</strong>, co-curated by Studio Gang, opens in Chicago: architecture for a flourishing ecosystem.</p>
+<ul><li>The most interesting practice now is about the other species a building shares a block with.</li></ul>
+<p class="src">Source: <a href="https://www.choosechicago.com/event/flyway-city-architecture-for-a-flourishing-ecosystem/2026-12-22/" rel="noopener">Choose Chicago</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Milan's December shows</h3></div>
+<p class="lead">Salone Milano published its guide to the <strong>design and art exhibitions</strong> to see in December.</p>
+<ul><li>The shows that open in the last two weeks of December are the ones the dealers like.</li></ul>
+<p class="src">Source: <a href="https://www.salonemilano.it/en/articles/exhibitions-december-2026-art-design" rel="noopener">Salone Milano</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>A pavilion at Purana Qila</h3></div>
+<p class="lead">A new <strong>pavilion at Purana Qila</strong> in Delhi is built around light and shade, turning a courtyard into a garden.</p>
+<ul><li>The best thing a city can do with a 16th-century fort is give people a reason to sit in it.</li></ul>
+<p class="src">Source: <a href="https://www.newindianexpress.com/cities/chennai/2026/Dec/22/a-shared-sky-how-light-and-nature-shape-a-pavilion-at-purana-qila" rel="noopener">The New Indian Express</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206" rel="noopener">Investing.com</a> &mdash; Fourth straight session, and a short week</li>
+<li><a href="https://www.datacenterfrontier.com/colocation/article/55421653/inside-lambdas-33-billion-plan-for-a-gigawatt-scale-alabama-data-center-campus" rel="noopener">Data Center Frontier</a> &mdash; Lambda's $33 billion Alabama campus</li>
+<li><a href="https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/" rel="noopener">Mississippi Development Authority / AI Agent Update</a> &mdash; The power bill arrives</li>
+<li><a href="https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china" rel="noopener">France 24</a> &mdash; House passes the chip bill</li>
+<li><a href="https://www.ajupress.com/view/20261221144601380" rel="noopener">Aju Press</a> &mdash; Batteries change customer</li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener">Anthropic</a> &mdash; Claude Opus 5.6 and Sonnet 5.6</li>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber" rel="noopener">OpenAI</a> &mdash; A model that writes exploits and fixes</li>
+<li><a href="https://openai.com/index/voyager/" rel="noopener">OpenAI / CNBC</a> &mdash; Early access as a product</li>
+<li><a href="https://aiexplorershub.com/news/2026-12-21-shanghai-ai-laboratory-releases-sage-a1-5-27b-an-apache-2-0-dense-27b-research-a/" rel="noopener">AI Explorers Hub</a> &mdash; Sage-A1.5-27B, Apache 2.0</li>
+<li><a href="https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/" rel="noopener">SiliconANGLE</a> &mdash; Earendil funds the harness</li>
+<li><a href="https://docs.cubence.com/en/news/2026-12-22/20261222-desert-ant-on-device-ai-funding" rel="noopener">Cubence</a> &mdash; EUR 21m for on-device AI</li>
+<li><a href="https://news.ycombinator.com/item?id=50999227" rel="noopener">Hacker News</a> &mdash; A day arguing about a tokenizer</li>
+<li><a href="https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people" rel="noopener">Euronews</a> &mdash; 600,000 records at the tax office</li>
+<li><a href="https://therecord.media/eurostar-cyberattack-europe-trains" rel="noopener">The Record</a> &mdash; Eurostar's supplier problem</li>
+<li><a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites" rel="noopener">Space.com</a> &mdash; The booster comes back</li>
+<li><a href="https://www.nature.com/articles/s42256-026-01337-2" rel="noopener">Nature Machine Intelligence / Nature Communications</a> &mdash; The two unglamorous quantum problems</li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" rel="noopener">European Commission / Diginomica</a> &mdash; Europe bans the worst use, delays the rest</li>
+<li><a href="https://www.choosechicago.com/event/flyway-city-architecture-for-a-flourishing-ecosystem/2026-12-22/" rel="noopener">Choose Chicago</a> &mdash; Architecture for other species</li>
+<li><a href="https://www.salonemilano.it/en/articles/exhibitions-december-2026-art-design" rel="noopener">Salone Milano</a> &mdash; Milan's December shows</li>
+<li><a href="https://www.newindianexpress.com/cities/chennai/2026/Dec/22/a-shared-sky-how-light-and-nature-shape-a-pavilion-at-purana-qila" rel="noopener">The New Indian Express</a> &mdash; A pavilion at Purana Qila</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
