@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Wednesday, December 23, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Wednesday, December 23, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#chips">Chips</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#security">Security</a><a href="#space">Space</a><a href="#world">World</a><a href="#culture">Culture</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Wednesday, December 23, 2026</h1>
+<p class="dek">A double catch, a chip bill that hits its own side, 27 million insurance records, and nine lessons from a year of buildings.</p>
+<p class="meta">20 stories &middot; 10:08 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 10:08</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Futures steady after the chip selloff</h3></div>
+<p class="lead">US futures were little changed overnight, after Wall Street fell on the <strong>chip export curbs</strong>.</p>
+<ul><li>Two and a half sessions left this week: early close tomorrow, closed Friday.</li><li>December's argument moved from next year to a bill.</li></ul>
+<p class="src">Source: <a href="https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html" rel="noopener">Investing.com via Yahoo Finance</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Oil jumps on attacks on Saudi facilities</h3></div>
+<p class="lead">Oil rose after the Houthis claimed <strong>retaliatory attacks on Saudi energy facilities</strong>, and a Saudi strike on a camp in Yemen reportedly killed at least 19.</p>
+<ul><li>The casualty figure is the Houthis' account.</li><li>Oil is how a war arrives in another country's inflation data.</li></ul>
+<p class="src">Source: <a href="https://www.theguardian.com/world/2026/dec/23/all" rel="noopener">The Guardian</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>$100m for data centres</h3></div>
+<p class="lead">Israel's <strong>Majestic Labs</strong> raised $100m to build data centres.</p>
+<ul><li>The money is going to buildings, power and land rather than models.</li></ul>
+<p class="src">Source: <a href="https://www.akm.ru/eng/news/israeli-ai-startup-majestic-labs-has-raised-100-million-to-develop-data-centers/" rel="noopener">AK&amp;M</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>The bill hits its own side</h3></div>
+<p class="lead">Analysts say the new export curbs will hit <strong>equipment suppliers and allied countries</strong> that still depend on Chinese demand.</p>
+<ul><li>You aim at one company and hit a supply chain in four countries.</li></ul>
+<p class="src">Source: <a href="https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906" rel="noopener">CNA</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Micron turns to silicon carbide</h3></div>
+<p class="lead">Micron is using <strong>silicon carbide</strong> to deal with heat in high-bandwidth memory.</p>
+<ul><li>HBM is a thermal engineering problem wearing a memory label.</li></ul>
+<p class="src">Source: <a href="https://en.etnews.com/20261223200006" rel="noopener">Electronic Times</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Samsung and Broadcom take packaging seriously</h3></div>
+<p class="lead">Samsung is verifying <strong>panel-level packaging</strong> with Broadcom for next-generation AI accelerators, using rectangular panels instead of round wafers.</p>
+<ul><li>Packaging is where the performance is now won.</li></ul>
+<p class="src">Source: <a href="https://news.jkn.co.kr/editions/english/post/1188994" rel="noopener">JKN</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Substrates booked to 2035</h3></div>
+<p class="lead"><strong>Ibiden's</strong> substrate capacity is reportedly nearly sold out through 2035, with no room left for Chinese customers.</p>
+<ul><li>A component nobody has heard of is booked a decade ahead.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/" rel="noopener">TrendForce</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>STMicro's laser deal with AWS</h3></div>
+<p class="lead"><strong>STMicroelectronics</strong> signed a multibillion-dollar multiyear laser supply deal with AWS, its second with the cloud company.</p>
+<ul><li>The optical link between racks became a strategic resource.</li></ul>
+<p class="src">Source: <a href="https://biz.chosun.com/en/en-it/2026/12/23/2UM2GGL24BDS7OQN3X54M5X2TY/" rel="noopener">ChosunBiz</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Kimi K3.2 Flash runs on Chinese silicon</h3></div>
+<p class="lead">Moonshot released <strong>Kimi K3.2 Flash</strong>: up to a million tokens of context, native image and video, and support for Huawei and Alibaba chips.</p>
+<ul><li>A Chinese model built for Chinese silicon: the controls answered with a product.</li></ul>
+<p class="src">Source: <a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/" rel="noopener">TechNode</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Mistral Discovery</h3></div>
+<p class="lead">Mistral launched <strong>Discovery</strong>, described as frontier AI in the hands of scientists, and it topped Hacker News for a day.</p>
+<ul><li>The interesting AI products of next year are tools pointed at problems, not chat windows.</li></ul>
+<p class="src">Source: <a href="https://news.ycombinator.com/item?id=51008586" rel="noopener">Hacker News / Mistral</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">AI Tools &amp; Open Source</h2>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Local inference gets cheaper</h3></div>
+<p class="lead">A <strong>llama.cpp</strong> build added Vulkan support for FP8 KV cache with flash attention: better local inference on non-Nvidia cards.</p>
+<ul><li>The price of AI falls in pull requests nobody announces.</li></ul>
+<p class="src">Source: <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13636" rel="noopener">GitHub</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>27.6 million insurance records</h3></div>
+<p class="lead"><strong>Sompo Japan Insurance</strong> warned of a breach exposing 27.6 million records.</p>
+<ul><li>The notification letters are the real incident.</li></ul>
+<p class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/" rel="noopener">BleepingComputer</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>France's press cards leaked</h3></div>
+<p class="lead">France's <strong>press card commission</strong> was hit, with personal data of thousands of journalists leaked.</p>
+<ul><li>A list of who holds a press card is a list of people worth targeting.</li></ul>
+<p class="src">Source: <a href="https://www.lemonde.fr/en/pixels/article/2026/12/22/cyberattack-on-france-s-press-card-commission-personal-data-of-thousands-of-journalists-leaked_6810521_13.html" rel="noopener">Le Monde</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Ivanti shuts its service cloud</h3></div>
+<p class="lead"><strong>Ivanti</strong> shut down its ITSM cloud environments after what is described as an AI-driven cyberattack.</p>
+<ul><li>The helpdesk is the most privileged and least watched system in most companies.</li></ul>
+<p class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/" rel="noopener">BleepingComputer</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>A double catch, complete</h3></div>
+<p class="lead">Starship Flight 16 recovered <strong>both stages</strong>: booster Monday, ship Tuesday. The first full recovery of an orbital launch system.</p>
+<ul><li>Two years of catching nothing, then both halves in one mission.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html" rel="noopener">CNBC</a></p>
+</article>
+</section>
+<section id="world"><h2 class="cat">World</h2>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Iran, Kuwait and an unconfirmed claim</h3></div>
+<p class="lead">US-Iran tension continues, and Tehran claims an attack in <strong>Kuwait</strong> that the Gulf states have not confirmed.</p>
+<ul><li>The Gulf sells safety; every unclaimed attack tests the promise.</li></ul>
+<p class="src">Source: <a href="https://www.firstpost.com/world/globe-at-a-glance-from-trump-eisenkot-talks-to-us-iran-tensions-and-ai-chip-curbs-14068423.html" rel="noopener">Firstpost</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Aid to Israel under discussion</h3></div>
+<p class="lead">The White House has signalled <strong>discussions about ending military aid to Israel</strong>, according to a diplomatic roundup.</p>
+<ul><li>Aid is the quietest lever in US foreign policy and the loudest to take away.</li></ul>
+<p class="src">Source: <a href="https://www.firstpost.com/world/globe-at-a-glance-from-trump-eisenkot-talks-to-us-iran-tensions-and-ai-chip-curbs-14068423.html" rel="noopener">Firstpost</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Nine lessons from a year of buildings</h3></div>
+<p class="lead">A year-in-review picks <strong>nine lessons</strong> from 2026's most compelling buildings, from LACMA's concrete sprawl to solar-shingle gables in Bruges.</p>
+<ul><li>Civic generosity and material restraint: the money got tighter and the buildings got better.</li></ul>
+<p class="src">Source: <a href="https://www.worldarchidesign.com/article/nine-lessons-from-the-years-most-compelling-buildings" rel="noopener">World Architecture Design</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Gaudi at a hundred</h3></div>
+<p class="lead">Taipei is showing <strong>Gaudi: Back to the Origins</strong>, a centenary exhibition tracing his work to its sources.</p>
+<ul><li>He built curves when everybody else was building boxes.</li></ul>
+<p class="src">Source: <a href="https://anthology-art.org/en/exhibitions/manual-gaudi-back-to-the-origins-2026" rel="noopener">Taipei Art Anthology</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Who designs the museum room</h3></div>
+<p class="lead">Frieze published a conversation between <strong>Kulapat Yantrasast and Lina Ghotmeh</strong> on the future of museum displays.</p>
+<ul><li>Museum display has changed more in ten years than the fifty before it.</li></ul>
+<p class="src">Source: <a href="https://www.frieze.com/article/frieze-masters-talks-podcast-2026-episode-3-future-museum-displays-kulapat-yantrasast-lina-ghotmeh" rel="noopener">Frieze</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html" rel="noopener">Investing.com via Yahoo Finance</a> &mdash; Futures steady after the chip selloff</li>
+<li><a href="https://www.theguardian.com/world/2026/dec/23/all" rel="noopener">The Guardian</a> &mdash; Oil jumps on attacks on Saudi facilities</li>
+<li><a href="https://www.akm.ru/eng/news/israeli-ai-startup-majestic-labs-has-raised-100-million-to-develop-data-centers/" rel="noopener">AK&amp;M</a> &mdash; $100m for data centres</li>
+<li><a href="https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906" rel="noopener">CNA</a> &mdash; The bill hits its own side</li>
+<li><a href="https://en.etnews.com/20261223200006" rel="noopener">Electronic Times</a> &mdash; Micron turns to silicon carbide</li>
+<li><a href="https://news.jkn.co.kr/editions/english/post/1188994" rel="noopener">JKN</a> &mdash; Samsung and Broadcom take packaging seriously</li>
+<li><a href="https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/" rel="noopener">TrendForce</a> &mdash; Substrates booked to 2035</li>
+<li><a href="https://biz.chosun.com/en/en-it/2026/12/23/2UM2GGL24BDS7OQN3X54M5X2TY/" rel="noopener">ChosunBiz</a> &mdash; STMicro's laser deal with AWS</li>
+<li><a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/" rel="noopener">TechNode</a> &mdash; Kimi K3.2 Flash runs on Chinese silicon</li>
+<li><a href="https://news.ycombinator.com/item?id=51008586" rel="noopener">Hacker News / Mistral</a> &mdash; Mistral Discovery</li>
+<li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13636" rel="noopener">GitHub</a> &mdash; Local inference gets cheaper</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/" rel="noopener">BleepingComputer</a> &mdash; 27.6 million insurance records</li>
+<li><a href="https://www.lemonde.fr/en/pixels/article/2026/12/22/cyberattack-on-france-s-press-card-commission-personal-data-of-thousands-of-journalists-leaked_6810521_13.html" rel="noopener">Le Monde</a> &mdash; France's press cards leaked</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/" rel="noopener">BleepingComputer</a> &mdash; Ivanti shuts its service cloud</li>
+<li><a href="https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html" rel="noopener">CNBC</a> &mdash; A double catch, complete</li>
+<li><a href="https://www.firstpost.com/world/globe-at-a-glance-from-trump-eisenkot-talks-to-us-iran-tensions-and-ai-chip-curbs-14068423.html" rel="noopener">Firstpost</a> &mdash; Iran, Kuwait and an unconfirmed claim</li>
+<li><a href="https://www.firstpost.com/world/globe-at-a-glance-from-trump-eisenkot-talks-to-us-iran-tensions-and-ai-chip-curbs-14068423.html" rel="noopener">Firstpost</a> &mdash; Aid to Israel under discussion</li>
+<li><a href="https://www.worldarchidesign.com/article/nine-lessons-from-the-years-most-compelling-buildings" rel="noopener">World Architecture Design</a> &mdash; Nine lessons from a year of buildings</li>
+<li><a href="https://anthology-art.org/en/exhibitions/manual-gaudi-back-to-the-origins-2026" rel="noopener">Taipei Art Anthology</a> &mdash; Gaudi at a hundred</li>
+<li><a href="https://www.frieze.com/article/frieze-masters-talks-podcast-2026-episode-3-future-museum-displays-kulapat-yantrasast-lina-ghotmeh" rel="noopener">Frieze</a> &mdash; Who designs the museum room</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
