@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Thursday, December 24, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Thursday, December 24, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#chips">Chips</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#security">Security</a><a href="#world">World</a><a href="#robotics">Robotics</a><a href="#culture">Culture</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Thursday, December 24, 2026</h1>
+<p class="dek">Half a session and a truce, a billion dollars against language models, rare earths as the answer to a chip bill, and a robot clocking in at the factory.</p>
+<p class="meta">20 stories &middot; 11:20 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:20</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Half a session and a truce</h3></div>
+<p class="lead">Christmas Eve means an early close at 1pm New York and a shut market tomorrow, and the news doing the lifting is an expected <strong>US-China trade truce extension</strong>.</p>
+<ul><li>Samsung and SK hynix rose in Seoul on the truce talk.</li><li>The cheapest stimulus available to two governments that agree on nothing else.</li></ul>
+<p class="src">Source: <a href="https://www.news1.kr/en/economy/1000023738" rel="noopener">News1 / Nasdaq Trader</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Elephantech raises for AI server hardware</h3></div>
+<p class="lead">Japan's <strong>Elephantech</strong> raised 11.1bn yen, about $68m, to go after AI server hardware.</p>
+<ul><li>Japan's edge is materials and process, not models or fabs.</li></ul>
+<p class="src">Source: <a href="https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972" rel="noopener">DealStreetAsia</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Amazon signs a reactor deal</h3></div>
+<p class="lead">Amazon has a <strong>20-year nuclear deal with Vistra</strong> and is exploring 12 small modular reactors at Beaver Valley, Pennsylvania, with a 960MW X-energy deployment in view.</p>
+<ul><li>Hyperscalers went from renewable credits to reactor deals in 18 months.</li><li>Nobody has explained what that does to everybody else's electricity bill.</li></ul>
+<p class="src">Source: <a href="https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/" rel="noopener">Utility Dive</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>The tariff rule behind the reactor</h3></div>
+<p class="lead">Texas regulators approved a <strong>net metering arrangement</strong> for Vistra earlier this month, and the Amazon announcement followed.</p>
+<ul><li>Every energy transition is a spreadsheet before it is a power plant.</li></ul>
+<p class="src">Source: <a href="https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/" rel="noopener">Utility Dive</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Memory deals go to seven years</h3></div>
+<p class="lead">Samsung and SK hynix are extending memory supply agreements with customers from <strong>five years to seven</strong>.</p>
+<ul><li>When buyers ask for seven years, the shortage is a contract, not a forecast.</li></ul>
+<p class="src">Source: <a href="https://en.sedaily.com/finance/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years-1" rel="noopener">Seoul Economic Daily</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Beijing reaches for the periodic table</h3></div>
+<p class="lead">China is weighing <strong>broad rare earth export restrictions</strong>, including a possible ban, in retaliation for the US chip bill.</p>
+<ul><li>A chip plant can be built elsewhere; a separation line cannot be switched on in a quarter.</li><li>Reported as under consideration, not announced.</li></ul>
+<p class="src">Source: <a href="https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/" rel="noopener">The Japan Times / The Guardian</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Intel sends more work to TSMC</h3></div>
+<p class="lead">Intel is reportedly sending more <strong>Nova Lake</strong> production to TSMC, using N2P for most of the chip.</p>
+<ul><li>Flagged as a rumour from a single outlet.</li><li>Every time the products win, the foundry story gets harder to tell.</li></ul>
+<p class="src">Source: <a href="https://fudzilla.com/intel-sends-more-nova-lake-chips-to-tsmc/" rel="noopener">Fudzilla (reported)</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>A billion dollars against language models</h3></div>
+<p class="lead">Yann LeCun's <strong>Advanced Machine Intelligence</strong> raised $1.03bn to bet on world models rather than LLMs.</p>
+<ul><li>A large amount of money placed against the consensus.</li><li>The question is whether a world model can be sold before it can be demonstrated.</li></ul>
+<p class="src">Source: <a href="https://agihunt.info/p/1a23911f3495f59cc28783b2c25" rel="noopener">AGI Hunt</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>GLM 5.4 and the looped transformer</h3></div>
+<p class="lead">Z.AI open-sourced <strong>GLM 5.4</strong>, its first looped transformer, claiming parity with 2-3 trillion parameter models.</p>
+<ul><li>Looped architectures buy depth by reusing weights instead of adding them.</li><li>The parity claim is Z.AI's own.</li></ul>
+<p class="src">Source: <a href="https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/" rel="noopener">OfficeChai</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>The tools stop agreeing</h3></div>
+<p class="lead">Claude Opus 5.6 users spent two days reporting <strong>usage limits, refusals and delays</strong>, and a thread titled Claude is stopping my everything topped Hacker News.</p>
+<ul><li>The reliability question is not capability, but whether it will do the work again tomorrow.</li></ul>
+<p class="src">Source: <a href="https://thevibeblog.com/en/vb-4947c6b3/" rel="noopener">TheVibeBlog / Hacker News</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">AI Tools &amp; Open Source</h2>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Turning failures into training data</h3></div>
+<p class="lead">A former Mercor lead has launched a <strong>San Francisco data lab</strong> that turns real-world agent failures into training environments.</p>
+<ul><li>Everybody can generate successes; the pipeline for failures is the asset.</li></ul>
+<p class="src">Source: <a href="https://agihunt.info/p/1a256ba72fa102e7d7afe9d67aa" rel="noopener">AGI Hunt</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Fidelity pension data stolen</h3></div>
+<p class="lead"><strong>Fidelity's</strong> pension business says customer data was stolen: names, emails, dates of birth and postcodes.</p>
+<ul><li>A pension is the one account you cannot reset and start again.</li></ul>
+<p class="src">Source: <a href="https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack" rel="noopener">The Guardian</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>USPS confirms an attack</h3></div>
+<p class="lead">The <strong>US Postal Service</strong> confirmed a cyber attack after data theft, and says delivery continues through Christmas.</p>
+<ul><li>The last piece of infrastructure that touches everybody.</li></ul>
+<p class="src">Source: <a href="https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas" rel="noopener">TechRadar</a></p>
+</article>
+</section>
+<section id="world"><h2 class="cat">Space &amp; World</h2>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>SpaceX admits throttling Ukraine</h3></div>
+<p class="lead"><strong>SpaceX</strong> has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first reported.</p>
+<ul><li>A private company made a decision about a war's communications without saying so.</li></ul>
+<p class="src">Source: <a href="https://www.axios.com/world/2026/12/24" rel="noopener">Axios</a></p>
+</article>
+</section>
+<section id="robotics"><h2 class="cat">Robotics</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>A robot clocks in</h3></div>
+<p class="lead"><strong>Unitree's G1-D</strong> dual-arm humanoid has gone to work in a Chinese car interior parts factory, loading and unloading light components.</p>
+<ul><li>Adoption looks like the least glamorous task on the line.</li></ul>
+<p class="src">Source: <a href="https://chinaaiwire.com/news/unitree-g1-d-car-parts-factory" rel="noopener">China AI Wire</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>A forklift with a face</h3></div>
+<p class="lead"><strong>KNR Systems</strong> showed a super humanoid with a 1,300lb lifting capacity, legs rated to three tonnes and a 300kgf grip.</p>
+<ul><li>The humanoid market is splitting into a butler and a forklift with a face.</li></ul>
+<p class="src">Source: <a href="https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot" rel="noopener">Interesting Engineering</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Beijing builds the supply chain first</h3></div>
+<p class="lead">Beijing's <strong>X-Humanoid</strong> centre launched a symbiosis initiative with ecosystem partners at its conference in E-Town.</p>
+<ul><li>The electric-car playbook, applied to robots.</li></ul>
+<p class="src">Source: <a href="https://english.beijing.gov.cn/beijinginfo/sci/latesttrends/202612/t20261223_5012513.html" rel="noopener">Beijing municipal government</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Beyeler shows its collection</h3></div>
+<p class="lead">The <strong>Fondation Beyeler</strong> opened Constellations, the largest exhibition of its collection, around 230 works, built around art and architecture.</p>
+<ul><li>A collection show is usually an excuse to clean the storeroom; this one is an argument.</li></ul>
+<p class="src">Source: <a href="https://www.riehen-tourismus.ch/en/node/3340" rel="noopener">Riehen Tourismus</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Boston's first all-woman firm</h3></div>
+<p class="lead">An MIT talk today on <strong>Howe, Manning and Almy</strong>, Boston's first all-woman architecture firm, and what it changed.</p>
+<ul><li>The record of who did the work is thinner than the record of who signed it.</li></ul>
+<p class="src">Source: <a href="https://calendar.mit.edu/event/howe-manning-almy" rel="noopener">MIT Events</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>The architecture books of the year</h3></div>
+<p class="lead">The Architect's Newspaper published its <strong>architecture books of 2026</strong>, from Gordon Matta-Clark to Gaza and Dallas.</p>
+<ul><li>The best writing was about who decides what a place is for.</li></ul>
+<p class="src">Source: <a href="https://www.archpaper.com/2026/12/architecture-books-2026/" rel="noopener">The Architect's Newspaper</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.news1.kr/en/economy/1000023738" rel="noopener">News1 / Nasdaq Trader</a> &mdash; Half a session and a truce</li>
+<li><a href="https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972" rel="noopener">DealStreetAsia</a> &mdash; Elephantech raises for AI server hardware</li>
+<li><a href="https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/" rel="noopener">Utility Dive</a> &mdash; Amazon signs a reactor deal</li>
+<li><a href="https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/" rel="noopener">Utility Dive</a> &mdash; The tariff rule behind the reactor</li>
+<li><a href="https://en.sedaily.com/finance/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years-1" rel="noopener">Seoul Economic Daily</a> &mdash; Memory deals go to seven years</li>
+<li><a href="https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/" rel="noopener">The Japan Times / The Guardian</a> &mdash; Beijing reaches for the periodic table</li>
+<li><a href="https://fudzilla.com/intel-sends-more-nova-lake-chips-to-tsmc/" rel="noopener">Fudzilla (reported)</a> &mdash; Intel sends more work to TSMC</li>
+<li><a href="https://agihunt.info/p/1a23911f3495f59cc28783b2c25" rel="noopener">AGI Hunt</a> &mdash; A billion dollars against language models</li>
+<li><a href="https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/" rel="noopener">OfficeChai</a> &mdash; GLM 5.4 and the looped transformer</li>
+<li><a href="https://thevibeblog.com/en/vb-4947c6b3/" rel="noopener">TheVibeBlog / Hacker News</a> &mdash; The tools stop agreeing</li>
+<li><a href="https://agihunt.info/p/1a256ba72fa102e7d7afe9d67aa" rel="noopener">AGI Hunt</a> &mdash; Turning failures into training data</li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack" rel="noopener">The Guardian</a> &mdash; Fidelity pension data stolen</li>
+<li><a href="https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas" rel="noopener">TechRadar</a> &mdash; USPS confirms an attack</li>
+<li><a href="https://www.axios.com/world/2026/12/24" rel="noopener">Axios</a> &mdash; SpaceX admits throttling Ukraine</li>
+<li><a href="https://chinaaiwire.com/news/unitree-g1-d-car-parts-factory" rel="noopener">China AI Wire</a> &mdash; A robot clocks in</li>
+<li><a href="https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot" rel="noopener">Interesting Engineering</a> &mdash; A forklift with a face</li>
+<li><a href="https://english.beijing.gov.cn/beijinginfo/sci/latesttrends/202612/t20261223_5012513.html" rel="noopener">Beijing municipal government</a> &mdash; Beijing builds the supply chain first</li>
+<li><a href="https://www.riehen-tourismus.ch/en/node/3340" rel="noopener">Riehen Tourismus</a> &mdash; Beyeler shows its collection</li>
+<li><a href="https://calendar.mit.edu/event/howe-manning-almy" rel="noopener">MIT Events</a> &mdash; Boston's first all-woman firm</li>
+<li><a href="https://www.archpaper.com/2026/12/architecture-books-2026/" rel="noopener">The Architect's Newspaper</a> &mdash; The architecture books of the year</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
