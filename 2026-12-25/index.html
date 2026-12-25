@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Friday, December 25, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Friday, December 25, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#models">Models</a><a href="#security">Security</a><a href="#world">World</a><a href="#policy">Policy</a><a href="#culture">Culture</a><a href="#year">The Year</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Christmas Day edition &middot; daily snapshot, not a live feed</p>
+<h1>Friday, December 25, 2026</h1>
+<p class="dek">A bill about to be signed, seven-cent tokens from Tencent, twenty million records across four breaches, and three arguments about what this year meant.</p>
+<p class="meta">20 stories &middot; 10:31 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 10:31</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>The bill gets a signature</h3></div>
+<p class="lead">President Trump said on Thursday he will <strong>sign the export-control legislation</strong>, having earlier warned the bill was a problem.</p>
+<ul><li>Congress passed it overwhelmingly, so the veto was never really available.</li><li>Signature announced, not yet done.</li></ul>
+<p class="src">Source: <a href="https://www.axios.com/technology/2026/12/25" rel="noopener">Axios</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>SK hynix puts $10bn into a fund</h3></div>
+<p class="lead">SK hynix pledged <strong>$10bn to an AI and chip fund</strong>, paid quarterly through 2027, with an outside manager picking investments.</p>
+<ul><li>A memory company betting on a fund rather than a fab.</li></ul>
+<p class="src">Source: <a href="https://www.yourtrace.online/brief/2026-12-25" rel="noopener">Trace</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>A storm meets the busiest week</h3></div>
+<p class="lead">A Christmas Eve storm brought <strong>flooding to the New York area</strong> and cancelled more than 350 flights.</p>
+<ul><li>A schedule with no room for a single storm.</li></ul>
+<p class="src">Source: <a href="https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/" rel="noopener">ABC7 New York</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Tencent gives away a 220B model</h3></div>
+<p class="lead">Tencent open-sourced <strong>Hy4.1 Flash</strong>: 220B MoE with 12B active, 1M-token context, BF16 and INT4 weights, at $0.07 per million input tokens.</p>
+<ul><li>Seven cents is a different market, not a discount.</li></ul>
+<p class="src">Source: <a href="https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context" rel="noopener">Pandaily</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>A million tokens, same price</h3></div>
+<p class="lead">Claude <strong>Opus 5.6 and Sonnet 5.6</strong> both carry a 1M-token context at unchanged pricing.</p>
+<ul><li>Context length decides whether you paste the document or the archive.</li></ul>
+<p class="src">Source: <a href="https://aibriefs.news/briefing/2026-12-24" rel="noopener">AIBriefs</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>The most condescending model</h3></div>
+<p class="lead">A Hacker News thread argues <strong>Opus 5.6 has overtaken Opus 5.5</strong> as the most condescending model, with 300 points and a long list of examples.</p>
+<ul><li>Model personalities are being reviewed like restaurants, and the reviewers are right.</li></ul>
+<p class="src">Source: <a href="https://news.ycombinator.com/front?day=2026-12-24" rel="noopener">Hacker News</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Ten charts of a year</h3></div>
+<p class="lead">MIT Technology Review published <strong>ten charts</strong> showing what changed in AI in 2026: more money, more compute, more usage, fewer names.</p>
+<ul><li>You cannot argue with an axis the way you can argue with a paragraph.</li></ul>
+<p class="src">Source: <a href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/" rel="noopener">MIT Technology Review</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>1.1 million health records</h3></div>
+<p class="lead">Singapore's <strong>NHG Health</strong> had the personal data of about 1.1 million people accessed without authorisation.</p>
+<ul><li>A diagnosis does not expire.</li></ul>
+<p class="src">Source: <a href="https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791" rel="noopener">CNA</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>17.45 million at KFC Japan</h3></div>
+<p class="lead">A breach at <strong>KFC Japan</strong> may expose the personal information of 17.45 million users.</p>
+<ul><li>Most of them will think about that data for the first time when the letter arrives.</li></ul>
+<p class="src">Source: <a href="https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html" rel="noopener">Security Affairs</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>The worst dataset to lose</h3></div>
+<p class="lead">Australia's <strong>MatchWorks</strong> was hit, with disability status and Centrelink payment types reportedly accessed.</p>
+<ul><li>The people in that dataset cannot afford to be identified.</li></ul>
+<p class="src">Source: <a href="https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870" rel="noopener">ABC News</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Source code as the prize</h3></div>
+<p class="lead"><strong>ScyllaDB Cloud</strong> was breached: credentials and private source code accessed, data read from multiple customers.</p>
+<ul><li>Source code is the asset nobody puts in the breach plan.</li></ul>
+<p class="src">Source: <a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/" rel="noopener">SecurityWeek</a></p>
+</article>
+</section>
+<section id="world"><h2 class="cat">World</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Backchannel to the Taliban</h3></div>
+<p class="lead">The White House envoy <strong>Steve Witkoff</strong> ran talks with the Taliban through a Pakistani mediator, which uncovered the fate of a missing American.</p>
+<ul><li>The least reported diplomacy is usually the diplomacy that works.</li></ul>
+<p class="src">Source: <a href="https://www.axios.com/world/2026/12/25" rel="noopener">Axios</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Thirty-nine kilometres wide</h3></div>
+<p class="lead">Shipping through the <strong>Strait of Hormuz</strong> is being watched closely after another week of tension with Iran.</p>
+<ul><li>A fifth of the world's oil goes through a channel that narrow.</li></ul>
+<p class="src">Source: <a href="https://indianexpress.com/article/india/today-india-breaking-news-live-updates-25-december-2026-christmas-goa-st-population-census-delhi-hc-collegium-iran-hormuz-tankers-siang-dam-11020434/" rel="noopener">The Indian Express</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>The Netherlands restricts Meta glasses</h3></div>
+<p class="lead">The <strong>Netherlands</strong> has moved to restrict Meta's smart glasses over filming in public without consent.</p>
+<ul><li>A small regulator said the obvious thing out loud.</li></ul>
+<p class="src">Source: <a href="https://thetechthatmatters.com/archive/2026-12-25" rel="noopener">TechThatMatters</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Ten cabins</h3></div>
+<p class="lead">One magazine gathered <strong>ten cabins</strong> that reframe retreat architecture, from thatched guesthouses in Ukraine to passive-design shelters in Tasmania.</p>
+<ul><li>The cabin is the only building type where architects are allowed to be modest.</li></ul>
+<p class="src">Source: <a href="https://www.worldarchidesign.com/article/ten-cabins-reframe-retreat-architecture" rel="noopener">World Architecture Design</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Barcelona's waterfront, Istanbul's museum</h3></div>
+<p class="lead">ArchDaily's weekly review looks at <strong>Barcelona's new waterfront venue</strong> and <strong>Istanbul's coming museum</strong>, both arguments about how a building meets its public.</p>
+<ul><li>A waterfront belongs to the people who walk it.</li></ul>
+<p class="src">Source: <a href="https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review" rel="noopener">ArchDaily</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Designing for other species</h3></div>
+<p class="lead"><strong>Flyway City</strong> at the Chicago Architecture Center runs until 3 January 2027, an exhibition about architecture for a flourishing ecosystem.</p>
+<ul><li>The least Christmassy and most useful thing on a wall in that city.</li></ul>
+<p class="src">Source: <a href="https://www.timeout.com/chicago/things-to-do/flyway-city-architecture-for-a-flourishing-ecosystem" rel="noopener">Time Out Chicago</a></p>
+</article>
+</section>
+<section id="year"><h2 class="cat">The Year</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>The Verge's year</h3></div>
+<p class="lead"><strong>The Verge</strong> has begun publishing its 2026 in review: AI as infrastructure, the foldable premium, and a game fifteen years in the making.</p>
+<ul><li>A year-in-review should be an argument, not a list.</li></ul>
+<p class="src">Source: <a href="https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables" rel="noopener">The Verge</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>The year AI became unavoidable</h3></div>
+<p class="lead"><strong>Digital Trends</strong> argues 2026 is the year AI became unavoidable whether or not you ever typed a prompt, because it moved into software people already use.</p>
+<ul><li>The technology stopped being a destination and became the floor.</li></ul>
+<p class="src">Source: <a href="https://www.digitaltrends.com/computing/the-year-ai-became-unavoidable-2026-technology-in-review/" rel="noopener">Digital Trends</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>India becomes the biggest market</h3></div>
+<p class="lead">By February more than <strong>100 million people in India</strong> used ChatGPT weekly, and by November India was OpenAI's largest market by weekly users.</p>
+<ul><li>The next decade will be decided where the last one was an afterthought.</li></ul>
+<p class="src">Source: <a href="https://www.thehindu.com/infographics/2026-12-23/tech-wrapped-2026-biggest-technology-updates-of-the-year/index.html" rel="noopener">The Hindu</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.axios.com/technology/2026/12/25" rel="noopener">Axios</a> &mdash; The bill gets a signature</li>
+<li><a href="https://www.yourtrace.online/brief/2026-12-25" rel="noopener">Trace</a> &mdash; SK hynix puts $10bn into a fund</li>
+<li><a href="https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/" rel="noopener">ABC7 New York</a> &mdash; A storm meets the busiest week</li>
+<li><a href="https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context" rel="noopener">Pandaily</a> &mdash; Tencent gives away a 220B model</li>
+<li><a href="https://aibriefs.news/briefing/2026-12-24" rel="noopener">AIBriefs</a> &mdash; A million tokens, same price</li>
+<li><a href="https://news.ycombinator.com/front?day=2026-12-24" rel="noopener">Hacker News</a> &mdash; The most condescending model</li>
+<li><a href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/" rel="noopener">MIT Technology Review</a> &mdash; Ten charts of a year</li>
+<li><a href="https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791" rel="noopener">CNA</a> &mdash; 1.1 million health records</li>
+<li><a href="https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html" rel="noopener">Security Affairs</a> &mdash; 17.45 million at KFC Japan</li>
+<li><a href="https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870" rel="noopener">ABC News</a> &mdash; The worst dataset to lose</li>
+<li><a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/" rel="noopener">SecurityWeek</a> &mdash; Source code as the prize</li>
+<li><a href="https://www.axios.com/world/2026/12/25" rel="noopener">Axios</a> &mdash; Backchannel to the Taliban</li>
+<li><a href="https://indianexpress.com/article/india/today-india-breaking-news-live-updates-25-december-2026-christmas-goa-st-population-census-delhi-hc-collegium-iran-hormuz-tankers-siang-dam-11020434/" rel="noopener">The Indian Express</a> &mdash; Thirty-nine kilometres wide</li>
+<li><a href="https://thetechthatmatters.com/archive/2026-12-25" rel="noopener">TechThatMatters</a> &mdash; The Netherlands restricts Meta glasses</li>
+<li><a href="https://www.worldarchidesign.com/article/ten-cabins-reframe-retreat-architecture" rel="noopener">World Architecture Design</a> &mdash; Ten cabins</li>
+<li><a href="https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review" rel="noopener">ArchDaily</a> &mdash; Barcelona's waterfront, Istanbul's museum</li>
+<li><a href="https://www.timeout.com/chicago/things-to-do/flyway-city-architecture-for-a-flourishing-ecosystem" rel="noopener">Time Out Chicago</a> &mdash; Designing for other species</li>
+<li><a href="https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables" rel="noopener">The Verge</a> &mdash; The Verge's year</li>
+<li><a href="https://www.digitaltrends.com/computing/the-year-ai-became-unavoidable-2026-technology-in-review/" rel="noopener">Digital Trends</a> &mdash; The year AI became unavoidable</li>
+<li><a href="https://www.thehindu.com/infographics/2026-12-23/tech-wrapped-2026-biggest-technology-updates-of-the-year/index.html" rel="noopener">The Hindu</a> &mdash; India becomes the biggest market</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
