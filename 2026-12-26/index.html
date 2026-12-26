@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Saturday, December 26, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Saturday, December 26, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#architecture">Architecture</a><a href="#museums">Museums</a><a href="#books">Books</a><a href="#stage">Stage</a><a href="#food">Food</a><a href="#wine">Wine</a><a href="#travel">Travel</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekend edition &middot; daily snapshot, not a live feed</p>
+<h1>Saturday, December 26, 2026</h1>
+<p class="dek">A museum in the Gulf betting on a new canon, a house made of its own ground, Eggleston at fifty, a carol turned into a ballet, and Champagne hedging its bets on the weather.</p>
+<p class="meta">24 stories &middot; 16:20 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 16:20</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="architecture"><h2 class="cat">Architecture &amp; Cities</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>The Gulf bets on a new canon</h3></div>
+<p class="lead">Guggenheim Abu Dhabi opened on <strong>11 December</strong>, the last major building Frank Gehry designed, after two decades and more than a billion dollars.</p>
+<ul><li>Ten cones rise above the Gulf as a reference to the barjeel wind towers.</li><li>1,300+ works by 500+ artists from 80+ countries, most made after 1960.</li><li>More than half the artists are from the Middle East, North Africa and Asia.</li></ul>
+<p class="src">Source: <a href="https://www.artandobject.com/news/guggenheim-abu-dhabi-opens-and-bets-new-canon" rel="noopener">Art &amp; Object</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>A house made of its own ground</h3></div>
+<p class="lead">RIBA named <strong>Rammed Earth House</strong> by Tuckey Design Studio its house of the year: a rural British home built from earth dug out of its own site.</p>
+<ul><li>Announced on the final episode of Grand Designs.</li><li>The judges' word was exceptionally crafted.</li></ul>
+<p class="src">Source: <a href="https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/" rel="noopener">Dezeen</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>A power station that wears its plant</h3></div>
+<p class="lead">MVRDV completed <strong>Sun Rock</strong> in Taichung, Taiwan: an office and maintenance building for the state utility Taipower, clad in more than 2,000 solar panels.</p>
+<ul><li>The building generates its own power from its own skin.</li><li>Built for Taipower in the Changhua Coastal Industrial Park.</li></ul>
+<p class="src">Source: <a href="https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/" rel="noopener">Dezeen</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Rome opens the gladiators' school</h3></div>
+<p class="lead">The <strong>Ludus Magnus</strong>, the barracks and training ground beside the Colosseum, is open to visitors with a new route through its ruins.</p>
+<ul><li>The curved wall of its own arena and some of the gladiators' cells are visible.</li><li>Open daily, 8 December to 30 June 2027, entry €8.</li></ul>
+<p class="src">Source: <a href="https://www.guidaroma.com/cosa-fare/ludus-magnus-apre-pubblico-roma" rel="noopener">GuidaRoma</a></p>
+</article>
+</section>
+<section id="museums"><h2 class="cat">Museums &amp; Photography</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Hirst gets his first China show</h3></div>
+<p class="lead">Damien Hirst's <strong>Make | Believe</strong> at the Museum of Art Pudong in Shanghai spans nearly 100 works made since 1986, his first major solo exhibition in China.</p>
+<ul><li>Four decades in one building, on the Pudong waterfront.</li></ul>
+<p class="src">Source: <a href="https://english.pudong.gov.cn/2026-12/24/c_1239770.htm" rel="noopener">Shanghai Pudong / China Daily</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Fifty years of prints, finally</h3></div>
+<p class="lead">The Philadelphia Museum of Art has opened the <strong>first museum survey of El Anatsui's prints</strong>: 90 works from the 1980s to now.</p>
+<ul><li>Printed from cassava graters, newspaper plates and boards cut out of his own studio.</li><li>Opened 19 December in the Korman, Field and Morgan galleries.</li></ul>
+<p class="src">Source: <a href="https://news.artprice.com/en/18038/el-anatsui-unveils-five-decades-of-prints-at-the-philadelphia-museum-of-art" rel="noopener">Artprice</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Street art moves into the arsenal</h3></div>
+<p class="lead"><strong>Banksy e la Street Art</strong> opened today at the Arsenali Repubblicani in Pisa: more than 70 works, with Haring, Blek le Rat, Shepard Fairey, Mr Brainwash, TvBoy and Mr Savethewall.</p>
+<ul><li>Four themes: rebellion, pacifism, control and propaganda, consumption.</li><li>Curated by Daniel Buso, to 16 May 2027. The best Haring in Pisa is still his 1989 mural on Sant'Antonio, and it is free.</li></ul>
+<p class="src">Source: <a href="https://italien.news/en/panorama/culture/banksy-pisa-street-art-exhibition-arsenali/" rel="noopener">Italien.news</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>A New York apartment, in fabric, in Seoul</h3></div>
+<p class="lead">Do Ho Suh's translucent reconstruction of his old flat at <strong>348 West 22nd Street</strong> is at MMCA Seoul's Seoul Box, 14 metres tall, shown complete for the first time.</p>
+<ul><li>21 December to 28 March 2027.</li><li>The title of the work is the address.</li></ul>
+<p class="src">Source: <a href="https://www.pap-magazine.com/en/article/do-ho-suh-translucent-new-york-apartment-mmca-seoul" rel="noopener">PAP Magazine</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>The fan that kept its feathers</h3></div>
+<p class="lead">The Grand Egyptian Museum has put <strong>Tutankhamun's ostrich-feather fan</strong> on public display for the first time, after about a year of conservation.</p>
+<ul><li>The only one of the eight fans buried with the king found with feathers intact.</li><li>Thirty feathers, white and brown, on a hemispherical ivory base.</li></ul>
+<p class="src">Source: <a href="https://artnewsjapan.com/article/97457" rel="noopener">ARTnews Japan</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Eggleston at fifty</h3></div>
+<p class="lead">The Photographers' Gallery has three shows to 21 February: <strong>William Eggleston, All That Goes Unnoticed</strong>, 50 years after the MoMA show that made colour respectable.</p>
+<ul><li>Includes his record sleeves for Primal Scream, Big Star and the Black Keys.</li><li>With Sanlé Sory's colour work and a show on children as photographers.</li><li>Closed 24 December to 1 January. £10 online, £12 on the door, free under 18.</li></ul>
+<p class="src">Source: <a href="https://cdsnews.com/article/three-photography-exhibitions-open-at-the-photographers-gallery-639329/" rel="noopener">CDS News</a></p>
+</article>
+</section>
+<section id="books"><h2 class="cat">Books &amp; Print</h2>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>The Booker goes to the writers' writer</h3></div>
+<p class="lead">M. John Harrison won the <strong>Booker Prize</strong> with The End of Everything, named best book of the year in November after fifty years at the edge of science fiction.</p>
+<ul><li>NPR interviewed him on 25 December.</li><li>A prize arriving late, to the right writer.</li></ul>
+<p class="src">Source: <a href="https://www.npr.org/2026/12/25/nx-s1-6065760/m-john-harrison-on-booker-prize-and-the-end-of-everything" rel="noopener">NPR</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Twenty years of the Crossword prizes</h3></div>
+<p class="lead">The <strong>Crossword Book Awards</strong> marked their 20th edition in Mumbai, with wins for Sudha Murty, Rahul Bhattacharya for Railsong and Shantanu Naidu.</p>
+<ul><li>Categories run across fiction, non-fiction, translation and children's books.</li></ul>
+<p class="src">Source: <a href="https://ddnews.gov.in/en/sudha-murty-rahul-bhattacharya-shantanu-naidu-among-crossword-book-awards-2026-winners/" rel="noopener">DD News</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>A magazine that comes with a book</h3></div>
+<p class="lead">Every copy of the new print <strong>Gràffica</strong>, on branding, includes Typotheque's <strong>Expressive Type</strong>: a 464-page specimen printed on bible paper, at no extra cost.</p>
+<ul><li>A type specimen long enough to outlive the issue it arrived with.</li></ul>
+<p class="src">Source: <a href="https://graffica.info/de-regalo-con-la-nueva-revista-graffica-el-especimen-de-typotheque-con-mas-de-200-tipografias/" rel="noopener">Gràffica</a></p>
+</article>
+</section>
+<section id="stage"><h2 class="cat">Stage &amp; Music</h2>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>A carol becomes a ballet</h3></div>
+<p class="lead">Kyiv's National Opera has premiered <strong>Shchedryk. One Song. Millions of Lives</strong>, a ballet about Mykola Leontovych, the composer of the melody the world knows as Carol of the Bells.</p>
+<ul><li>Choreographed by Mykyta Sukhorukov, directed by Ivan Uryvskyi.</li><li>Premiere performances on 24 and 25 December.</li></ul>
+<p class="src">Source: <a href="https://rokanews.com/articles/kyiv-national-opera-shchedryk-christmas-ballet-premiere-december-2026" rel="noopener">ROKA News</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>An opera for a drowned city</h3></div>
+<p class="lead"><strong>Mothers of Kherson</strong>, commissioned by the Metropolitan Opera and conducted by Keri-Lynn Wilson, has its Ukrainian television premiere tonight on Suspilne Kultura.</p>
+<ul><li>Composed by Maksym Kolomiiets; staged in Warsaw on 16 December.</li><li>Broadcast at 22:30 on 26 December.</li></ul>
+<p class="src">Source: <a href="https://corp.suspilne.media/en/news/77150-mothers-of-kherson-to-premiere-on-suspilne-kultura-an-opera-commissioned-by-the-metropolitan-opera-and-conducted-by-keri-lynn-wilson/" rel="noopener">Suspilne Ukraine</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Figaro in a pumping station</h3></div>
+<p class="lead">The Grand Théâtre de Genève has a new <strong>Marriage of Figaro</strong> at the Bâtiment des Forces Motrices while its own house is renovated, directed by Jetske Mijnssen.</p>
+<ul><li>Set stays in the late 18th century, with the aristocracy visibly tottering.</li><li>A coproduction with the Théâtre des Champs-Élysées.</li></ul>
+<p class="src">Source: <a href="https://foro3d.com/en/2026/diciembre/el-grand-thetre-de-geneve-estrena-su-nueva-produccion-de-le-nozze-di-f.html" rel="noopener">Foro3D</a></p>
+</article>
+</section>
+<section id="food"><h2 class="cat">Food &amp; Drink</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>The museum restaurant becomes the reason</h3></div>
+<p class="lead">The <strong>London Museum</strong> reopened at Smithfield with two new rooms: Clerk's House, a 140-cover restaurant from Robin Gill and Dan Rampat, and Bartholomew's, a bar from Ryan Chetiyawardana and Joe Boxall.</p>
+<ul><li>Clerk's House is open all day: beef and oyster pie, spiced fishmonger's stew.</li><li>Bartholomew's serves Morley's fried oysters and a Mirinda daiquiri.</li></ul>
+<p class="src">Source: <a href="https://www.thecaterer.com/all-content/new-openings-in-december-2026" rel="noopener">The Caterer</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Eight omakase counters, one roof</h3></div>
+<p class="lead">The <strong>Tenshou Collection</strong> has opened on Sunset Boulevard in West Hollywood: eight omakase counters and a cocktail bar from Japan, at $550 a person per counter.</p>
+<ul><li>AO for Japanese-French, Kikuzushi and Sushi Koma for Edomae sushi, Teruzushi from Kitakyushu, Kataori for dashi.</li><li>Tokyo's Bar Centifolia. Las Vegas first, New York next.</li></ul>
+<p class="src">Source: <a href="https://la.eater.com/restaurant-openings/309528/tenshou-collection-opening-west-hollywood-japan-restaurants" rel="noopener">Eater LA</a></p>
+</article>
+</section>
+<section id="wine"><h2 class="cat">Wine</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Champagne rewrites the rulebook quietly</h3></div>
+<p class="lead">Contamination from <strong>flavescence dorée</strong> nearly doubled in 2026, with an outbreak of 1,449 vines at Le Mesnil-sur-Oger, and the appellation has approved two new resistant varieties.</p>
+<ul><li>Orellis B and Serelis B join Voltis, the first resistant variety, admitted in 2022.</li><li>Capped at 5% of the vineyard and 10% of any blend.</li><li>Later budding and ripening, with higher retained acidity.</li></ul>
+<p class="src">Source: <a href="https://champedia.fr/actualites/flavescence-doree-en-champagne-la-contamination-a-presque-double-en-2026-alerte-au-mesnil-sur-oger-my3fr2nt" rel="noopener">Champedia / WineNews</a></p>
+</article>
+</section>
+<section id="travel"><h2 class="cat">Travel &amp; Heritage</h2>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>The sleeper now stops in Eindhoven</h3></div>
+<p class="lead">The <strong>European Sleeper</strong> night train between Brussels and Milan, three times a week, now calls at Antwerp, Breda and Eindhoven, putting the Netherlands on the route.</p>
+<ul><li>First arrival in Eindhoven on 15 December, continuing to Brussels.</li><li>The service has run since 9 September 2026.</li></ul>
+<p class="src">Source: <a href="https://railcolornews.com/2026/12/24/new-route-european-sleeper-connects-eindhoven-with-milan/" rel="noopener">Railcolor News</a></p>
+</article>
+<article class="story" id="s21">
+<div class="story-head"><span class="num">21</span><h3>Four rooms inside a public park</h3></div>
+<p class="lead"><strong>KYOTO YOSHIMIZU</strong> opens on 28 December inside Maruyama Park: four rooms in a sukiya building more than a century old, designed by Curiosity, from ¥150,000 a night.</p>
+<ul><li>All-inclusive, including drinks in the salon and the rooms.</li><li>On the site of a 26-year-old inn called Oyado Yoshimizu.</li></ul>
+<p class="src">Source: <a href="https://micetimes.jp/kyoto-yoshimizu-maruyama/" rel="noopener">MICE Times</a></p>
+</article>
+<article class="story" id="s22">
+<div class="story-head"><span class="num">22</span><h3>The customs house becomes a hotel</h3></div>
+<p class="lead">The <strong>Langham, Custom House</strong> opened in Bangkok inside the 1888 Custom House on the Chao Phraya, with its first guests on 20 December.</p>
+<ul><li>The group's first hotel in Thailand.</li></ul>
+<p class="src">Source: <a href="https://www.journaldespalaces.com/en/pressrelease-80551-thailand-hotel-opening-the-langham-custom-house-bangkok-opens-its-doors-breathing-new-life-into-one-of-thailand-s-most-treasured-landmarks.html" rel="noopener">Journal des Palaces</a></p>
+</article>
+<article class="story" id="s23">
+<div class="story-head"><span class="num">23</span><h3>A fabric shop, working again</h3></div>
+<p class="lead">In Reus, <strong>Casa Navàs</strong> has reopened the old Sucesores Navàs fabric shop with 25 craft stalls, and returns from 2 to 4 January.</p>
+<ul><li>The house keeps its original interior; a 1938 bomb took the tower and much of the roof.</li><li>An hour and a bit from Barcelona.</li></ul>
+<p class="src">Source: <a href="https://noticias.dondego.es/es/barcelona/la-casa-navas-abre-su-antigua-tienda-con-25-puestos-de-artesania/" rel="noopener">DondeGo</a></p>
+</article>
+<article class="story" id="s24">
+<div class="story-head"><span class="num">24</span><h3>Bahrain reopens the pearling town</h3></div>
+<p class="lead"><strong>Isa Al Kabeer Palace</strong> in Muharraq has reopened after restoration, together with the <strong>Pearling Path</strong>, the UNESCO site tracing the trade that built the city before oil.</p>
+<ul><li>Inaugurated by King Hamad this week.</li><li>The path is the divers' route through the town, not a palace circuit.</li></ul>
+<p class="src">Source: <a href="https://middle-east-online.com/en/bahrain-unveils-restored-isa-al-kabeer-palace-pearling-path-muharraq" rel="noopener">Middle East Online</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.artandobject.com/news/guggenheim-abu-dhabi-opens-and-bets-new-canon" rel="noopener">Art &amp; Object</a> &mdash; The Gulf bets on a new canon</li>
+<li><a href="https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/" rel="noopener">Dezeen</a> &mdash; A house made of its own ground</li>
+<li><a href="https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/" rel="noopener">Dezeen</a> &mdash; A power station that wears its plant</li>
+<li><a href="https://www.guidaroma.com/cosa-fare/ludus-magnus-apre-pubblico-roma" rel="noopener">GuidaRoma</a> &mdash; Rome opens the gladiators' school</li>
+<li><a href="https://english.pudong.gov.cn/2026-12/24/c_1239770.htm" rel="noopener">Shanghai Pudong / China Daily</a> &mdash; Hirst gets his first China show</li>
+<li><a href="https://news.artprice.com/en/18038/el-anatsui-unveils-five-decades-of-prints-at-the-philadelphia-museum-of-art" rel="noopener">Artprice</a> &mdash; Fifty years of prints, finally</li>
+<li><a href="https://italien.news/en/panorama/culture/banksy-pisa-street-art-exhibition-arsenali/" rel="noopener">Italien.news</a> &mdash; Street art moves into the arsenal</li>
+<li><a href="https://www.pap-magazine.com/en/article/do-ho-suh-translucent-new-york-apartment-mmca-seoul" rel="noopener">PAP Magazine</a> &mdash; A New York apartment, in fabric, in Seoul</li>
+<li><a href="https://artnewsjapan.com/article/97457" rel="noopener">ARTnews Japan</a> &mdash; The fan that kept its feathers</li>
+<li><a href="https://cdsnews.com/article/three-photography-exhibitions-open-at-the-photographers-gallery-639329/" rel="noopener">CDS News</a> &mdash; Eggleston at fifty</li>
+<li><a href="https://www.npr.org/2026/12/25/nx-s1-6065760/m-john-harrison-on-booker-prize-and-the-end-of-everything" rel="noopener">NPR</a> &mdash; The Booker goes to the writers' writer</li>
+<li><a href="https://ddnews.gov.in/en/sudha-murty-rahul-bhattacharya-shantanu-naidu-among-crossword-book-awards-2026-winners/" rel="noopener">DD News</a> &mdash; Twenty years of the Crossword prizes</li>
+<li><a href="https://graffica.info/de-regalo-con-la-nueva-revista-graffica-el-especimen-de-typotheque-con-mas-de-200-tipografias/" rel="noopener">Gràffica</a> &mdash; A magazine that comes with a book</li>
+<li><a href="https://rokanews.com/articles/kyiv-national-opera-shchedryk-christmas-ballet-premiere-december-2026" rel="noopener">ROKA News</a> &mdash; A carol becomes a ballet</li>
+<li><a href="https://corp.suspilne.media/en/news/77150-mothers-of-kherson-to-premiere-on-suspilne-kultura-an-opera-commissioned-by-the-metropolitan-opera-and-conducted-by-keri-lynn-wilson/" rel="noopener">Suspilne Ukraine</a> &mdash; An opera for a drowned city</li>
+<li><a href="https://foro3d.com/en/2026/diciembre/el-grand-thetre-de-geneve-estrena-su-nueva-produccion-de-le-nozze-di-f.html" rel="noopener">Foro3D</a> &mdash; Figaro in a pumping station</li>
+<li><a href="https://www.thecaterer.com/all-content/new-openings-in-december-2026" rel="noopener">The Caterer</a> &mdash; The museum restaurant becomes the reason</li>
+<li><a href="https://la.eater.com/restaurant-openings/309528/tenshou-collection-opening-west-hollywood-japan-restaurants" rel="noopener">Eater LA</a> &mdash; Eight omakase counters, one roof</li>
+<li><a href="https://champedia.fr/actualites/flavescence-doree-en-champagne-la-contamination-a-presque-double-en-2026-alerte-au-mesnil-sur-oger-my3fr2nt" rel="noopener">Champedia / WineNews</a> &mdash; Champagne rewrites the rulebook quietly</li>
+<li><a href="https://railcolornews.com/2026/12/24/new-route-european-sleeper-connects-eindhoven-with-milan/" rel="noopener">Railcolor News</a> &mdash; The sleeper now stops in Eindhoven</li>
+<li><a href="https://micetimes.jp/kyoto-yoshimizu-maruyama/" rel="noopener">MICE Times</a> &mdash; Four rooms inside a public park</li>
+<li><a href="https://www.journaldespalaces.com/en/pressrelease-80551-thailand-hotel-opening-the-langham-custom-house-bangkok-opens-its-doors-breathing-new-life-into-one-of-thailand-s-most-treasured-landmarks.html" rel="noopener">Journal des Palaces</a> &mdash; The customs house becomes a hotel</li>
+<li><a href="https://noticias.dondego.es/es/barcelona/la-casa-navas-abre-su-antigua-tienda-con-25-puestos-de-artesania/" rel="noopener">DondeGo</a> &mdash; A fabric shop, working again</li>
+<li><a href="https://middle-east-online.com/en/bahrain-unveils-restored-isa-al-kabeer-palace-pearling-path-muharraq" rel="noopener">Middle East Online</a> &mdash; Bahrain reopens the pearling town</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
