@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Sunday, December 27, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Sunday, December 27, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#architecture">Architecture</a><a href="#museums">Museums</a><a href="#books">Books</a><a href="#stage">Stage</a><a href="#food">Food</a><a href="#wine">Wine</a><a href="#craft">Craft</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekend edition &middot; daily snapshot, not a live feed</p>
+<h1>Sunday, December 27, 2026</h1>
+<p class="dek">A cinema turned into a library, a cathedral back after seventeen years, ten Ukrainian books in English, an opera out of a drawer, and Bordeaux pulling up its own vines.</p>
+<p class="meta">20 stories &middot; 12:02 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 12:02</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="architecture"><h2 class="cat">Architecture &amp; Cities</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>A cinema becomes a library</h3></div>
+<p class="lead">Scott Brownrigg has turned a shopping mall's old cinema in Singapore into <strong>Ang Mo Kio Library</strong>: 3,000 square metres on the fourth floor, with a spiralling tower of books at its centre.</p>
+<ul><li>The cinema's bones already suited a single focused room.</li><li>Photography by Ong Chan Hao.</li></ul>
+<p class="src">Source: <a href="https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/" rel="noopener">Dezeen</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>A garage that glows from above</h3></div>
+<p class="lead">Edward McCann Architects has converted a 1980s garage in Hertfordshire into an artist's studio by adding a <strong>stepped roof lantern</strong> clad in translucent polycarbonate.</p>
+<ul><li>Light was the whole commission, so the roof became the window.</li></ul>
+<p class="src">Source: <a href="https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/" rel="noopener">Dezeen</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Five brick towers on Paper Island</h3></div>
+<p class="lead">Kengo Kuma has completed the <strong>KAI Water Culture House</strong> in Copenhagen: five brick towers above a glazed base, ten pools across 5,800 square metres.</p>
+<ul><li>Each tower's shape is set by what happens inside it.</li></ul>
+<p class="src">Source: <a href="https://gethebel.com/today/2026-12-26/kengo-kuma-s-kai-water-culture-house-anchors-copenhagen-s" rel="noopener">hebel.today</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>First Canadian to take the American Prize</h3></div>
+<p class="lead">Vancouver's <strong>Gregory Henriquez</strong> has become the first Canadian to win the American Prize for Architecture, presented by the Chicago Athenaeum on 11 December.</p>
+<ul><li>The prize honours living architects for built work and a contribution to humanity.</li><li>His buildings include Woodward's, Telus Garden and the new Oakridge Park.</li></ul>
+<p class="src">Source: <a href="https://www.cbc.ca/news/canada/british-columbia/gregory-henriquez-architecture-prize-9.7471178" rel="noopener">CBC News</a></p>
+</article>
+</section>
+<section id="museums"><h2 class="cat">Museums, Art &amp; Heritage</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>A cathedral back after seventeen years</h3></div>
+<p class="lead">L'Aquila's cathedral reopened for worship on 20 December, more than seventeen years after the <strong>2009 earthquake</strong>, with Cardinal Pietro Parolin presiding and a new altar consecrated.</p>
+<ul><li>The cathedral of Saints Maximus and George sits in the historic centre.</li><li>A generation of residents had never seen the inside of it.</li></ul>
+<p class="src">Source: <a href="https://www.persemprenews.it/laquila-il-duomo-riapre-dopo-17-anni-dal-terremoto/" rel="noopener">Prima Sera News</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>A Botticelli comes home to Oxford</h3></div>
+<p class="lead">A rare early Botticelli is on display at the <strong>Ashmolean</strong> more than 90 years after it was last shown there: The Virgin and Child Enthroned, c. 1470.</p>
+<ul><li>Bought by the Klesch Collection this year after a UK export bar imposed in 2025.</li></ul>
+<p class="src">Source: <a href="https://artdaily.com/news/300014/rare-botticelli-returns-to-ashmolean-after-90-years" rel="noopener">ArtDaily</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>129 Courbet works for Ornans</h3></div>
+<p class="lead">The Courbet museum in the painter's own town has acquired <strong>129 works and objects</strong> linked to him, assembled over decades by a private collector, with the help of patrons.</p>
+<ul><li>The group includes youthful drawings.</li><li>A regional museum buying in depth rather than buying a trophy.</li></ul>
+<p class="src">Source: <a href="https://www.lesechos.fr/pme-regions/bourgogne-franche-comte/le-musee-courbet-etoffe-son-fonds-avec-des-pieces-inedites-de-lartiste-2269481" rel="noopener">Les Echos</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Shirin Neshat in Shkodër</h3></div>
+<p class="lead">The <strong>Marubi National Museum of Photography</strong> in Shkodër, Albania, has opened an exhibition of two series by Shirin Neshat, in photographs and video.</p>
+<ul><li>Getting the work there took years of paperwork, according to the reporting.</li></ul>
+<p class="src">Source: <a href="https://direktinfo.live/en/news/two-photographic-and-video-series-by-shirin-neshat-presented-in-shkoder" rel="noopener">Direkt Info</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Naples returns fifteen centuries</h3></div>
+<p class="lead">Naples has opened the <strong>Quadriportico</strong> of the archbishop's palace after restoration and excavation that began in September 2016, returning early Christian history to the city.</p>
+<ul><li>It connects to the baptistery of San Giovanni in Fonte.</li><li>The route reconstructs the ancient episcopal insula.</li></ul>
+<p class="src">Source: <a href="https://foro3d.com/en/2026/diciembre/napoles-abre-el-quadriportico-del-duomo-y-devuelve-quince-siglos-de-hi.html" rel="noopener">Foro3D</a></p>
+</article>
+</section>
+<section id="books"><h2 class="cat">Books &amp; Photography</h2>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Ten Ukrainian books in English</h3></div>
+<p class="lead">The Kyiv Independent has picked <strong>ten Ukrainian books</strong> translated into English this year, from front-line poetry to novels about exile and the ghosts of empires.</p>
+<ul><li>Compiled by Kate Tsurkan.</li></ul>
+<p class="src">Source: <a href="https://kyivindependent.com/many-ukrainian-books-were-translated-in-2026-here-are-10-you-should-read/" rel="noopener">The Kyiv Independent</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>A prize for a translator</h3></div>
+<p class="lead"><strong>Rainer Schulte</strong>, translator, poet and teacher, has been awarded the 2026 Gjenima Prize for Literature, announced by Mundus Artium Press.</p>
+<ul><li>The citation calls him a towering figure in the craft of literary translation.</li></ul>
+<p class="src">Source: <a href="https://www.einpresswire.com/article/964899700/translator-poet-and-educator-rainer-schulte-awarded-the-2026-gjenima-prize-for-literature" rel="noopener">EIN Presswire</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>The year in photobooks</h3></div>
+<p class="lead"><strong>Babelia</strong> asked eight photography professionals for two favourite photobooks each: a list that runs from Mexican cinema to a Romanian diary.</p>
+<ul><li>Chosen by people who buy the books rather than people who sell them.</li></ul>
+<p class="src">Source: <a href="https://elpais.com/babelia/2026-12-24/los-mejores-libros-de-fotografia-de-2026.html" rel="noopener">Babelia, El País</a></p>
+</article>
+</section>
+<section id="stage"><h2 class="cat">Stage &amp; Music</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>An opera out of a drawer</h3></div>
+<p class="lead">In Montpellier, a Ukrainian opera never performed in more than a century has had its <strong>world premiere</strong>, and today is the last performance.</p>
+<ul><li>A hundred years unperformed was a judgement; somebody has now overturned it.</li></ul>
+<p class="src">Source: <a href="https://www.midilibre.fr/2026/12/26/derniere-chance-dimanche-oubli-pendant-plus-dun-siecle-cet-opera-ukrainien-jamais-joue-renait-en-premiere-mondiale-a-montpellier-13720742.php" rel="noopener">Midi Libre</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Two divas, one director in the way</h3></div>
+<p class="lead">At the Bavarian State Opera, a new <strong>Maria Stuarda</strong> with Anastasia Bartoli as Elizabeth and Marina Rebeka as Mary, in Francesco Micheli's production.</p>
+<ul><li>The Munich verdict: two divas sing the direction off the stage.</li><li>Donizetti wrote a duel. The director has to get out of its way.</li></ul>
+<p class="src">Source: <a href="https://www.welt.de/kultur/plus6b2ba270756b1eb7ae8ac839/oper-maria-stuarda-in-muenchen-zwei-diven-singen-die-regie-an-die-wand.html" rel="noopener">WELT</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Lacroix dresses Offenbach</h3></div>
+<p class="lead"><strong>Christian Lacroix</strong> has directed an Offenbach operetta for the festive season in Monaco, retitled La Vie Monégasque, with a hand-stitched staging.</p>
+<ul><li>The premiere was attended by the composer's descendant.</li></ul>
+<p class="src">Source: <a href="https://www.nicematin.com/en/entertainment/going-out/it-will-be-la-vie-monegasque-fashion-designer-christian-lacroix-revisits-offenbach-in-monaco-10780931" rel="noopener">Nice-Matin</a></p>
+</article>
+</section>
+<section id="food"><h2 class="cat">Food &amp; Drink</h2>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Six years to open in Abbeyleix</h3></div>
+<p class="lead">The chef <strong>Cúan Greene</strong> has opened Ómós in Abbeyleix, Ireland: a restaurant with guest rooms, six years in the planning.</p>
+<ul><li>Opening coverage calls it exceptional: a place to feed the soul, not just the stomach.</li></ul>
+<p class="src">Source: <a href="https://www.image.ie/living/inside-omos-cuan-greenes-hotly-anticipated-restaurant-and-guesthouse-1002697" rel="noopener">IMAGE.ie</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Valencia's opening of the year</h3></div>
+<p class="lead"><strong>Fuentelgato</strong> has opened in Valencia, with Alejandro Paz cooking and Olga García running the room: essential food built around the treatment of the product.</p>
+<ul><li>A wine list chosen by the house.</li></ul>
+<p class="src">Source: <a href="https://www.levante-emv.com/urban/2026/12/24/fuentelgato-apertura-ano-137763791.html" rel="noopener">Levante-EMV</a></p>
+</article>
+</section>
+<section id="wine"><h2 class="cat">Wine</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Bordeaux pulls up its own vines</h3></div>
+<p class="lead">Bordeaux is being pushed into a transition as demand weakens for the <strong>full-bodied reds</strong> that built its reputation: some growers are removing vines and others are testing new varieties.</p>
+<ul><li>Buyers are moving towards lighter wines, per WELT's analysis.</li><li>No grower or hectare figures were read, so none are given.</li></ul>
+<p class="src">Source: <a href="https://www.vinetur.com/en/20261226114110/falling-demand-for-bordeauxs-signature-reds-prompts-growers-to-remove-vines.html" rel="noopener">Vinetur, citing WELT</a></p>
+</article>
+</section>
+<section id="craft"><h2 class="cat">Craft</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Lucie Rie in Osaka</h3></div>
+<p class="lead">The Abeno Harukas Art Museum in Osaka has opened an exhibition on <strong>Lucie Rie</strong>, the Viennese potter who remade herself in London, in dialogue with Japanese ceramic traditions.</p>
+<ul><li>Opened 26 December, runs to 7 March 2027.</li><li>On the sixteenth floor of the Abeno Harukas building.</li></ul>
+<p class="src">Source: <a href="https://becoartes.com/en/lucie-rie-ceramics-exhibition-osaka-december-2026" rel="noopener">Becoartes</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Seven voices in Japanese clay</h3></div>
+<p class="lead"><strong>Strata: Seven Voices in Japanese Clay</strong> is at Ippodo Gallery in New York, on view to 20 February 2027.</p>
+<ul><li>Seven makers, one material, seven arguments about what a vessel is for.</li><li>35 North Moore Street, Tribeca.</li></ul>
+<p class="src">Source: <a href="https://bronder.nyc/gallery/galleries/ippodo/strata-seven-voices-in-japanese-clay.html" rel="noopener">NYC Art Galleries</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/" rel="noopener">Dezeen</a> &mdash; A cinema becomes a library</li>
+<li><a href="https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/" rel="noopener">Dezeen</a> &mdash; A garage that glows from above</li>
+<li><a href="https://gethebel.com/today/2026-12-26/kengo-kuma-s-kai-water-culture-house-anchors-copenhagen-s" rel="noopener">hebel.today</a> &mdash; Five brick towers on Paper Island</li>
+<li><a href="https://www.cbc.ca/news/canada/british-columbia/gregory-henriquez-architecture-prize-9.7471178" rel="noopener">CBC News</a> &mdash; First Canadian to take the American Prize</li>
+<li><a href="https://www.persemprenews.it/laquila-il-duomo-riapre-dopo-17-anni-dal-terremoto/" rel="noopener">Prima Sera News</a> &mdash; A cathedral back after seventeen years</li>
+<li><a href="https://artdaily.com/news/300014/rare-botticelli-returns-to-ashmolean-after-90-years" rel="noopener">ArtDaily</a> &mdash; A Botticelli comes home to Oxford</li>
+<li><a href="https://www.lesechos.fr/pme-regions/bourgogne-franche-comte/le-musee-courbet-etoffe-son-fonds-avec-des-pieces-inedites-de-lartiste-2269481" rel="noopener">Les Echos</a> &mdash; 129 Courbet works for Ornans</li>
+<li><a href="https://direktinfo.live/en/news/two-photographic-and-video-series-by-shirin-neshat-presented-in-shkoder" rel="noopener">Direkt Info</a> &mdash; Shirin Neshat in Shkodër</li>
+<li><a href="https://foro3d.com/en/2026/diciembre/napoles-abre-el-quadriportico-del-duomo-y-devuelve-quince-siglos-de-hi.html" rel="noopener">Foro3D</a> &mdash; Naples returns fifteen centuries</li>
+<li><a href="https://kyivindependent.com/many-ukrainian-books-were-translated-in-2026-here-are-10-you-should-read/" rel="noopener">The Kyiv Independent</a> &mdash; Ten Ukrainian books in English</li>
+<li><a href="https://www.einpresswire.com/article/964899700/translator-poet-and-educator-rainer-schulte-awarded-the-2026-gjenima-prize-for-literature" rel="noopener">EIN Presswire</a> &mdash; A prize for a translator</li>
+<li><a href="https://elpais.com/babelia/2026-12-24/los-mejores-libros-de-fotografia-de-2026.html" rel="noopener">Babelia, El País</a> &mdash; The year in photobooks</li>
+<li><a href="https://www.midilibre.fr/2026/12/26/derniere-chance-dimanche-oubli-pendant-plus-dun-siecle-cet-opera-ukrainien-jamais-joue-renait-en-premiere-mondiale-a-montpellier-13720742.php" rel="noopener">Midi Libre</a> &mdash; An opera out of a drawer</li>
+<li><a href="https://www.welt.de/kultur/plus6b2ba270756b1eb7ae8ac839/oper-maria-stuarda-in-muenchen-zwei-diven-singen-die-regie-an-die-wand.html" rel="noopener">WELT</a> &mdash; Two divas, one director in the way</li>
+<li><a href="https://www.nicematin.com/en/entertainment/going-out/it-will-be-la-vie-monegasque-fashion-designer-christian-lacroix-revisits-offenbach-in-monaco-10780931" rel="noopener">Nice-Matin</a> &mdash; Lacroix dresses Offenbach</li>
+<li><a href="https://www.image.ie/living/inside-omos-cuan-greenes-hotly-anticipated-restaurant-and-guesthouse-1002697" rel="noopener">IMAGE.ie</a> &mdash; Six years to open in Abbeyleix</li>
+<li><a href="https://www.levante-emv.com/urban/2026/12/24/fuentelgato-apertura-ano-137763791.html" rel="noopener">Levante-EMV</a> &mdash; Valencia's opening of the year</li>
+<li><a href="https://www.vinetur.com/en/20261226114110/falling-demand-for-bordeauxs-signature-reds-prompts-growers-to-remove-vines.html" rel="noopener">Vinetur, citing WELT</a> &mdash; Bordeaux pulls up its own vines</li>
+<li><a href="https://becoartes.com/en/lucie-rie-ceramics-exhibition-osaka-december-2026" rel="noopener">Becoartes</a> &mdash; Lucie Rie in Osaka</li>
+<li><a href="https://bronder.nyc/gallery/galleries/ippodo/strata-seven-voices-in-japanese-clay.html" rel="noopener">NYC Art Galleries</a> &mdash; Seven voices in Japanese clay</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
