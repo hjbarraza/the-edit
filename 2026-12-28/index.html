@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Monday, December 28, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Monday, December 28, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#tech">Tech</a><a href="#space">Space</a><a href="#security">Security</a><a href="#policy">Policy</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Monday, December 28, 2026</h1>
+<p class="dek">Ant gives away a 560B multimodal model, TSMC runs at 97 per cent, Mexico posts a record export month, and two governments draft AI law in the same week.</p>
+<p class="meta">20 stories &middot; 11:50 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:50</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>TSMC at 97 per cent, and seven-year memory deals</h3></div>
+<p class="lead">TSMC's leading-edge utilisation is estimated at <strong>97 per cent</strong>, wafer prices rise 5-10 per cent from 1 January, and memory long-term agreements now stretch seven years, locking supply through 2033.</p>
+<ul><li>Utilisation figure is an estimate from VLSI Korea Research.</li><li>Memory buyers have decided scarcity, not price, is the risk.</li></ul>
+<p class="src">Source: <a href="https://www.vlsi.kr/en/daily-silicon-2026-12-26-en/" rel="noopener">VLSI Korea Research</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>$930bn of cash into AI, and still not enough</h3></div>
+<p class="lead">JPMorgan estimates <strong>six technology companies will spend about $930bn in cash</strong> on AI infrastructure from 2026 to 2028, outrunning what their cash flows cover.</p>
+<ul><li>The build-out has become a financing question.</li></ul>
+<p class="src">Source: <a href="https://cryptobriefing.com/jpmorgan-930-billion-big-tech-ai-spending/" rel="noopener">Crypto Briefing</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Mexico's exports jump 44 per cent</h3></div>
+<p class="lead">Mexico's exports rose <strong>44.3 per cent in November</strong>, the biggest jump in five and a half years, taking January to November to $795bn, a record for the period.</p>
+<ul><li>Non-automotive manufacturing did most of it, not cars.</li></ul>
+<p class="src">Source: <a href="https://www.elfinanciero.com.mx/economia/2026/12/24/exportaciones-en-mexico-repuntan-44-por-ciento-y-perfilan-record-para-este-ano/" rel="noopener">El Financiero</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Four sessions left, two things hanging</h3></div>
+<p class="lead">The market enters the <strong>final four sessions of 2026</strong> with the Federal Reserve's minutes due and a chip export bill passed but not signed.</p>
+<ul><li>Nothing has changed, and everything is already priced.</li></ul>
+<p class="src">Source: <a href="https://buttondown.com/marketsunrise/archive/market-sunrise-sunday-december-27-fed-minutes-and/" rel="noopener">Market Sunrise</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Ant gives away a 560B multimodal model</h3></div>
+<p class="lead">Ant Group has open-sourced <strong>Ling-3.3-flash</strong> under the MIT licence: a native multimodal mixture of experts, 560B parameters with 25B active, 1M-token context, and up to 2.75x throughput at the same scale.</p>
+<ul><li>Throughput is the product at this size, not the benchmark.</li><li>Released 26 December.</li></ul>
+<p class="src">Source: <a href="https://www.antgroup.com/en/news-media/press-releases/1798263000000" rel="noopener">Ant Group</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Cheaper Claude, dearer Gemini, open GLM</h3></div>
+<p class="lead">The week in models: <strong>Claude 5.6</strong> with cheaper tasks, <strong>Gemini prices up</strong>, and <strong>GLM-5.4</strong> from the open-weight side.</p>
+<ul><li>The argument has moved from capability to margin.</li></ul>
+<p class="src">Source: <a href="https://i10x.ai/news/ai-models-this-week-claude-opus-5-6-gemini-glm-5-4-dec-27-2026" rel="noopener">i10X</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Twenty-four releases in a quiet month</h3></div>
+<p class="lead">December produced <strong>24 notable model releases</strong> by one publication's count, roughly one a day in a month when nobody was supposed to be shipping.</p>
+<ul><li>The release calendar no longer has a season.</li></ul>
+<p class="src">Source: <a href="https://www.turingpost.com/p/models-of-december-2026" rel="noopener">Turing Post</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>A 72.9M model called Superintelligence 1</h3></div>
+<p class="lead"><strong>Superintelligence 1</strong> is 72.9M dense parameters, Apache-2.0, pretrained on 20B tokens, 2,048-token context, about 19 per cent on GSM8K, self-reported.</p>
+<ul><li>The name is a hundred times the model; the open recipe is the useful part.</li></ul>
+<p class="src">Source: <a href="https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/" rel="noopener">MarkTechPost</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">Open Source &amp; Tools</h2>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>20B, 128K context, self-hostable</h3></div>
+<p class="lead"><strong>GPT-OSS-Swallow 20B</strong> v0.2 has arrived with a 128K-token context and agent benchmarks attached.</p>
+<ul><li>Twenty billion is the size a company can host itself, and the size the frontier leaves alone.</li></ul>
+<p class="src">Source: <a href="https://i10x.ai/news/gpt-oss-swallow-20b-rl-v02-128k-agent-benchmarks" rel="noopener">i10X</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>A 4B coding agent that beats its base</h3></div>
+<p class="lead"><strong>OpenFrogNano-4B</strong> is a four-billion-parameter coding agent trained with loop reinforcement learning, beating the Qwen 3.5 4B model it was built from.</p>
+<ul><li>Not a frontier model: a recipe.</li></ul>
+<p class="src">Source: <a href="https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/" rel="noopener">InfoQ</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>A music model that listens</h3></div>
+<p class="lead">Google's <strong>Magenta RealTime 3</strong> is a 2.3B music model that runs locally and accompanies what you are playing as you play it.</p>
+<ul><li>Every other music model writes the song. This one listens.</li></ul>
+<p class="src">Source: <a href="https://gogashare.com/en/news/magenta-realtime-3-live-accompaniment-20261224/" rel="noopener">Gogashare</a></p>
+</article>
+</section>
+<section id="tech"><h2 class="cat">Tech &amp; Robotics</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Nvidia buys substrate capacity</h3></div>
+<p class="lead">Nvidia is funding expansion at Japanese and Taiwanese substrate suppliers, including Ibiden and more than <strong>$1bn to Kinsus</strong>, aiming at about 2.5x capacity in three years.</p>
+<ul><li>Samsung Electro-Mechanics joins the chain.</li><li>Substrates decide how many accelerators exist.</li></ul>
+<p class="src">Source: <a href="https://mtimes.net/article/2034" rel="noopener">MTIMES</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Sixteen-hour days for robots in Germany</h3></div>
+<p class="lead">The British startup <strong>Humanoid</strong> will put its robots into two Schaeffler plants next month, expected to run <strong>16 hours a day</strong> for three to six months.</p>
+<ul><li>Longer than a shift, shorter than a day.</li></ul>
+<p class="src">Source: <a href="https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html" rel="noopener">TechSpot</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>Europe bets on the unglamorous half</h3></div>
+<p class="lead">Rather than chase humanoid platforms, Europe is leaning on the <strong>factory know-how</strong> it already has: integration, safety rules, process engineering.</p>
+<ul><li>The country that can make a robot work at 3am has more to sell.</li></ul>
+<p class="src">Source: <a href="https://www.thestar.com.my/business/business-news/2026/12/28/europe-bets-on-factory-know-how-in-robot-race" rel="noopener">The Star</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Cyberpunk &amp; Space</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Starlink launches resume after two months</h3></div>
+<p class="lead">SpaceX flew a Falcon 9 from California on Saturday with <strong>27 Starlink satellites</strong>, the first dedicated Starlink mission since 30 October.</p>
+<ul><li>Launch is a manufacturing business now, judged on the quiet months.</li></ul>
+<p class="src">Source: <a href="https://teslanorth.com/2026/12/26/spacex-falcon-9-starlink-launch-resumes-december-26/" rel="noopener">TeslaNorth</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>One honest hour in Seseña</h3></div>
+<p class="lead">At a Novares parts plant in <strong>Seseña, Spain</strong>, two Unitree humanoids worked autonomously for 60 continuous minutes: one identified and packed injection-moulded parts, the other moved the full bins.</p>
+<ul><li>One hour is not a shift, but it is the first honest number.</li><li>Unitree supplied the robots; Innov8 led the integration.</li></ul>
+<p class="src">Source: <a href="https://www.computelabs.ai/research/2026-12-27/two-unitree-humanoid-robots-autonomously-packed-plastic-parts-moved-full-bins-60" rel="noopener">ComputeLabs Research</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Japan's identity portal, breached</h3></div>
+<p class="lead">Japan's Digital Agency says hackers broke into <strong>two government systems</strong> and may have exposed the data of <strong>300,000 people</strong> through MyNaPortal, with at least four possible leaks since September.</p>
+<ul><li>It does not yet know the cause or the exact number.</li></ul>
+<p class="src">Source: <a href="https://thenextweb.com/news/japan-government-hack-mynaportal-300000-people" rel="noopener">The Next Web</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>CVVs in the clear at Nexi</h3></div>
+<p class="lead"><strong>Nexi</strong> has disclosed a breach exposing card data from about <strong>42,000 transactions</strong>, including some card verification values.</p>
+<ul><li>A CVV in a breach is a fraud problem, not a data problem.</li></ul>
+<p class="src">Source: <a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html" rel="noopener">The Hacker News</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>China puts a draft AI law to its legislature</h3></div>
+<p class="lead">China has submitted a <strong>draft AI law</strong> to the National People's Congress Standing Committee for its first reading: a foundational law covering development, governance and international cooperation.</p>
+<ul><li>A framework law, not a rulebook.</li><li>First reading only; the text can change.</li></ul>
+<p class="src">Source: <a href="https://english.news.cn/20261228/3cfad8b03c9b404b8c425c72d2aae513/c.html" rel="noopener">Xinhua</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>India asks whether it needs an AI law</h3></div>
+<p class="lead">MeitY has opened a consultation on <strong>mandatory safety tests</strong> for powerful models before release, clearer duties and liability across the AI value chain, and extra obligations for high-risk uses.</p>
+<ul><li>It also asks whether existing law might be enough.</li></ul>
+<p class="src">Source: <a href="https://economictimes.indiatimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms" rel="noopener">The Economic Times</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.vlsi.kr/en/daily-silicon-2026-12-26-en/" rel="noopener">VLSI Korea Research</a> &mdash; TSMC at 97 per cent, and seven-year memory deals</li>
+<li><a href="https://cryptobriefing.com/jpmorgan-930-billion-big-tech-ai-spending/" rel="noopener">Crypto Briefing</a> &mdash; $930bn of cash into AI, and still not enough</li>
+<li><a href="https://www.elfinanciero.com.mx/economia/2026/12/24/exportaciones-en-mexico-repuntan-44-por-ciento-y-perfilan-record-para-este-ano/" rel="noopener">El Financiero</a> &mdash; Mexico's exports jump 44 per cent</li>
+<li><a href="https://buttondown.com/marketsunrise/archive/market-sunrise-sunday-december-27-fed-minutes-and/" rel="noopener">Market Sunrise</a> &mdash; Four sessions left, two things hanging</li>
+<li><a href="https://www.antgroup.com/en/news-media/press-releases/1798263000000" rel="noopener">Ant Group</a> &mdash; Ant gives away a 560B multimodal model</li>
+<li><a href="https://i10x.ai/news/ai-models-this-week-claude-opus-5-6-gemini-glm-5-4-dec-27-2026" rel="noopener">i10X</a> &mdash; Cheaper Claude, dearer Gemini, open GLM</li>
+<li><a href="https://www.turingpost.com/p/models-of-december-2026" rel="noopener">Turing Post</a> &mdash; Twenty-four releases in a quiet month</li>
+<li><a href="https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/" rel="noopener">MarkTechPost</a> &mdash; A 72.9M model called Superintelligence 1</li>
+<li><a href="https://i10x.ai/news/gpt-oss-swallow-20b-rl-v02-128k-agent-benchmarks" rel="noopener">i10X</a> &mdash; 20B, 128K context, self-hostable</li>
+<li><a href="https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/" rel="noopener">InfoQ</a> &mdash; A 4B coding agent that beats its base</li>
+<li><a href="https://gogashare.com/en/news/magenta-realtime-3-live-accompaniment-20261224/" rel="noopener">Gogashare</a> &mdash; A music model that listens</li>
+<li><a href="https://mtimes.net/article/2034" rel="noopener">MTIMES</a> &mdash; Nvidia buys substrate capacity</li>
+<li><a href="https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html" rel="noopener">TechSpot</a> &mdash; Sixteen-hour days for robots in Germany</li>
+<li><a href="https://www.thestar.com.my/business/business-news/2026/12/28/europe-bets-on-factory-know-how-in-robot-race" rel="noopener">The Star</a> &mdash; Europe bets on the unglamorous half</li>
+<li><a href="https://teslanorth.com/2026/12/26/spacex-falcon-9-starlink-launch-resumes-december-26/" rel="noopener">TeslaNorth</a> &mdash; Starlink launches resume after two months</li>
+<li><a href="https://www.computelabs.ai/research/2026-12-27/two-unitree-humanoid-robots-autonomously-packed-plastic-parts-moved-full-bins-60" rel="noopener">ComputeLabs Research</a> &mdash; One honest hour in Seseña</li>
+<li><a href="https://thenextweb.com/news/japan-government-hack-mynaportal-300000-people" rel="noopener">The Next Web</a> &mdash; Japan's identity portal, breached</li>
+<li><a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html" rel="noopener">The Hacker News</a> &mdash; CVVs in the clear at Nexi</li>
+<li><a href="https://english.news.cn/20261228/3cfad8b03c9b404b8c425c72d2aae513/c.html" rel="noopener">Xinhua</a> &mdash; China puts a draft AI law to its legislature</li>
+<li><a href="https://economictimes.indiatimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms" rel="noopener">The Economic Times</a> &mdash; India asks whether it needs an AI law</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
