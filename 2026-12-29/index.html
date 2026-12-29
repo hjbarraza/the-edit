@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Tuesday, December 29, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Tuesday, December 29, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#chips">Chips</a><a href="#space">Space</a><a href="#security">Security</a><a href="#policy">Policy</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Tuesday, December 29, 2026</h1>
+<p class="dek">A market that shrugged at a strike and punished the cruise lines, HBM4E into mass production, a 482B model with a licence attached, and two Asian governments tightening the rules.</p>
+<p class="meta">20 stories &middot; 11:22 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:22</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>A market that shrugged at a strike</h3></div>
+<p class="lead">Wall Street gave back recent gains after <strong>US strikes on Cuba's drone and missile programme</strong>: S&amp;P -0.2%, Dow -0.1%, Nasdaq -0.4%, after being down 1.2% early.</p>
+<ul><li>Cruise lines took the damage: Carnival -1.9%, Royal Caribbean -2.3%.</li><li>The index barely moved; one industry did.</li></ul>
+<p class="src">Source: <a href="https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe" rel="noopener">AP</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Chips slide as the China bill nears law</h3></div>
+<p class="lead">Chip stocks fell in the first session after the President said he would let the <strong>China chip bill become law on 1 January</strong>; Nvidia was down 2.5% premarket.</p>
+<ul><li>The bill bars licences for the most powerful AI chips to China.</li><li>It has not taken effect yet.</li></ul>
+<p class="src">Source: <a href="https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/" rel="noopener">StockAnalysis</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Goldman puts AI spending at $1.4tn</h3></div>
+<p class="lead">Goldman Sachs sees <strong>AI spending reaching $1.4 trillion in 2027</strong>, data centre backlash or not.</p>
+<ul><li>The banks are now forecasting the financing, not just the spending.</li></ul>
+<p class="src">Source: <a href="https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html" rel="noopener">Yahoo Finance</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Mexico's exports hit a record</h3></div>
+<p class="lead">Mexico's merchandise exports reached <strong>$794.5bn</strong> between January and November, up 31.6% year on year, a record for the period, per INEGI.</p>
+<ul><li>Manufacturing did the work, not just assembly.</li></ul>
+<p class="src">Source: <a href="https://mexicobusiness.news/trade-and-investment/news/mexico-exports-reach-record-us7945-billion-2026" rel="noopener">Mexico Business News</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>A $1.2bn seed round</h3></div>
+<p class="lead">Jeff Dean's <strong>Discovery Loop</strong> has raised a $1.2bn seed round.</p>
+<ul><li>A seed round that size is a bet on a person, not a product.</li></ul>
+<p class="src">Source: <a href="https://insidersfeed.com/news/jeff-dean-s-discovery-loop-raises-1-2-billion-seed-round" rel="noopener">Insiders Feed</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>482B of audio and video, with a licence attached</h3></div>
+<p class="lead">Sand AI has published the <strong>MAGI-2</strong> weights: a 482B mixture of experts for audio and video that needs eight 240GB GPUs and bars commercial use without a written licence.</p>
+<ul><li>Open weights, closed business.</li><li>Published 28 December on Hugging Face.</li></ul>
+<p class="src">Source: <a href="https://gpujournal.ai/story/sand-ai-magi-2-open-weights-dec-28" rel="noopener">GPUJournal</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>Kimi K3.2 Flash, one million tokens</h3></div>
+<p class="lead">Moonshot put <strong>Kimi K3.2 Flash</strong> on its API with a 1M-token context and native image and video inputs, aimed at coding and reasoning.</p>
+<ul><li>A million tokens is now a line in the spec sheet.</li></ul>
+<p class="src">Source: <a href="https://aidr.today/b1638899?lang=en" rel="noopener">AI;DR</a></p>
+</article>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>One concept per four tokens</h3></div>
+<p class="lead">InternLM's <strong>Sage-NCP-Preview</strong> ships four 8.9B Apache-2.0 checkpoints built on next-concept prediction; its base model decodes 2.6x faster than Qwen 3.5 9B.</p>
+<ul><li>An 8-layer encoder averages four tokens into one concept; a decoder emits four tokens.</li><li>The most interesting architecture of the week.</li></ul>
+<p class="src">Source: <a href="https://mindpattern.ai/s/2026-12-28-internlm-s-sage-ncp-preview-9b-predicts-one-concept-per-four-tokens-and-its-base-mode" rel="noopener">MindPattern</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">Open Source &amp; Tools</h2>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>A robot planner that runs on the robot</h3></div>
+<p class="lead">Phancy has open-sourced <strong>Phai-E1</strong>, a 4B on-device planner for robot task planning.</p>
+<ul><li>No cloud round trip, no latency, no data leaving the machine.</li></ul>
+<p class="src">Source: <a href="https://signaldesk.news/phancy-open-sources-phai-e1-a-4b-on-device-planner-for-robot-task-planni" rel="noopener">SignalDesk</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Weights plus the preference data</h3></div>
+<p class="lead">LLM-jp released an <strong>8B model</strong> together with its SFT, DPO and RL datasets.</p>
+<ul><li>Weights without data get you a demo; with the data you get a method.</li></ul>
+<p class="src">Source: <a href="https://atlas.lorm.ai/news/llm-jp-releases-an-8b-model-with-sft-dpo-and-rl-datasets" rel="noopener">Atlas by Lorm</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Agents become their own model class</h3></div>
+<p class="lead">inclusionAI released <strong>Agent-Venus 125B-A6B</strong>, an agent model with 6B active.</p>
+<ul><li>Its own sizes, its own benchmarks, separate from chat.</li></ul>
+<p class="src">Source: <a href="https://b1brainpodcast.com/news/2026-12-28-02-inclusionai-releases-agent-venus-125b-a6b-agent-model-as-sense/" rel="noopener">B1Brain</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>HBM4E into mass production</h3></div>
+<p class="lead">SK hynix completed HBM4E development and started <strong>mass production of the 8-high variant</strong>: 32GB stacks using eight DRAM dies instead of 12, months ahead of Samsung's reported March target.</p>
+<ul><li>The fight is over the right shape of memory, not the fastest.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/" rel="noopener">TrendForce</a></p>
+</article>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Nvidia uses 6-9% of the world's EUV</h3></div>
+<p class="lead">Epoch AI estimates Nvidia's AI chips used <strong>5.8-8.9% of global EUV capacity</strong> in 2026, against 0.6-1.2% in 2023, with memory at about 58% of its share.</p>
+<ul><li>The key AI number is now a lithography statistic.</li></ul>
+<p class="src">Source: <a href="https://chipdispatch.com/articles/nvidia-now-consumes-6-9-of-world-euv-capacity-epoch-ai-estimates" rel="noopener">Chip Dispatch</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>A 2nm squeeze on the road map</h3></div>
+<p class="lead">Reports say a <strong>TSMC 2nm shortage</strong> is forcing Nvidia to adjust the design of its next Feynman GPU.</p>
+<ul><li>Unconfirmed: an analysis piece, not a confirmation.</li><li>If true, the foundry is writing the road map.</li></ul>
+<p class="src">Source: <a href="https://cryptobriefing.com/tsmc-2nm-shortage-reportedly-forces-nvidia-to-adjust-feynman-gpu-design/" rel="noopener">Crypto Briefing</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Cyberpunk &amp; Space</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Six radar satellites for Italy</h3></div>
+<p class="lead">A <strong>Vega C</strong> put six Nimbus radar satellites into orbit for Italy's IRIDE constellation, the third and final Vega C mission of 2026.</p>
+<ul><li>Radar sees through cloud and at night.</li></ul>
+<p class="src">Source: <a href="https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride" rel="noopener">ESA</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>A hundred and five Electrons</h3></div>
+<p class="lead">Rocket Lab closed 2026 with its <strong>105th Electron launch</strong>, a record for the company.</p>
+<ul><li>A manufacturing achievement disguised as a launch record.</li></ul>
+<p class="src">Source: <a href="https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/" rel="noopener">Rocket Lab</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Japan suspends services after the portal breach</h3></div>
+<p class="lead">Japan has <strong>suspended some online services</strong> after the My Number Portal breach, the identity system linking residents to government and private services.</p>
+<ul><li>Suspending the portal is the honest response and the expensive one.</li></ul>
+<p class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/" rel="noopener">BleepingComputer</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>$175,000 out of 138 accounts</h3></div>
+<p class="lead">In Singapore, <strong>Maybank</strong> says a breach led to unauthorised transfers: about $175,000 drained from 138 accounts.</p>
+<ul><li>Not data stolen and sold, but money moved directly.</li></ul>
+<p class="src">Source: <a href="https://www.scmp.com/news/asia/southeast-asia/article/3379480/maybank-singapore-breach-drains-us175000-138-accounts" rel="noopener">South China Morning Post</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Korea writes the data rules for AI</h3></div>
+<p class="lead">South Korea issued <strong>guidelines</strong> spelling out companies' responsibility for protecting user data in AI services.</p>
+<ul><li>Guidelines become procurement checklists, and those change products.</li></ul>
+<p class="src">Source: <a href="https://en.yna.co.kr/view/AEN20261228006200315" rel="noopener">Yonhap</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Japan moves on its AI Act</h3></div>
+<p class="lead">Japan is moving to <strong>amend its AI Act</strong> to require safety measures and serious-incident reporting, with extra duties for high-risk systems.</p>
+<ul><li>Incident reporting is the clause that becomes liability.</li></ul>
+<p class="src">Source: <a href="https://tsnmedia.org/japan-ai-act-amendment-high-risk-duties/" rel="noopener">TSN Media</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe" rel="noopener">AP</a> &mdash; A market that shrugged at a strike</li>
+<li><a href="https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/" rel="noopener">StockAnalysis</a> &mdash; Chips slide as the China bill nears law</li>
+<li><a href="https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html" rel="noopener">Yahoo Finance</a> &mdash; Goldman puts AI spending at $1.4tn</li>
+<li><a href="https://mexicobusiness.news/trade-and-investment/news/mexico-exports-reach-record-us7945-billion-2026" rel="noopener">Mexico Business News</a> &mdash; Mexico's exports hit a record</li>
+<li><a href="https://insidersfeed.com/news/jeff-dean-s-discovery-loop-raises-1-2-billion-seed-round" rel="noopener">Insiders Feed</a> &mdash; A $1.2bn seed round</li>
+<li><a href="https://gpujournal.ai/story/sand-ai-magi-2-open-weights-dec-28" rel="noopener">GPUJournal</a> &mdash; 482B of audio and video, with a licence attached</li>
+<li><a href="https://aidr.today/b1638899?lang=en" rel="noopener">AI;DR</a> &mdash; Kimi K3.2 Flash, one million tokens</li>
+<li><a href="https://mindpattern.ai/s/2026-12-28-internlm-s-sage-ncp-preview-9b-predicts-one-concept-per-four-tokens-and-its-base-mode" rel="noopener">MindPattern</a> &mdash; One concept per four tokens</li>
+<li><a href="https://signaldesk.news/phancy-open-sources-phai-e1-a-4b-on-device-planner-for-robot-task-planni" rel="noopener">SignalDesk</a> &mdash; A robot planner that runs on the robot</li>
+<li><a href="https://atlas.lorm.ai/news/llm-jp-releases-an-8b-model-with-sft-dpo-and-rl-datasets" rel="noopener">Atlas by Lorm</a> &mdash; Weights plus the preference data</li>
+<li><a href="https://b1brainpodcast.com/news/2026-12-28-02-inclusionai-releases-agent-venus-125b-a6b-agent-model-as-sense/" rel="noopener">B1Brain</a> &mdash; Agents become their own model class</li>
+<li><a href="https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/" rel="noopener">TrendForce</a> &mdash; HBM4E into mass production</li>
+<li><a href="https://chipdispatch.com/articles/nvidia-now-consumes-6-9-of-world-euv-capacity-epoch-ai-estimates" rel="noopener">Chip Dispatch</a> &mdash; Nvidia uses 6-9% of the world's EUV</li>
+<li><a href="https://cryptobriefing.com/tsmc-2nm-shortage-reportedly-forces-nvidia-to-adjust-feynman-gpu-design/" rel="noopener">Crypto Briefing</a> &mdash; A 2nm squeeze on the road map</li>
+<li><a href="https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride" rel="noopener">ESA</a> &mdash; Six radar satellites for Italy</li>
+<li><a href="https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/" rel="noopener">Rocket Lab</a> &mdash; A hundred and five Electrons</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/" rel="noopener">BleepingComputer</a> &mdash; Japan suspends services after the portal breach</li>
+<li><a href="https://www.scmp.com/news/asia/southeast-asia/article/3379480/maybank-singapore-breach-drains-us175000-138-accounts" rel="noopener">South China Morning Post</a> &mdash; $175,000 out of 138 accounts</li>
+<li><a href="https://en.yna.co.kr/view/AEN20261228006200315" rel="noopener">Yonhap</a> &mdash; Korea writes the data rules for AI</li>
+<li><a href="https://tsnmedia.org/japan-ai-act-amendment-high-risk-duties/" rel="noopener">TSN Media</a> &mdash; Japan moves on its AI Act</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
