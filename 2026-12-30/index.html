@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Wednesday, December 30, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Wednesday, December 30, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#robotics">Robotics</a><a href="#power">Power</a><a href="#security">Security</a><a href="#policy">Policy</a><a href="#space">Space</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Wednesday, December 30, 2026</h1>
+<p class="dek">Micron leads the chips lower, next year's memory is already spoken for, Ant grows a robot company, and two countries count what a breach costs when the data cannot be reissued.</p>
+<p class="meta">20 stories &middot; 11:08 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:08</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Micron leads the chips lower</h3></div>
+<p class="lead">Wall Street finished lower: <strong>Nasdaq -0.61% to 24,936</strong>, S&amp;P -0.35% to 7,393, the Dow also down, as Micron led technology shares lower and Treasury yields rose.</p>
+<ul><li>Light holiday trading magnifies every move.</li><li>The direction was out of chips.</li></ul>
+<p class="src">Source: <a href="https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/" rel="noopener">The Motley Fool</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Nvidia's grip loosens</h3></div>
+<p class="lead">Reuters reports Nvidia's grip on the AI market loosening a month after <strong>Jensen Huang's abrupt departure and return</strong> as CEO, with competition from its own biggest customers.</p>
+<ul><li>When buyers start designing their own chips, the moat is not the chip.</li></ul>
+<p class="src">Source: <a href="https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307" rel="noopener">Reuters via Investing.com</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Next year's memory is already spoken for</h3></div>
+<p class="lead">Micron says its <strong>2027 HBM output is fully sold out</strong>; one analyst estimates Google and Nvidia could take about 75% of 2027 supply, and UBS expects 8.8m Rubin chips from Nvidia.</p>
+<ul><li>75% is one analyst's estimate (I/O Fund).</li><li>A sold-out year in advance is an allocation system.</li></ul>
+<p class="src">Source: <a href="https://chipdispatch.com/articles/google-and-nvidia-may-absorb-75-hbm-supply" rel="noopener">Chip Dispatch</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Ant's robot spin-off raises $896m</h3></div>
+<p class="lead"><strong>Robbyant</strong>, the embodied AI company spun out of Ant Group, has raised about US$896m in its first round.</p>
+<ul><li>From internal incubation to standalone contender.</li></ul>
+<p class="src">Source: <a href="https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round" rel="noopener">South China Morning Post</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>A code breach disclosed on Gemini 4</h3></div>
+<p class="lead">Google has <strong>disclosed a breach involving Gemini 4's code</strong>, in the same week a Chinese lab opened a competing model.</p>
+<ul><li>Disclosing it is the right call and the rarer one.</li><li>Reported from a single daily digest.</li></ul>
+<p class="src">Source: <a href="https://ashutoshai.com/ai-compass/2026/12/29/" rel="noopener">Ashutosh AI</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>35B with 3B active, Apache 2.0</h3></div>
+<p class="lead">OpenBMB released <strong>MiniCPM-o 5.5</strong> under Apache 2.0: 35B parameters with 3B active, built for agent work.</p>
+<ul><li>Big enough to be useful, small enough to serve.</li></ul>
+<p class="src">Source: <a href="https://www.orcarouter.ai/blog/minicpm-o-5-5-open-weights" rel="noopener">OrcaRouter</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>2.6 GB that claims to beat 14B</h3></div>
+<p class="lead"><strong>Marlin-4B</strong> is a 2.6 GB open model that thinks briefly and answers fast; its authors claim wins over 14B and 24B models.</p>
+<ul><li>Self-reported claims. Fits on a phone.</li></ul>
+<p class="src">Source: <a href="https://foundermag.co/launches/marlin-4b/" rel="noopener">FounderMag</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">Open Source &amp; Tools</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>DeepSeek puts image search in the API</h3></div>
+<p class="lead"><strong>DeepSeek</strong> has added image search to its API, so a text model can be pointed at a picture and asked a question.</p>
+<ul><li>Search over images is becoming a primitive.</li></ul>
+<p class="src">Source: <a href="https://opentools.ai/news/ai-tool-updates-december-29-pm-deepseek-search-api-image-search" rel="noopener">OpenTools</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Tencent's framework for physical agents</h3></div>
+<p class="lead">Tencent's Hunyuan released <strong>Hypa</strong>, a framework for agents that work in the physical world, reporting task success up from 34.0% to 64.7% on its own benchmark.</p>
+<ul><li>On its own benchmark, which is where every robotics claim starts.</li></ul>
+<p class="src">Source: <a href="https://ohmyi.com/daily/2026-12-29" rel="noopener">OhMyI</a></p>
+</article>
+</section>
+<section id="robotics"><h2 class="cat">Robotics</h2>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>A humanoid built to be looked at</h3></div>
+<p class="lead">AGIBOT unveiled <strong>NORA</strong>, a hyper-humanoid built to perform and interact with audiences rather than to move boxes.</p>
+<ul><li>Presence is a much easier problem than dexterity.</li></ul>
+<p class="src">Source: <a href="https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx" rel="noopener">AGIBOT</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>Five thousand units, one factory trial</h3></div>
+<p class="lead">UBTECH has shipped its <strong>5,000th humanoid</strong>, while Atlas ran a trial sequencing trim parts at a Hyundai factory.</p>
+<ul><li>The production line is solved; the work is not.</li></ul>
+<p class="src">Source: <a href="https://www.humanoidsdaily.com/news/weekly-newsletter-agibot-nora-ubtech-5000-december-29" rel="noopener">Humanoids Daily</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>The boring middle of the process</h3></div>
+<p class="lead">The Atlas trial at Hyundai is <strong>sequencing trim parts</strong>: a job about order and timing rather than strength.</p>
+<ul><li>Nobody films a robot doing the boring middle of a process.</li></ul>
+<p class="src">Source: <a href="https://intralognews.com/en/news/news-9b20e591011e9399d776/" rel="noopener">Intralogistics & Automation News</a></p>
+</article>
+</section>
+<section id="power"><h2 class="cat">Chips &amp; Power</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>Fourteen-year power contracts upheld</h3></div>
+<p class="lead">The Virginia Supreme Court upheld <strong>Dominion's 14-year data-centre power contracts</strong>, days before a ruling on its merger.</p>
+<ul><li>A bet that a 2026 model is worth running in 2040.</li></ul>
+<p class="src">Source: <a href="https://theinference.org/article/virginia-court-upholds-dominion-s-data-center-tariff-days-before-its-merger-ruling-is-due" rel="noopener">The Inference</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>New Jersey's shortfall more than doubles</h3></div>
+<p class="lead">In New Jersey the regional <strong>power shortfall more than doubled</strong> and the auction price hit its cap, with regulators pressing for grid reform.</p>
+<ul><li>Not a demand forecast: a queue, with a price to be at the front.</li></ul>
+<p class="src">Source: <a href="https://www.nj.gov/bpu/newsroom/2026/approved/20261229.html" rel="noopener">NJ Board of Public Utilities</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>494,000 at Singapore Pools</h3></div>
+<p class="lead"><strong>Singapore Pools</strong> says about 494,000 users had data compromised: names, identification numbers, addresses, dates of birth and nationalities.</p>
+<ul><li>Identity numbers cannot be reissued.</li></ul>
+<p class="src">Source: <a href="https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356" rel="noopener">CNA</a></p>
+</article>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>398,000 records at Korea's justice ministry</h3></div>
+<p class="lead">South Korea's justice ministry says about <strong>398,000 records</strong> of foreigners' personal data leaked in an attack on its websites, including the online visa platform.</p>
+<ul><li>The population a breach hurts most.</li></ul>
+<p class="src">Source: <a href="https://en.yna.co.kr/view/AEN20261229009600315" rel="noopener">Yonhap</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Citrix: rotate everything</h3></div>
+<p class="lead"><strong>Citrix</strong> disclosed a breach of its Endpoint Management cloud, hit on Christmas Eve, and told customers to rotate credentials and API keys.</p>
+<ul><li>Attackers pick the week the security team is thinnest.</li></ul>
+<p class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/" rel="noopener">BleepingComputer</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>A federal draft for frontier AI</h3></div>
+<p class="lead">Bipartisan House lawmakers released a discussion draft of the <strong>SAFE AI Act</strong>: mandatory developer safety frameworks and independent evaluation for frontier AI.</p>
+<ul><li>A discussion draft is not a law, and most die.</li><li>The architecture matches Brussels and London.</li></ul>
+<p class="src">Source: <a href="https://www.insideglobaltech.com/2026/12/29/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/" rel="noopener">Inside Global Tech</a></p>
+</article>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>New York's AI law starts on 1 January</h3></div>
+<p class="lead">New York's <strong>AI safety law for large developers</strong> takes effect on 1 January, alongside new rules on chatbots for children.</p>
+<ul><li>States move first; that is why the federal draft exists.</li></ul>
+<p class="src">Source: <a href="https://qz.com/new-york-ai-safety-law-large-developers-takes-effect-122926" rel="noopener">Quartz</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Eighty-seven launches from one base</h3></div>
+<p class="lead">SpaceX is closing its Vandenberg year with what would be the <strong>87th launch</strong> from that base, after weather scrubbed a Falcon 9 carrying Space Force data satellites.</p>
+<ul><li>A port with a schedule, where weather is the operational risk.</li></ul>
+<p class="src">Source: <a href="https://www.vcstar.com/story/news/local/california/2026/12/29/spacex-falcon-9-rocket-launch-today-vandenberg/93394008007/" rel="noopener">Ventura County Star</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/" rel="noopener">The Motley Fool</a> &mdash; Micron leads the chips lower</li>
+<li><a href="https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307" rel="noopener">Reuters via Investing.com</a> &mdash; Nvidia's grip loosens</li>
+<li><a href="https://chipdispatch.com/articles/google-and-nvidia-may-absorb-75-hbm-supply" rel="noopener">Chip Dispatch</a> &mdash; Next year's memory is already spoken for</li>
+<li><a href="https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round" rel="noopener">South China Morning Post</a> &mdash; Ant's robot spin-off raises $896m</li>
+<li><a href="https://ashutoshai.com/ai-compass/2026/12/29/" rel="noopener">Ashutosh AI</a> &mdash; A code breach disclosed on Gemini 4</li>
+<li><a href="https://www.orcarouter.ai/blog/minicpm-o-5-5-open-weights" rel="noopener">OrcaRouter</a> &mdash; 35B with 3B active, Apache 2.0</li>
+<li><a href="https://foundermag.co/launches/marlin-4b/" rel="noopener">FounderMag</a> &mdash; 2.6 GB that claims to beat 14B</li>
+<li><a href="https://opentools.ai/news/ai-tool-updates-december-29-pm-deepseek-search-api-image-search" rel="noopener">OpenTools</a> &mdash; DeepSeek puts image search in the API</li>
+<li><a href="https://ohmyi.com/daily/2026-12-29" rel="noopener">OhMyI</a> &mdash; Tencent's framework for physical agents</li>
+<li><a href="https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx" rel="noopener">AGIBOT</a> &mdash; A humanoid built to be looked at</li>
+<li><a href="https://www.humanoidsdaily.com/news/weekly-newsletter-agibot-nora-ubtech-5000-december-29" rel="noopener">Humanoids Daily</a> &mdash; Five thousand units, one factory trial</li>
+<li><a href="https://intralognews.com/en/news/news-9b20e591011e9399d776/" rel="noopener">Intralogistics & Automation News</a> &mdash; The boring middle of the process</li>
+<li><a href="https://theinference.org/article/virginia-court-upholds-dominion-s-data-center-tariff-days-before-its-merger-ruling-is-due" rel="noopener">The Inference</a> &mdash; Fourteen-year power contracts upheld</li>
+<li><a href="https://www.nj.gov/bpu/newsroom/2026/approved/20261229.html" rel="noopener">NJ Board of Public Utilities</a> &mdash; New Jersey's shortfall more than doubles</li>
+<li><a href="https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356" rel="noopener">CNA</a> &mdash; 494,000 at Singapore Pools</li>
+<li><a href="https://en.yna.co.kr/view/AEN20261229009600315" rel="noopener">Yonhap</a> &mdash; 398,000 records at Korea's justice ministry</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/" rel="noopener">BleepingComputer</a> &mdash; Citrix: rotate everything</li>
+<li><a href="https://www.insideglobaltech.com/2026/12/29/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/" rel="noopener">Inside Global Tech</a> &mdash; A federal draft for frontier AI</li>
+<li><a href="https://qz.com/new-york-ai-safety-law-large-developers-takes-effect-122926" rel="noopener">Quartz</a> &mdash; New York's AI law starts on 1 January</li>
+<li><a href="https://www.vcstar.com/story/news/local/california/2026/12/29/spacex-falcon-9-rocket-launch-today-vandenberg/93394008007/" rel="noopener">Ventura County Star</a> &mdash; Eighty-seven launches from one base</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
