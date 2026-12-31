@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Thursday, December 31, 2026</title>
+<meta name="description" content="The Edit: a daily news snapshot. Thursday, December 31, 2026 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#business">Business</a><a href="#models">Models</a><a href="#tools">Tools</a><a href="#chips">Chips</a><a href="#power">Power</a><a href="#robotics">Robotics</a><a href="#security">Security</a><a href="#policy">Policy</a><a href="#space">Space</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">Weekday edition &middot; daily snapshot, not a live feed</p>
+<h1>Thursday, December 31, 2026</h1>
+<p class="dek">A market ending the year worried about rates, Nvidia carrying its bets on the balance sheet, a diffusion model given away, and 54 per cent as the most honest number in robotics.</p>
+<p class="meta">21 stories &middot; 11:57 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 11:57</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="business"><h2 class="cat">Business &amp; Markets</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>Stocks slide into New Year's Eve</h3></div>
+<p class="lead">The <strong>Dow fell about 1%</strong> and the S&amp;P and Nasdaq fell with it, after the Fed's minutes supported the case for further rate hikes in 2027, with AI valuations and geopolitics on top.</p>
+<ul><li>The market's worry has moved from models to the cost of money.</li></ul>
+<p class="src">Source: <a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html" rel="noopener">Yahoo Finance</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Nvidia's commitments meet cancellations</h3></div>
+<p class="lead">Some Nvidia distributors are seeing more <strong>order cancellations</strong>, while the company carries $390bn in purchase commitments and $39.7bn in inventory, up from $21.4bn.</p>
+<ul><li>Closed at $140.11 on 29 December, down 24.9% this year against +8% for SPY.</li><li>Commitments are a bet, and the bet is on the balance sheet.</li></ul>
+<p class="src">Source: <a href="https://chipdispatch.com/articles/distributor-cancellations-hit-nvidia-while-it-carries-390b-in-orders" rel="noopener">Chip Dispatch</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>Fifteen years of gas for a gigawatt</h3></div>
+<p class="lead"><strong>NRG Energy</strong> signed a 15-year deal to supply about 1 GW to a cloud and AI hyperscaler in Texas, backing a $3.2bn project: a 1.2-GW gas plant it will build, own and run.</p>
+<ul><li>The contract is 15 years; the technology is not.</li></ul>
+<p class="src">Source: <a href="https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html" rel="noopener">CNBC</a></p>
+</article>
+</section>
+<section id="models"><h2 class="cat">AI Models</h2>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>Alibaba trains audio models on its own chips</h3></div>
+<p class="lead">Alibaba launched <strong>Qwen-Audio-4</strong>, trained partly on the company's own AI chips.</p>
+<ul><li>The first real crack in the Nvidia arrangement.</li></ul>
+<p class="src">Source: <a href="https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/" rel="noopener">TechNode</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>A penny an image</h3></div>
+<p class="lead">Alibaba put <strong>Qwen-Image-3.5</strong> out as a closed API at $0.012 an image.</p>
+<ul><li>When a price stops being a decision, the market is decided.</li></ul>
+<p class="src">Source: <a href="https://atlas.prashish.com/daily/2026-12-30" rel="noopener">AI Atlas</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>A 124B model that drafts whole blocks</h3></div>
+<p class="lead">Ant's inclusionAI published <strong>LLaDA3.0-Air-Preview</strong> under MIT, ungated: a vision-language model above 100B parameters that drafts a block of tokens at once by diffusion, claiming 3.27x faster output.</p>
+<ul><li>Diffusion for text stops being a curiosity at this size and this licence.</li></ul>
+<p class="src">Source: <a href="https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30" rel="noopener">GPUJournal</a></p>
+</article>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>A state telecom ships open weights</h3></div>
+<p class="lead">China Telecom released open weights for <strong>Xing4.1-flash</strong>.</p>
+<ul><li>The model is the export and the licence is the policy.</li></ul>
+<p class="src">Source: <a href="https://aimodeltracker.com/article/china-telecom-releases-open-weights-xing4-1-flash-798bcfe0/" rel="noopener">AI Model Tracker</a></p>
+</article>
+</section>
+<section id="tools"><h2 class="cat">Open Source &amp; Tools</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>Speech that listens while it talks</h3></div>
+<p class="lead">Ant shipped <strong>LLaDA3.0-Live</strong>, an open full-duplex speech model: it can listen and talk at once rather than taking turns.</p>
+<ul><li>Every assistant you have used is half-duplex, and you can hear it.</li></ul>
+<p class="src">Source: <a href="https://www.brocker.org/ant-group-llada3-live-open-full-duplex-speech-model" rel="noopener">Brocker</a></p>
+</article>
+</section>
+<section id="chips"><h2 class="cat">Chips</h2>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>DRAM on top of the compute die</h3></div>
+<p class="lead">SK hynix is reportedly targeting a <strong>2027 sHBM prototype</strong>, joining Samsung and Micron in stacking DRAM directly on the GPU's compute die.</p>
+<ul><li>The last big move left in the architecture.</li></ul>
+<p class="src">Source: <a href="https://www.trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race/" rel="noopener">TrendForce</a></p>
+</article>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>Google's chips close on Nvidia</h3></div>
+<p class="lead">Chosun reports Google's <strong>AI chip production could rival Nvidia's</strong> next year, with TPU sales and a software shift away from CUDA reshaping the memory market.</p>
+<ul><li>Moats are breached by people rewriting their code, not by better silicon.</li></ul>
+<p class="src">Source: <a href="https://www.chosun.com/english/industry-en/2026/12/30/W4UKTFSCGVDVLPBH5YPXEF4GBA/" rel="noopener">Chosun</a></p>
+</article>
+</section>
+<section id="power"><h2 class="cat">Power</h2>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>PJM checks the queue for duplicates</h3></div>
+<p class="lead"><strong>PJM</strong>, the largest US grid operator, is tightening its review of data centre power requests, checking for duplicates before they enter the forecasts that set customer bills.</p>
+<ul><li>A queue inflated by speculative applications builds the wrong power stations.</li></ul>
+<p class="src">Source: <a href="https://americanbuildout.com/pjm-tightens-review-of-data-center-power-requests/" rel="noopener">American Buildout</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>India's 3.8 GW pipeline</h3></div>
+<p class="lead"><strong>Tata Power</strong> is building a 3.8 GW data centre pipeline as AI demand drives power demand.</p>
+<ul><li>A utility pipeline larger than most European countries' whole estate.</li></ul>
+<p class="src">Source: <a href="https://www.moneycontrol.com/news/business/tata-power-builds-3-8-gw-data-centre-pipeline-as-ai-boom-drives-power-demand-14113653.html" rel="noopener">Moneycontrol</a></p>
+</article>
+</section>
+<section id="robotics"><h2 class="cat">Robotics</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>3,294 boxes, and 54 per cent</h3></div>
+<p class="lead">Two <strong>Xiaomi humanoids</strong> folded 3,294 storage boxes over 20 hours, and the company says its new model passes 54% of its open tasks.</p>
+<ul><li>Everybody else reports the tasks that work.</li></ul>
+<p class="src">Source: <a href="https://www.humanoidsdaily.com/news/xiaomi-robotics-2-humanoids-20-hour-box-folding" rel="noopener">Humanoids Daily</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>A humanoid that plays piano</h3></div>
+<p class="lead"><strong>AGIBOT's NORA</strong> plays the piano and carries more than 30 facial expressions, and is being sold as entertainment rather than labour.</p>
+<ul><li>A robot that can hold a stage does not need to hold a wrench.</li></ul>
+<p class="src">Source: <a href="https://technode.com/2026/12/30/agibot-unveils-humanoid-robot-nora-that-can-play-piano-and-perform-over-30-facial-expressions/" rel="noopener">TechNode</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Hyundai weighs $750m for Boston Dynamics</h3></div>
+<p class="lead"><strong>Hyundai Motor Group</strong> is weighing a $750m capital injection into Boston Dynamics to push physical AI.</p>
+<ul><li>The factory owner funding the robot company rather than buying from it.</li></ul>
+<p class="src">Source: <a href="https://www.kedglobal.com/capital-raising/newsView/ked202612300007" rel="noopener">KED Global</a></p>
+</article>
+</section>
+<section id="security"><h2 class="cat">Security</h2>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Code taken from two Gemini models</h3></div>
+<p class="lead">Google confirmed a hacker <strong>stole code from two new Gemini models</strong> by exploiting an employee credential to reach its testing environment; whether weights were taken is unknown.</p>
+<ul><li>Code is a plan. Weights are the product.</li></ul>
+<p class="src">Source: <a href="https://theprint.in/world/google-says-hacker-stole-code-from-two-new-gemini-ai-models-in-breach-of-cloud-test-system/3139931/" rel="noopener">Reuters via ThePrint</a></p>
+</article>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Singapore police eServices hit</h3></div>
+<p class="lead">Singapore's police gave an update on a cybersecurity incident involving <strong>two of their eServices</strong>.</p>
+<ul><li>The second Singaporean institution in this run.</li></ul>
+<p class="src">Source: <a href="https://www.police.gov.sg/media-hub/news/2026/12/20261230_police_update_on_cybersecurity_incident_involving_two_police_eservices" rel="noopener">Singapore Police Force</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Zoho discloses an incident</h3></div>
+<p class="lead"><strong>Zoho</strong> disclosed a security incident affecting some customers' information, while saying application data and logins were unaffected.</p>
+<ul><li>Only the vendor can see both sides of that distinction.</li></ul>
+<p class="src">Source: <a href="https://www.zoho.com/blog/general/security-notice.html" rel="noopener">Zoho</a></p>
+</article>
+</section>
+<section id="policy"><h2 class="cat">Policy</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>Korea certifies high-impact AI</h3></div>
+<p class="lead">South Korea issued guidance on <strong>safety verification and certification</strong> for high-impact AI, setting criteria for reliability.</p>
+<ul><li>Certification is where regulation becomes a business.</li></ul>
+<p class="src">Source: <a href="https://www.mlex.com/mlex/articles/2571341/south-korea-issues-guide-on-high-impact-ai-safety-verification-certification" rel="noopener">MLex</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>India floats an AI Safety Institute</h3></div>
+<p class="lead">MeitY floated an <strong>AI Safety Institute and an AI Safety Fund</strong>, with 15 principles and the legislative route left open. Comments close 15 January 2027.</p>
+<ul><li>Build the institution first, then write the questions down.</li></ul>
+<p class="src">Source: <a href="https://ciomonitor.com/articles/india-floats-ai-safety-institute-ai-safety-fund-in-open-ended-ai-law-consultatio" rel="noopener">CIO Monitor</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s21">
+<div class="story-head"><span class="num">21</span><h3>139 flights, and one that slipped</h3></div>
+<p class="lead">Weather scrubbed SpaceX's final Falcon 9 of 2026, so <strong>USSF-494 moves to 3 January</strong>; SpaceX ends the year with 139 orbital flights.</p>
+<ul><li>Nobody else is close, and the last one slipping is what makes it look human.</li></ul>
+<p class="src">Source: <a href="https://www.cybertruckone.com/2026/12/weather-scrubbed-spacexs-final-2026.html" rel="noopener">Cybertruck One</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html" rel="noopener">Yahoo Finance</a> &mdash; Stocks slide into New Year's Eve</li>
+<li><a href="https://chipdispatch.com/articles/distributor-cancellations-hit-nvidia-while-it-carries-390b-in-orders" rel="noopener">Chip Dispatch</a> &mdash; Nvidia's commitments meet cancellations</li>
+<li><a href="https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html" rel="noopener">CNBC</a> &mdash; Fifteen years of gas for a gigawatt</li>
+<li><a href="https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/" rel="noopener">TechNode</a> &mdash; Alibaba trains audio models on its own chips</li>
+<li><a href="https://atlas.prashish.com/daily/2026-12-30" rel="noopener">AI Atlas</a> &mdash; A penny an image</li>
+<li><a href="https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30" rel="noopener">GPUJournal</a> &mdash; A 124B model that drafts whole blocks</li>
+<li><a href="https://aimodeltracker.com/article/china-telecom-releases-open-weights-xing4-1-flash-798bcfe0/" rel="noopener">AI Model Tracker</a> &mdash; A state telecom ships open weights</li>
+<li><a href="https://www.brocker.org/ant-group-llada3-live-open-full-duplex-speech-model" rel="noopener">Brocker</a> &mdash; Speech that listens while it talks</li>
+<li><a href="https://www.trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race/" rel="noopener">TrendForce</a> &mdash; DRAM on top of the compute die</li>
+<li><a href="https://www.chosun.com/english/industry-en/2026/12/30/W4UKTFSCGVDVLPBH5YPXEF4GBA/" rel="noopener">Chosun</a> &mdash; Google's chips close on Nvidia</li>
+<li><a href="https://americanbuildout.com/pjm-tightens-review-of-data-center-power-requests/" rel="noopener">American Buildout</a> &mdash; PJM checks the queue for duplicates</li>
+<li><a href="https://www.moneycontrol.com/news/business/tata-power-builds-3-8-gw-data-centre-pipeline-as-ai-boom-drives-power-demand-14113653.html" rel="noopener">Moneycontrol</a> &mdash; India's 3.8 GW pipeline</li>
+<li><a href="https://www.humanoidsdaily.com/news/xiaomi-robotics-2-humanoids-20-hour-box-folding" rel="noopener">Humanoids Daily</a> &mdash; 3,294 boxes, and 54 per cent</li>
+<li><a href="https://technode.com/2026/12/30/agibot-unveils-humanoid-robot-nora-that-can-play-piano-and-perform-over-30-facial-expressions/" rel="noopener">TechNode</a> &mdash; A humanoid that plays piano</li>
+<li><a href="https://www.kedglobal.com/capital-raising/newsView/ked202612300007" rel="noopener">KED Global</a> &mdash; Hyundai weighs $750m for Boston Dynamics</li>
+<li><a href="https://theprint.in/world/google-says-hacker-stole-code-from-two-new-gemini-ai-models-in-breach-of-cloud-test-system/3139931/" rel="noopener">Reuters via ThePrint</a> &mdash; Code taken from two Gemini models</li>
+<li><a href="https://www.police.gov.sg/media-hub/news/2026/12/20261230_police_update_on_cybersecurity_incident_involving_two_police_eservices" rel="noopener">Singapore Police Force</a> &mdash; Singapore police eServices hit</li>
+<li><a href="https://www.zoho.com/blog/general/security-notice.html" rel="noopener">Zoho</a> &mdash; Zoho discloses an incident</li>
+<li><a href="https://www.mlex.com/mlex/articles/2571341/south-korea-issues-guide-on-high-impact-ai-safety-verification-certification" rel="noopener">MLex</a> &mdash; Korea certifies high-impact AI</li>
+<li><a href="https://ciomonitor.com/articles/india-floats-ai-safety-institute-ai-safety-fund-in-open-ended-ai-law-consultatio" rel="noopener">CIO Monitor</a> &mdash; India floats an AI Safety Institute</li>
+<li><a href="https://www.cybertruckone.com/2026/12/weather-scrubbed-spacexs-final-2026.html" rel="noopener">Cybertruck One</a> &mdash; 139 flights, and one that slipped</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
