@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edit &mdash; Friday, January 1, 2027</title>
+<meta name="description" content="The Edit: a daily news snapshot. Friday, January 1, 2027 — markets, chips, AI models, security, space, culture.">
+<style>
+:root { --bg:#f6f4ef; --fg:#17161a; --muted:#6d6a63; --card:#fffdf9; --line:#e2ded4; --accent:#2b4acb; --accent2:#c7352b; }
+html[data-theme="dark"] { --bg:#101014; --fg:#ecebe6; --muted:#9a978f; --card:#191920; --line:#2a2a33; --accent:#7d92ff; --accent2:#ff6b5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:17px/1.55 Georgia,'Times New Roman',serif; }
+.topbar { position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.55rem 1rem; }
+.brand { font:700 1.05rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+.brand span { color:var(--accent2); }
+.topbar nav { margin-left:auto; display:flex; gap:.9rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; flex-wrap:wrap; }
+.topbar nav a { color:var(--muted); text-decoration:none; }
+.topbar nav a:hover { color:var(--accent); }
+#themeBtn { background:none; border:1px solid var(--line); border-radius:999px; color:var(--fg); padding:.3rem .7rem; font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; cursor:pointer; }
+.wrap { max-width:760px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+.kicker { font:700 .72rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent2); margin:.8rem 0 .4rem; }
+h1 { font:800 clamp(2rem,6vw,3.2rem)/1.05 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.02em; }
+.dek { color:var(--muted); margin:.6rem 0 1rem; font-size:1.02rem; }
+.meta { font:600 .75rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); letter-spacing:.04em; margin-bottom:1.4rem; }
+.player { position:sticky; top:52px; z-index:40; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; display:flex; align-items:center; gap:.9rem; margin-bottom:2rem; }
+#playBtn { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; flex:none; }
+.pbar { flex:1; height:6px; background:var(--line); border-radius:3px; cursor:pointer; position:relative; }
+.pfill { position:absolute; inset:0 auto 0 0; width:0; background:var(--accent); border-radius:3px; }
+.ptime { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); min-width:86px; text-align:right; }
+h2.cat { font:800 .85rem -apple-system,Helvetica,Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); border-top:3px solid var(--fg); padding-top:.7rem; margin:2.2rem 0 1rem; }
+.story { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem; margin-bottom:1rem; }
+.story.featured { border-color:var(--accent); }
+.story-head { display:flex; gap:.7rem; align-items:baseline; }
+.num { font:800 .8rem -apple-system,Helvetica,Arial,sans-serif; color:var(--accent2); }
+h3 { font:800 1.18rem/1.25 -apple-system,Helvetica,Arial,sans-serif; letter-spacing:-.01em; }
+.lead { margin:.55rem 0 .5rem; }
+.story ul { margin:0 0 .5rem 1.1rem; }
+.story li { margin:.18rem 0; }
+.src { font:600 .72rem -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); }
+.src a { color:var(--accent); }
+footer { margin-top:2.5rem; }
+footer ol { margin-left:1.2rem; font:400 .86rem/1.6 -apple-system,Helvetica,Arial,sans-serif; }
+footer ol a { color:var(--accent); }
+.colophon { font:600 .72rem/1.6 -apple-system,Helvetica,Arial,sans-serif; color:var(--muted); margin-top:1.5rem; }
+@media (max-width:480px) { .player { top:96px; } .ptime { min-width:70px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">THE <span>EDIT</span></div>
+  <nav><a href="#science">Science</a><a href="#health">Health</a><a href="#climate">Climate</a><a href="#archaeology">Archaeology</a><a href="#space">Space</a><a href="#ideas">Ideas</a><a href="#culture">Culture</a><a href="#books">Books</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main class="wrap">
+<p class="kicker">New Year edition &middot; daily snapshot, not a live feed</p>
+<h1>Friday, January 1, 2027</h1>
+<p class="dek">A sweet protein explained, a temple with two doors, the winter life under the ice, and three Paris shows worth the trip.</p>
+<p class="meta">20 stories &middot; 10:47 listen</p>
+<div class="player" id="player">
+  <button id="playBtn" aria-label="Play">&#9654;</button>
+  <div class="pbar" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="ptime" id="ptime">0:00 / 10:47</div>
+  <audio id="audio" src="./edit-audio.mp3" preload="metadata"></audio>
+</div>
+<section id="science"><h2 class="cat">Science</h2>
+<article class="story featured" id="s1">
+<div class="story-head"><span class="num">01</span><h3>How a protein tastes sweet</h3></div>
+<p class="lead">A team including Charles Zuker's lab describes in <strong>Cell</strong> how a sweet protein activates the human sweet taste receptor: the structural detail of why a protein, not sugar, reads as sweet.</p>
+<ul><li>A single paper, published 31 December, not yet replicated.</li><li>Taste receptors turn up well beyond the tongue.</li></ul>
+<p class="src">Source: <a href="https://www.cell.com/cell/fulltext/S0092-8674(26)01512-6" rel="noopener">Cell</a></p>
+</article>
+<article class="story" id="s2">
+<div class="story-head"><span class="num">02</span><h3>Selection, read from ancient DNA</h3></div>
+<p class="lead">A Penn and Michigan team infers <strong>global patterns of natural selection</strong> from ancient DNA, published open access in Current Biology.</p>
+<ul><li>Ancient DNA told us who moved. Selection says what happened to those who stayed.</li></ul>
+<p class="src">Source: <a href="https://www.cell.com/current-biology/fulltext/S0960-9822(26)01691-X" rel="noopener">Current Biology</a></p>
+</article>
+<article class="story" id="s3">
+<div class="story-head"><span class="num">03</span><h3>A primate-specific switch for cell death</h3></div>
+<p class="lead">A PNAS paper describes a <strong>primate-specific phosphorylation</strong> that licenses human ZBP1 for antiviral inflammatory cell death.</p>
+<ul><li>The word primate-specific suggests the switch was tuned recently, on our branch.</li></ul>
+<p class="src">Source: <a href="https://www.pnas.org/doi/10.1073/pnas.2622067124" rel="noopener">PNAS</a></p>
+</article>
+<article class="story" id="s4">
+<div class="story-head"><span class="num">04</span><h3>The chemistry of interstellar gunk</h3></div>
+<p class="lead">An astrobiology study looks at <strong>organic complexity</strong> in UV-irradiated methanol and ammonia ices, the kind that sit on cold grains between the stars.</p>
+<ul><li>Life did not begin with a cell. It began with a film on a cold rock.</li></ul>
+<p class="src">Source: <a href="https://astrobiology.com/2026/12/31/organic-complexity-in-uv-irradiated-ch3ohnh3-ice-residues/" rel="noopener">Astrobiology.com</a></p>
+</article>
+<article class="story" id="s5">
+<div class="story-head"><span class="num">05</span><h3>Simulating the defects inside fusion magnets</h3></div>
+<p class="lead">MIT researchers have built an <strong>AI-powered way to simulate microstructural defects</strong> in the superconducting magnets that make smaller fusion reactors possible.</p>
+<ul><li>Fusion's bottleneck is materials that survive, not plasma.</li></ul>
+<p class="src">Source: <a href="https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231" rel="noopener">MIT News</a></p>
+</article>
+<article class="story" id="s6">
+<div class="story-head"><span class="num">06</span><h3>Teaching beats watching</h3></div>
+<p class="lead">A Northumbria study argues that <strong>intentional transmission of knowledge</strong> optimises cumulative cultural evolution: teaching, not imitation, is what lets a culture build.</p>
+<ul><li>Much education policy assumes people learn by watching.</li></ul>
+<p class="src">Source: <a href="https://researchportal.northumbria.ac.uk/en/publications/intentional-transmission-of-knowledge-optimises-cumulative-cultur/" rel="noopener">Northumbria University</a></p>
+</article>
+</section>
+<section id="health"><h2 class="cat">Health</h2>
+<article class="story" id="s7">
+<div class="story-head"><span class="num">07</span><h3>The first thousand days, and the kidney</h3></div>
+<p class="lead">In Med, a natural experiment looks at <strong>sugar restriction in the first 1,000 days</strong> of life and adult kidney disease, with metabolic analysis alongside.</p>
+<ul><li>The timing argument is being settled by data.</li></ul>
+<p class="src">Source: <a href="https://www.cell.com/med/abstract/S2666-6340(26)00401-0" rel="noopener">Med</a></p>
+</article>
+</section>
+<section id="climate"><h2 class="cat">Climate</h2>
+<article class="story" id="s8">
+<div class="story-head"><span class="num">08</span><h3>What lives under the ice</h3></div>
+<p class="lead">Research reported this week finds the water just beneath <strong>Arctic sea ice</strong> is a winter lifeline for the tiny animals at the base of the food web, and that it is disappearing.</p>
+<ul><li>We have spent a decade counting the ice; this is about what lived under it.</li></ul>
+<p class="src">Source: <a href="https://oceanographicmagazine.com/news/as-arctic-ice-hits-record-lows-study-finds-it-shelters-the-base-of-the-food-web-through-winter/" rel="noopener">Oceanographic Magazine</a></p>
+</article>
+<article class="story" id="s9">
+<div class="story-head"><span class="num">09</span><h3>Krill squeezed from both sides</h3></div>
+<p class="lead">Shrinking sea ice is squeezing <strong>young krill</strong> at the same time as the fishing fleet closes in on them.</p>
+<ul><li>Two pressures on one species in one season is how a food web fails.</li></ul>
+<p class="src">Source: <a href="https://oceanographicmagazine.com/news/shrinking-sea-ice-is-squeezing-young-krill-as-the-fishing-fleet-closes-in/" rel="noopener">Oceanographic Magazine</a></p>
+</article>
+</section>
+<section id="archaeology"><h2 class="cat">Archaeology</h2>
+<article class="story" id="s10">
+<div class="story-head"><span class="num">10</span><h3>A temple with two doors</h3></div>
+<p class="lead">At Chiliomodi in Corinthia, excavators found an <strong>Archaic temple with two doors</strong> at ancient Tenea, the first temple dug at the site, with a crowded Roman cemetery, buildings and part of a road.</p>
+<ul><li>The excavation season ended in October 2026.</li><li>Two doors is unusual enough that the excavators are arguing about it.</li></ul>
+<p class="src">Source: <a href="https://archaeologymag.com/2026/12/archaic-temple-roman-cemetery-ancient-tenea/" rel="noopener">Archaeology News Online</a></p>
+</article>
+<article class="story" id="s11">
+<div class="story-head"><span class="num">11</span><h3>A Bronze Age port, mapped</h3></div>
+<p class="lead">Underwater work at <strong>Tel Nami</strong> has revealed the scale of a 3,000-year-old port: ruins, graves and lost cargo, showing a crossroads of Bronze Age trade.</p>
+<ul><li>Ports are the hardest sites to find; the coastline moved.</li></ul>
+<p class="src">Source: <a href="https://www.popularmechanics.com/science/archaeology/a74679542/ancient-port-seafloor-giving-up-secrets/" rel="noopener">Popular Mechanics</a></p>
+</article>
+<article class="story" id="s12">
+<div class="story-head"><span class="num">12</span><h3>Another layer in Alexandria</h3></div>
+<p class="lead">In <strong>Alexandria</strong>, archaeologists have uncovered a burial complex.</p>
+<ul><li>Every dig there is a stack of cities.</li></ul>
+<p class="src">Source: <a href="https://archaeology.org/news/2026/12/31/burial-complex-uncovered-in-alexandria/" rel="noopener">Archaeology Magazine</a></p>
+</article>
+</section>
+<section id="space"><h2 class="cat">Space</h2>
+<article class="story" id="s13">
+<div class="story-head"><span class="num">13</span><h3>January's sky, for free</h3></div>
+<p class="lead">NASA has published its <strong>skywatching guide for January</strong>, and the Royal Observatory has its own night-sky highlights for the month.</p>
+<ul><li>The best return on investment in science communication.</li></ul>
+<p class="src">Source: <a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/" rel="noopener">NASA</a></p>
+</article>
+<article class="story" id="s14">
+<div class="story-head"><span class="num">14</span><h3>The missions worth watching</h3></div>
+<p class="lead">Sky &amp; Telescope has its list of the <strong>spaceflight missions to watch in 2027</strong>.</p>
+<ul><li>This year's interesting missions go somewhere, rather than just going up.</li></ul>
+<p class="src">Source: <a href="https://skyandtelescope.org/astronomy-news/top-spaceflight-missions-to-watch-in-2027/" rel="noopener">Sky & Telescope</a></p>
+</article>
+<article class="story" id="s15">
+<div class="story-head"><span class="num">15</span><h3>Artemis III in orbit, not on the Moon</h3></div>
+<p class="lead">NASA will <strong>test Artemis III in orbit</strong> this year; the actual lunar landing is still ahead.</p>
+<ul><li>The gap between testing a spacecraft and landing one is where programmes die.</li></ul>
+<p class="src">Source: <a href="https://www.bioscience.com.pk/en/subject/astronomy/nasa-will-test-artemis-iii-in-orbit-this-year-but-the-real-lunar-landing-awaits" rel="noopener">Bioscience</a></p>
+</article>
+</section>
+<section id="ideas"><h2 class="cat">Ideas &amp; Technology</h2>
+<article class="story" id="s16">
+<div class="story-head"><span class="num">16</span><h3>Agents that edit their own weights</h3></div>
+<p class="lead">Two pieces of AI research: CMU's <strong>latent space programming</strong> lifts MiniMax-H3 to 64.9% on Physics-IQ, and another line of work has agents rewriting model weights directly, without gradients.</p>
+<ul><li>If an agent can edit the weights, training and using start to dissolve into each other.</li><li>Both are secondary write-ups of the research.</li></ul>
+<p class="src">Source: <a href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/" rel="noopener">MarkTechPost</a></p>
+</article>
+</section>
+<section id="culture"><h2 class="cat">Culture</h2>
+<article class="story" id="s17">
+<div class="story-head"><span class="num">17</span><h3>Bacon facing Picasso</h3></div>
+<p class="lead">Paris opens the year with <strong>Bacon face à Picasso</strong> at the Musée Picasso from 12 January to 16 May: 12 Bacon works, €16, free on the first Sunday.</p>
+<ul><li>The Jeu de Paume has 333 William Klein photographs; Viktor&amp;Rolf too.</li></ul>
+<p class="src">Source: <a href="https://readmach.com/en/a/2027-01-01-paris-january-2027-bacon-picasso-william-klein-viktor-rolf" rel="noopener">Mạch</a></p>
+</article>
+<article class="story" id="s18">
+<div class="story-head"><span class="num">18</span><h3>Velázquez in Detroit</h3></div>
+<p class="lead">The <strong>Detroit Institute of Arts</strong> opens a Velázquez portrait exhibition this month.</p>
+<ul><li>He travels rarely: the pictures are large, dark and fragile.</li></ul>
+<p class="src">Source: <a href="https://www.fullaccessdetroit.com/2026/12/28/velazquez-portraits-head-to-detroit-institute-of-arts-for-january-exhibition/" rel="noopener">Full Access Detroit</a></p>
+</article>
+</section>
+<section id="books"><h2 class="cat">Books &amp; Philosophy</h2>
+<article class="story" id="s19">
+<div class="story-head"><span class="num">19</span><h3>What to read, and permission not to</h3></div>
+<p class="lead">Dave Weigel published <strong>31 worthwhile reads</strong> from the year, and Reactor has an essay on letting go of the idea of keeping up.</p>
+<ul><li>The list is what to read; the essay is permission to ignore the rest.</li></ul>
+<p class="src">Source: <a href="https://daveweigel.substack.com/p/thirty-one-worthwhile-reads" rel="noopener">Nova Express</a></p>
+</article>
+<article class="story" id="s20">
+<div class="story-head"><span class="num">20</span><h3>Does a fresh start need forgetting?</h3></div>
+<p class="lead">An essay reads <strong>Nietzsche and Arendt</strong> against each other on whether a fresh start requires forgetting.</p>
+<ul><li>Remember everything and you cannot begin. Forget and you cannot learn.</li></ul>
+<p class="src">Source: <a href="https://coordinatesofthought.com/t/question-of-the-day-does-a-fresh-start-require-forgetting/" rel="noopener">Coordinates of Thought</a></p>
+</article>
+</section>
+<footer>
+<h2 class="cat">Sources</h2>
+<ol>
+<li><a href="https://www.cell.com/cell/fulltext/S0092-8674(26)01512-6" rel="noopener">Cell</a> &mdash; How a protein tastes sweet</li>
+<li><a href="https://www.cell.com/current-biology/fulltext/S0960-9822(26)01691-X" rel="noopener">Current Biology</a> &mdash; Selection, read from ancient DNA</li>
+<li><a href="https://www.pnas.org/doi/10.1073/pnas.2622067124" rel="noopener">PNAS</a> &mdash; A primate-specific switch for cell death</li>
+<li><a href="https://astrobiology.com/2026/12/31/organic-complexity-in-uv-irradiated-ch3ohnh3-ice-residues/" rel="noopener">Astrobiology.com</a> &mdash; The chemistry of interstellar gunk</li>
+<li><a href="https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231" rel="noopener">MIT News</a> &mdash; Simulating the defects inside fusion magnets</li>
+<li><a href="https://researchportal.northumbria.ac.uk/en/publications/intentional-transmission-of-knowledge-optimises-cumulative-cultur/" rel="noopener">Northumbria University</a> &mdash; Teaching beats watching</li>
+<li><a href="https://www.cell.com/med/abstract/S2666-6340(26)00401-0" rel="noopener">Med</a> &mdash; The first thousand days, and the kidney</li>
+<li><a href="https://oceanographicmagazine.com/news/as-arctic-ice-hits-record-lows-study-finds-it-shelters-the-base-of-the-food-web-through-winter/" rel="noopener">Oceanographic Magazine</a> &mdash; What lives under the ice</li>
+<li><a href="https://oceanographicmagazine.com/news/shrinking-sea-ice-is-squeezing-young-krill-as-the-fishing-fleet-closes-in/" rel="noopener">Oceanographic Magazine</a> &mdash; Krill squeezed from both sides</li>
+<li><a href="https://archaeologymag.com/2026/12/archaic-temple-roman-cemetery-ancient-tenea/" rel="noopener">Archaeology News Online</a> &mdash; A temple with two doors</li>
+<li><a href="https://www.popularmechanics.com/science/archaeology/a74679542/ancient-port-seafloor-giving-up-secrets/" rel="noopener">Popular Mechanics</a> &mdash; A Bronze Age port, mapped</li>
+<li><a href="https://archaeology.org/news/2026/12/31/burial-complex-uncovered-in-alexandria/" rel="noopener">Archaeology Magazine</a> &mdash; Another layer in Alexandria</li>
+<li><a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/" rel="noopener">NASA</a> &mdash; January's sky, for free</li>
+<li><a href="https://skyandtelescope.org/astronomy-news/top-spaceflight-missions-to-watch-in-2027/" rel="noopener">Sky & Telescope</a> &mdash; The missions worth watching</li>
+<li><a href="https://www.bioscience.com.pk/en/subject/astronomy/nasa-will-test-artemis-iii-in-orbit-this-year-but-the-real-lunar-landing-awaits" rel="noopener">Bioscience</a> &mdash; Artemis III in orbit, not on the Moon</li>
+<li><a href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/" rel="noopener">MarkTechPost</a> &mdash; Agents that edit their own weights</li>
+<li><a href="https://readmach.com/en/a/2027-01-01-paris-january-2027-bacon-picasso-william-klein-viktor-rolf" rel="noopener">Mạch</a> &mdash; Bacon facing Picasso</li>
+<li><a href="https://www.fullaccessdetroit.com/2026/12/28/velazquez-portraits-head-to-detroit-institute-of-arts-for-january-exhibition/" rel="noopener">Full Access Detroit</a> &mdash; Velázquez in Detroit</li>
+<li><a href="https://daveweigel.substack.com/p/thirty-one-worthwhile-reads" rel="noopener">Nova Express</a> &mdash; What to read, and permission not to</li>
+<li><a href="https://coordinatesofthought.com/t/question-of-the-day-does-a-fresh-start-require-forgetting/" rel="noopener">Coordinates of Thought</a> &mdash; Does a fresh start need forgetting?</li>
+</ol>
+<p class="colophon">The Edit is a daily snapshot written and produced by HJ's assistant. Today's edition was written in-house because the Razer model was unreachable. Intro/outro music: "Muted Trumpet Coffee Shop Warm Quick Set" by Alex Morgan via Free Music Archive, CC BY 4.0, trimmed.</p>
+</footer>
